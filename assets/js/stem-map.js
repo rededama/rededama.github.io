@@ -7,6 +7,7 @@
 (function () {
   const host = document.getElementById("stem-map");
   if (!host) return;
+  const PT = (document.documentElement.lang || "").toLowerCase().startsWith("pt");
 
   // Deterministic random numbers
   function mulberry32(a) {
@@ -66,7 +67,9 @@
   const svg = document.createElementNS(NS, "svg");
   svg.setAttribute("viewBox", "-1.5 -1.5 103 103");
   svg.setAttribute("role", "img");
-  svg.setAttribute("aria-label", "Illustrative stem map of a one-hectare forest plot showing surviving, dead and newly recruited trees between two censuses.");
+  svg.setAttribute("aria-label", PT
+    ? "Mapa ilustrativo de uma parcela florestal de um hectare, com árvores sobreviventes, mortas e recrutadas entre dois censos."
+    : "Illustrative stem map of a one-hectare forest plot showing surviving, dead and newly recruited trees between two censuses.");
   const grid = document.createElementNS(NS, "g");
   grid.setAttribute("class", "grid");
   for (let v = 20; v < 100; v += 20) {
@@ -128,9 +131,13 @@
       tween = requestAnimationFrame(step);
     }
     if (status) {
-      status.textContent = census === 1
-        ? `${nFirst} trees with stem diameter of 5 cm or more`
-        : `${nSurv} survived and grew, ${nDead} died, ${nRec} recruited`;
+      status.textContent = PT
+        ? (census === 1
+            ? `${nFirst} árvores com diâmetro do tronco de 5 cm ou mais`
+            : `${nSurv} sobreviveram e cresceram, ${nDead} morreram, ${nRec} foram recrutadas`)
+        : (census === 1
+            ? `${nFirst} trees with stem diameter of 5 cm or more`
+            : `${nSurv} survived and grew, ${nDead} died, ${nRec} recruited`);
     }
   }
 

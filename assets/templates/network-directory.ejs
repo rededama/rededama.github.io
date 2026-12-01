@@ -1,18 +1,21 @@
 ```{=html}
 <%
-  const regionLabel = { "south": "South", "southeast": "Southeast", "centre-west": "Centre-West", "northeast": "Northeast", "north": "North", "abroad": "Outside Brazil" };
+  const regionEn = { "south": "South", "southeast": "Southeast", "centre-west": "Centre-West", "northeast": "Northeast", "north": "North", "abroad": "Outside Brazil" };
+  const regionPt = { "south": "Sul", "southeast": "Sudeste", "centre-west": "Centro-Oeste", "northeast": "Nordeste", "north": "Norte", "abroad": "Fora do Brasil" };
+  const linkEn = { scholar: "Scholar", orcid: "ORCID", lattes: "Lattes", web: "Website", linkedin: "LinkedIn" };
+  const linkPt = { scholar: "Scholar", orcid: "ORCID", lattes: "Lattes", web: "Site", linkedin: "LinkedIn" };
+  const place = (i, p) => p.startsWith(i.short) ? p : i.short + ", " + p;
   let current = null;
-  const linkLabel = { scholar: "Scholar", orcid: "ORCID", lattes: "Lattes", web: "Website", linkedin: "LinkedIn" };
 %>
 <div class="directory">
 <% for (const i of items) { %>
   <% if (i.region !== current) { current = i.region; %>
-  <h2 class="region-head" data-region-head="<%= i.region %>"><%= regionLabel[i.region] || i.region %></h2>
+  <h2 class="region-head" data-region-head="<%= i.region %>"><span class="l-en"><%= regionEn[i.region] || i.region %></span><span class="l-pt"><%= regionPt[i.region] || i.region %></span></h2>
   <% } %>
   <article class="inst" id="inst-<%= i.id %>" data-region="<%= i.region %>" data-lat="<%= i.lat %>" data-lon="<%= i.lon %>" data-short="<%= i.short %>" data-country="<%= i.country %>">
     <div>
       <h3><%= i.name %></h3>
-      <p class="place"><%= i.place.startsWith(i.short) ? i.place : i.short + ", " + i.place %></p>
+      <p class="place"><span class="l-en"><%= place(i, i.place) %></span><span class="l-pt"><%= place(i, i["place-pt"] || i.place) %></span></p>
     </div>
     <ul class="member-list">
     <% for (const m of (i.members || [])) { %>
@@ -20,7 +23,7 @@
         <span class="name"><%= m.name %></span>
         <span class="links">
         <% for (const key of ["scholar", "orcid", "lattes", "web", "linkedin"]) { if (m[key]) { %>
-          <a href="<%= m[key] %>" target="_blank" rel="noopener" aria-label="<%= linkLabel[key] %> profile of <%= m.name %>"><%= linkLabel[key] %></a>
+          <a href="<%= m[key] %>" target="_blank" rel="noopener"><span class="l-en"><%= linkEn[key] %></span><span class="l-pt"><%= linkPt[key] %></span><span class="visually-hidden">: <%= m.name %></span></a>
         <% } } %>
         </span>
       </li>

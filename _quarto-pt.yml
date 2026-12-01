@@ -1,0 +1,40 @@
+# Versão em português: gerada em /pt/ (_site/pt/)
+project:
+  output-dir: _site/pt
+
+lang: pt
+site-lang: pt
+date-format: "MMMM [de] YYYY"
+
+website:
+  title: "Rede DAMA"
+  site-url: https://rededama.github.io/pt
+  description: "Rede Dinâmica Ambiental da Mata Atlântica: pesquisadores e parcelas permanentes de longo prazo em todo o bioma."
+  image: assets/img/logo-pt.png
+  navbar:
+    title: "Rede DAMA"
+    logo: assets/img/rededama-mark.png
+    logo-alt: "Logo da Rede DAMA"
+    collapse-below: lg
+    left:
+      - text: "Sobre"
+        href: index.qmd
+      - text: "Pessoas"
+        href: people.qmd
+      - text: "Projetos"
+        href: projects.qmd
+      - text: "Dados"
+        href: data.qmd
+      - text: "Publicações"
+        href: publications.qmd
+      - text: "Notícias"
+        href: news.qmd
+    right:
+      - text: "Participe da rede"
+        href: join.qmd
+  page-footer:
+    left: |
+      Rede Dinâmica Ambiental da Mata Atlântica
+    right: |
+      Feito com [Quarto](https://quarto.org) e hospedado no GitHub Pages.<br>
+      Limites do mapa: Natural Earth (domínio público).

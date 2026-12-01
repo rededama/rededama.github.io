@@ -1,15 +1,31 @@
 ---
 title: "Second meeting full of ideas and plans"
+title-pt: "Segunda reunião cheia de ideias e planos"
 description: "A hub of creativity and collaboration, with plans taking shape."
+description-pt: "Um encontro de criatividade e colaboração, com planos ganhando forma."
 image: photo.jpg
 ---
 
+::: {.content-visible when-profile="en"}
 ![Network members at the second meeting.](photo.jpg){fig-alt="Group of researchers standing outdoors among tropical plants"}
 
 Our second gathering was a hub of creativity and collaboration! With many ideas exchanged and exciting plans taking shape, we're moving closer to turning visions into action. Stay tuned: great things are on the horizon!
 
 ::: {.dama-note}
-**Preview note:** the previous site does not show a date for this post. Add `date:` to the top of this file once it is confirmed.
+**Preview note:** the date of this meeting is still being confirmed. Add `date:` to the top of this file once it is.
 :::
 
 [Back to all news](../../../news.qmd)
+:::
+
+::: {.content-visible when-profile="pt"}
+![Membros da rede na segunda reunião.](photo.jpg){fig-alt="Grupo de pesquisadores em pé ao ar livre, entre plantas tropicais"}
+
+Nosso segundo encontro foi um espaço de criatividade e colaboração! Com muitas ideias trocadas e planos animadores ganhando forma, estamos mais perto de transformar visões em ações. Fique de olho: vem coisa boa por aí!
+
+::: {.dama-note}
+**Nota da prévia:** a data desta reunião ainda está sendo confirmada. Acrescente `date:` no topo deste arquivo quando for definida.
+:::
+
+[Voltar para todas as notícias](../../../news.qmd)
+:::

@@ -1,11 +1,14 @@
 ---
 title: "Projects"
-pagetitle: "Projects | Rede DAMA"
+title-pt: "Projetos"
 description: "Research carried out jointly by network members, using plot data from across the biome."
+description-pt: "Pesquisas feitas em conjunto por membros da rede, com dados de parcelas de todo o bioma."
 ---
 
 ::: {.column-screen}
 ::: {.dama-wrap}
+
+::: {.content-visible when-profile="en"}
 ```{=html}
 <article class="project">
   <h2>Forest dynamics</h2>
@@ -20,8 +23,32 @@ description: "Research carried out jointly by network members, using plot data f
 </article>
 
 <div class="dama-note" style="max-width:42em">
-  <p><strong>Preview note:</strong> the current site lists one project with a one-line aim. Each project can carry its coordination, the plots and data it uses, and its outputs. A new project is added by copying the block above in <code>projects.qmd</code>.</p>
+  <p><strong>Preview note:</strong> the project details are still being discussed by the network. Each project can carry its coordination, the plots and data it uses, and its outputs. A new project is added by copying the block above in <code>projects.qmd</code> (in both languages).</p>
 </div>
+```
+:::
+
+::: {.content-visible when-profile="pt"}
+```{=html}
+<article class="project">
+  <h2>Dinâmica florestal</h2>
+  <div class="dama-measure">
+    <p>Analisa a variação espacial do recrutamento, da mortalidade e da dinâmica de carbono das árvores em toda a Mata Atlântica.</p>
+    <dl>
+      <dt>Coordenação</dt><dd class="dama-muted"><em>A definir</em></dd>
+      <dt>Parcelas e dados</dt><dd class="dama-muted"><em>A definir</em></dd>
+      <dt>Produtos</dt><dd class="dama-muted"><em>A definir</em></dd>
+    </dl>
+  </div>
+</article>
+
+<div class="dama-note" style="max-width:42em">
+  <p><strong>Nota da prévia:</strong> os detalhes do projeto ainda estão em discussão na rede. Cada projeto pode trazer sua coordenação, as parcelas e os dados que usa e seus produtos. Para incluir um projeto novo, copie o bloco acima em <code>projects.qmd</code> (nos dois idiomas).</p>
+</div>
+```
+:::
+
+```{=html}
 <div style="height:4rem"></div>
 ```
 :::

@@ -8,6 +8,7 @@
   const el = document.getElementById("dama-map");
   if (!el || !window.L) return;
 
+  const PT = (document.documentElement.lang || "").toLowerCase().startsWith("pt");
   const css = getComputedStyle(document.documentElement);
   const C = (name, fallback) => (css.getPropertyValue(name) || fallback).trim();
   const canopy = C("--canopy", "#13302B");
@@ -24,7 +25,7 @@
   });
   map.setView([-18, -47], 4);
   map.attributionControl.setPrefix(false);
-  map.attributionControl.addAttribution("Borders: Natural Earth");
+  map.attributionControl.addAttribution(PT ? "Limites: Natural Earth" : "Borders: Natural Earth");
 
   if (window.DAMA_COUNTRIES) {
     L.geoJSON(window.DAMA_COUNTRIES, {
@@ -41,16 +42,18 @@
     const lat = parseFloat(node.dataset.lat), lon = parseFloat(node.dataset.lon);
     if (isNaN(lat) || isNaN(lon)) return;
     const name = node.querySelector("h3").textContent.trim();
-    const place = node.querySelector(".place").textContent.trim();
+    const placeEl = node.querySelector(".place " + (PT ? ".l-pt" : ".l-en")) || node.querySelector(".place");
+    const place = placeEl.textContent.trim();
     const people = Array.from(node.querySelectorAll(".member .name")).map((n) => n.textContent.trim());
     const m = L.circleMarker([lat, lon], {
       radius: 5 + people.length * 2.2,
       fillColor: violet, fillOpacity: 0.85,
       color: "#fff", weight: 1.5
     }).addTo(map);
-    m.bindTooltip(`${node.dataset.short}: ${people.length} ${people.length === 1 ? "researcher" : "researchers"}`, { direction: "top", offset: [0, -4] });
+    const word = PT ? (people.length === 1 ? "pesquisador(a)" : "pesquisadores") : (people.length === 1 ? "researcher" : "researchers");
+    m.bindTooltip(`${node.dataset.short}: ${people.length} ${word}`, { direction: "top", offset: [0, -4] });
     const list = people.map((p) => `<li>${p}</li>`).join("");
-    m.bindPopup(`<h4>${name}</h4><div>${place}</div><ul>${list}</ul><a href="#${node.id}" class="jump">Show in the directory</a>`);
+    m.bindPopup(`<h4>${name}</h4><div>${place}</div><ul>${list}</ul><a href="#${node.id}" class="jump">${PT ? "Ver no diretório" : "Show in the directory"}</a>`);
     m.on("popupopen", (e) => {
       const a = e.popup.getElement().querySelector("a.jump");
       if (a) a.addEventListener("click", (ev) => {

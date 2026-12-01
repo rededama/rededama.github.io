@@ -43,7 +43,12 @@ $footer-fg: #D5E0D9;
 }
 
 body { font-feature-settings: "kern", "liga", "onum"; }
+
+/* Bilingual snippets inside data-driven templates */
+html[lang|="pt"] .l-en, html:not([lang|="pt"]) .l-pt { display: none !important; }
 main.content { margin-top: 0; padding-top: 0; margin-bottom: 0; }
+/* Quarto reserves a 60px row under the content; the bands already end the page */
+body #quarto-content.page-columns { grid-template-rows: [content-top] auto [content-bottom] 0 [page-bottom]; }
 main.content h2 { border-bottom: 0; padding-bottom: 0; }
 
 a { text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
@@ -75,6 +80,9 @@ h1, h2, h3 { color: $canopy; letter-spacing: -0.005em; }
 
 .navbar > .navbar-container, .navbar > .container-fluid { max-width: calc(1160px + 1.5rem); margin: 0 auto; padding-left: 1.5rem; padding-right: 1.5rem; }
 #title-block-header .quarto-title-meta-heading { text-transform: none !important; letter-spacing: 0 !important; }
+
+.navbar .navbar-nav .nav-link.lang-switch { font-size: 0.98rem; color: $moss; border: 0 !important; padding: 0.3rem 0.6rem !important; margin-left: 0 !important; text-decoration: underline; text-underline-offset: 0.25em; text-decoration-thickness: 1px; }
+.navbar .nav-link.lang-switch:hover { color: $quaresmeira; }
 
 /* ---------- Layout ---------- */
 .dama-wrap { max-width: 1160px; margin: 0 auto; padding: 0 1.5rem; }
@@ -331,7 +339,8 @@ body.dama-post main.content .quarto-figure { max-width: calc(720px + 2 * 1.5rem)
 body.dama-post main.content .quarto-figure figure { margin: 0 0 1.25rem; }
 
 /* ---------- Footer ---------- */
-footer.footer { background: $canopy; }
+footer.footer { background: $canopy; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+
 footer.footer .nav-footer { border-top: 0; padding: 2.25rem $gutter !important; font-size: 0.98rem; line-height: 1.5; margin-top: 0; }
 .nav-footer a { color: #fff; }
 .nav-footer-left, .nav-footer-right { text-align: left; }

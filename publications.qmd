@@ -1,6 +1,6 @@
 ---
 title: "Publications"
-pagetitle: "Publications | Rede DAMA"
+title-pt: "Publicações"
 listing:
   - id: publications
     contents: data/publications.yml

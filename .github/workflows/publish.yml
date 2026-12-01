@@ -1,22 +1,30 @@
-# Renders the site with Quarto and publishes it to the gh-pages branch
-# every time something is pushed to main.
-# Based on the Quarto documentation for GitHub Pages:
-# https://quarto.org/docs/publishing/github-pages.html
+# Builds both language versions (English at the root, Portuguese in /pt/)
+# and publishes them to GitHub Pages.
+#
 # While the site is a preview, it only runs when started by hand
-# (Actions tab > Quarto Publish > Run workflow). To publish on every
-# push, uncomment the two "push" lines below.
+# (Actions tab > Publish site > Run workflow). To publish on every push to
+# main, uncomment the two "push" lines below.
+#
+# Requires Settings > Pages > Build and deployment > Source: GitHub Actions.
+name: Publish site
+
 on:
   workflow_dispatch:
   # push:
   #   branches: main
 
-name: Quarto Publish
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
 
 jobs:
-  build-deploy:
+  build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -24,9 +32,24 @@ jobs:
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
-      - name: Render and Publish
-        uses: quarto-dev/quarto-actions/publish@v2
+      - name: Render English version (site root)
+        run: quarto render --profile en
+
+      - name: Render Portuguese version (/pt/)
+        run: quarto render --profile pt
+
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
         with:
-          target: gh-pages
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

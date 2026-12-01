@@ -1,13 +1,24 @@
 ---
 title: "Our first meeting"
+title-pt: "Nossa primeira reunião"
 date: 2023-07-01
-date-format: "MMMM YYYY"
-image: photo.jpg
 description: "Our first meeting was in July 2023, the starting point for organising the group."
+description-pt: "Nossa primeira reunião foi em julho de 2023, o ponto de partida para organizar o grupo."
+image: photo.jpg
 ---
 
+::: {.content-visible when-profile="en"}
 ![The first network meeting, with members in the room and others joining online.](photo.jpg){fig-alt="Group of researchers seated in front of a screen showing colleagues on a video call"}
 
 Our first meeting was in July 2023! The meeting was the starting point for organizing the group and was full of ideas and aspirations!
 
 [Back to all news](../../../news.qmd)
+:::
+
+::: {.content-visible when-profile="pt"}
+![A primeira reunião da rede, com membros na sala e outros participando on-line.](photo.jpg){fig-alt="Grupo de pesquisadores sentados diante de uma tela que mostra colegas em uma videochamada"}
+
+Nossa primeira reunião foi em julho de 2023! O encontro foi o ponto de partida para organizar o grupo e esteve cheio de ideias e aspirações!
+
+[Voltar para todas as notícias](../../../news.qmd)
+:::

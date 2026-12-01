@@ -1,6 +1,9 @@
+# Shared settings for both languages.
+# English is rendered with the "en" profile (site root) and Portuguese with
+# the "pt" profile (/pt/). Language-specific settings live in
+# _quarto-en.yml and _quarto-pt.yml. See README.md.
 project:
   type: website
-  output-dir: _site
   resources:
     - assets/fonts/
     - assets/js/
@@ -8,53 +11,53 @@ project:
     - assets/vendor/
     - assets/img/
 
+profile:
+  default: en
+  group:
+    - [en, pt]
+
 website:
-  title: "Rede DAMA"
-  description: "Atlantic Forest Environmental Dynamics Network: researchers and long-term forest plots across the Atlantic Forest."
-  site-url: https://rededama.github.io
   page-navigation: false
   favicon: assets/img/favicon.png
-  image: assets/img/rededama-logo.png
-  navbar:
-    title: "Rede DAMA"
-    logo: assets/img/rededama-mark.png
-    logo-alt: "Rede DAMA logo"
-    collapse-below: lg
-    left:
-      - text: "About"
-        href: index.qmd
-      - text: "People"
-        href: people.qmd
-      - text: "Projects"
-        href: projects.qmd
-      - text: "Data"
-        href: data.qmd
-      - text: "Publications"
-        href: publications.qmd
-      - text: "News"
-        href: news.qmd
-    right:
-      - text: "Join the network"
-        href: join.qmd
-  page-footer:
-    left: |
-      **Rede DAMA**<br>Rede Dinâmica Ambiental da Mata Atlântica<br>Atlantic Forest Environmental Dynamics Network
-    right: |
-      Built with [Quarto](https://quarto.org) and hosted on GitHub Pages.<br>
-      Map borders: Natural Earth (public domain).
+
+# Swaps title / description / pagetitle for their "-pt" versions in the
+# Portuguese build (see assets/lang.lua)
+filters:
+  - assets/lang.lua
 
 format:
   html:
     theme:
       - default
       - assets/dama.scss
-    css: assets/fonts.css
+    css: assets/site.css
     page-layout: full
     html-math-method: plain
     toc: false
-    lang: en
     smooth-scroll: false
     link-external-newwindow: true
     include-in-header:
       - text: |
           <meta name="theme-color" content="#13302B">
+    include-after-body:
+      - text: |
+          <script>
+          /* Language switch: English lives at the site root, Portuguese under /pt/ */
+          (function () {
+            var pt = (document.documentElement.lang || "").toLowerCase().indexOf("pt") === 0;
+            var path = location.pathname;
+            var target = pt ? (path.replace(/^\/pt(\/|$)/, "/") || "/") : "/pt" + path;
+            var list = document.querySelector(".navbar .navbar-nav.ms-auto");
+            if (!list) return;
+            var li = document.createElement("li");
+            li.className = "nav-item";
+            var a = document.createElement("a");
+            a.className = "nav-link lang-switch";
+            a.href = target;
+            a.textContent = pt ? "English" : "Português";
+            a.setAttribute("lang", pt ? "en" : "pt-BR");
+            a.setAttribute("hreflang", pt ? "en" : "pt-BR");
+            li.appendChild(a);
+            list.insertBefore(li, list.firstChild);
+          })();
+          </script>

@@ -1,5 +1,7 @@
 /* Search and filter for the People directory and the Publications list. */
 (function () {
+  const PT = (document.documentElement.lang || "").toLowerCase().startsWith("pt");
+  document.querySelectorAll("[data-placeholder-pt]").forEach((el) => { if (PT) el.placeholder = el.dataset.placeholderPt; });
   const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
   // ---------- People ----------
@@ -68,11 +70,13 @@
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "dama-linkbtn more-authors";
-        btn.textContent = `and ${extra} more`;
+        const moreText = PT ? `e mais ${extra}` : `and ${extra} more`;
+        const lessText = PT ? "mostrar menos" : "show fewer";
+        btn.textContent = moreText;
         btn.setAttribute("aria-expanded", "false");
         btn.addEventListener("click", () => {
           const open = box.classList.toggle("is-collapsed") === false;
-          btn.textContent = open ? "show fewer" : `and ${extra} more`;
+          btn.textContent = open ? lessText : moreText;
           btn.setAttribute("aria-expanded", String(open));
         });
         box.appendChild(btn);
@@ -95,7 +99,7 @@
       let shown = 0;
       rows.forEach((r) => { r.hidden = !!q && !r._text.includes(q); if (!r.hidden) shown++; });
       groups.forEach((g) => { g.hidden = !g.querySelector(".pub-row:not([hidden])"); });
-      if (status) status.textContent = q ? `Showing ${shown} of ${total}` : "";
+      if (status) status.textContent = q ? (PT ? `${shown} de ${total}` : `Showing ${shown} of ${total}`) : "";
       if (empty) {
         empty.hidden = shown > 0;
         const term = empty.querySelector(".term");

@@ -10,13 +10,13 @@
   const first = Math.min(...items.map((p) => Number(p.year)));
   const last = Math.max(...items.map((p) => Number(p.year)));
 %>
-<p class="lede pub-lede"><%= items.length %> papers and book chapters by network members, published between <%= first %> and <%= last %>. Names of network members are highlighted.</p>
+<p class="lede pub-lede"><span class="l-en"><%= items.length %> papers and book chapters by network members, published between <%= first %> and <%= last %>. Names of network members are highlighted.</span><span class="l-pt"><%= items.length %> artigos e capítulos de livro de membros da rede, publicados entre <%= first %> e <%= last %>. Os nomes de membros da rede aparecem em destaque.</span></p>
 <div class="dama-filters">
-  <label class="visually-hidden" for="pub-search">Search publications</label>
-  <input id="pub-search" class="dama-search" type="search" placeholder="Search by title, author, journal or year" autocomplete="off">
+  <label class="visually-hidden" for="pub-search"><span class="l-en">Search publications</span><span class="l-pt">Buscar publicações</span></label>
+  <input id="pub-search" class="dama-search" type="search" placeholder="Search by title, author, journal or year" data-placeholder-pt="Buscar por título, autor, periódico ou ano" autocomplete="off">
   <span id="pub-status" class="dama-muted" aria-live="polite"></span>
 </div>
-<p id="pub-empty" class="dama-empty" hidden>No publication matches “<span class="term"></span>”. <button type="button" id="pub-clear" class="dama-linkbtn">Clear the search</button> to see the full list.</p>
+<p id="pub-empty" class="dama-empty" hidden><span class="l-en">No publication matches “<span class="term"></span>”.</span><span class="l-pt">Nenhuma publicação corresponde a “<span class="term"></span>”.</span> <button type="button" id="pub-clear" class="dama-linkbtn"><span class="l-en">Clear the search</span><span class="l-pt">Limpar a busca</span></button></p>
 <div class="pub-groups" data-total="<%= items.length %>">
 <% for (const y of years) { %>
   <section class="pub-year-group" data-year="<%= y %>">

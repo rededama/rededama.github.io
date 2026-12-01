@@ -1,0 +1,39 @@
+# English version: rendered to the site root (_site/)
+project:
+  output-dir: _site
+
+lang: en
+date-format: "MMMM YYYY"
+
+website:
+  title: "DAMA Network"
+  site-url: https://rededama.github.io
+  description: "Atlantic Forest Environmental Dynamics Network: researchers and long-term forest plots across the Atlantic Forest."
+  image: assets/img/logo-en.png
+  navbar:
+    title: "DAMA Network"
+    logo: assets/img/rededama-mark.png
+    logo-alt: "DAMA Network logo"
+    collapse-below: lg
+    left:
+      - text: "About"
+        href: index.qmd
+      - text: "People"
+        href: people.qmd
+      - text: "Projects"
+        href: projects.qmd
+      - text: "Data"
+        href: data.qmd
+      - text: "Publications"
+        href: publications.qmd
+      - text: "News"
+        href: news.qmd
+    right:
+      - text: "Join the network"
+        href: join.qmd
+  page-footer:
+    left: |
+      Atlantic Forest Environmental Dynamics Network
+    right: |
+      Built with [Quarto](https://quarto.org) and hosted on GitHub Pages.<br>
+      Map borders: Natural Earth (public domain).

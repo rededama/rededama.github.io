@@ -1,11 +1,14 @@
 ---
 title: "Join the network"
-pagetitle: "Join the network | Rede DAMA"
-description: "Rede DAMA is open to researchers who study the dynamics of Atlantic Forest trees, especially those who run long-term permanent plots."
+title-pt: "Participe da rede"
+description: "The DAMA Network is open to researchers who study the dynamics of Atlantic Forest trees, especially those who run long-term permanent plots."
+description-pt: "A Rede DAMA está aberta a pesquisadores que estudam a dinâmica das árvores da Mata Atlântica, especialmente quem mantém parcelas permanentes de longo prazo."
 ---
 
 ::: {.column-screen}
 ::: {.dama-wrap}
+
+::: {.content-visible when-profile="en"}
 ```{=html}
 <div class="dama-prose">
   <h2>Get in touch</h2>
@@ -21,6 +24,29 @@ description: "Rede DAMA is open to researchers who study the dynamics of Atlanti
     <p><strong>Preview note:</strong> the contact e-mail and the joining criteria need to be confirmed by the coordination team. An online form (for example Google Forms) can replace the e-mail if the network prefers.</p>
   </div>
 </div>
+```
+:::
+
+::: {.content-visible when-profile="pt"}
+```{=html}
+<div class="dama-prose">
+  <h2>Fale conosco</h2>
+  <p>Envie um e-mail para <strong>[e-mail da rede]</strong> com:</p>
+  <ul>
+    <li>seu nome, instituição e interesses de pesquisa;</li>
+    <li>uma breve descrição das suas parcelas: onde ficam, a área e quantos censos já têm;</li>
+    <li>como você gostaria de participar da rede.</li>
+  </ul>
+  <p>A coordenação vai responder e convidar você para a próxima reunião da rede.</p>
+
+  <div class="dama-note">
+    <p><strong>Nota da prévia:</strong> o e-mail de contato e os critérios de entrada precisam ser confirmados pela coordenação. Um formulário on-line (por exemplo, Google Forms) pode substituir o e-mail, se a rede preferir.</p>
+  </div>
+</div>
+```
+:::
+
+```{=html}
 <div style="height:4rem"></div>
 ```
 :::

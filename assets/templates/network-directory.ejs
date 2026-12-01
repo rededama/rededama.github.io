@@ -27,7 +27,7 @@
     <% for (const m of (i.members || [])) { %>
       <li class="member">
         <span class="who">
-          <% if (m.photo) { %><img class="avatar" src="assets/img/<%= m.photo %>" alt="<%= m.name %>" width="55" height="55" loading="lazy"><% } else { %><span class="avatar avatar-initials" aria-hidden="true"><%= initials(m.name) %></span><% } %>
+          <% if (m.photo) { %><img class="avatar" src="assets/img/<%= m.photo %>" alt="<%= m.name %>" width="62" height="62" loading="lazy"><% } else { %><span class="avatar avatar-initials" aria-hidden="true"><%= initials(m.name) %></span><% } %>
           <span class="name"><%= m.name %></span>
         </span>
         <span class="links">

@@ -73,6 +73,9 @@
   members:
     - name: Márcia C. M. Marques
       photo: people/marcia-c-m-marques.jpg
+      scholar: https://scholar.google.com/citations?hl=pt-BR&user=ofFgtJwAAAAJ&view_op=list_works&sortby=pubdate
+      orcid: https://orcid.org/0000-0002-1003-9596
+      lattes: https://busca-cv-lattes.cnpq.br/curriculo/1184304862861181
       web: https://ecologialev.wixsite.com/levufpr
     - name: Victor Pereira Zwiener
       photo: people/victor-pereira-zwiener.jpg

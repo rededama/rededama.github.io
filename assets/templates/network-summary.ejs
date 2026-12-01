@@ -5,10 +5,12 @@
   const abroad = [...new Set(items.filter((i) => i.country !== "Brazil").map((i) => i.country))].sort();
   const en = { "United Kingdom": "the United Kingdom", "United States": "the United States", "Netherlands": "the Netherlands" };
   const pt = { "Germany": "na Alemanha", "United Kingdom": "no Reino Unido", "United States": "nos Estados Unidos", "France": "na França", "Netherlands": "na Holanda", "Spain": "na Espanha", "Portugal": "em Portugal", "Canada": "no Canadá", "Switzerland": "na Suíça", "Australia": "na Austrália" };
+  const es = { "Germany": "Alemania", "United Kingdom": "el Reino Unido", "United States": "Estados Unidos", "France": "Francia", "Netherlands": "los Países Bajos", "Spain": "España", "Portugal": "Portugal", "Canada": "Canadá", "Switzerland": "Suiza", "Australia": "Australia" };
   const join = (list, and) => list.length > 1 ? list.slice(0, -1).join(", ") + " " + and + " " + list[list.length - 1] : list.join("");
   const enList = join(abroad.map((c) => en[c] || c), "and");
   const ptList = join(abroad.map((c) => pt[c] || ("em " + c)), "e");
+  const esList = join(abroad.map((c) => es[c] || c), "y");
 %>
-<p class="network-sentence"><span class="l-en"><%= nMembers %> researchers in <%= items.length %> institutions: <%= nBrazil %> in Brazil and <%= items.length - nBrazil %> in <%= enList %>.</span><span class="l-pt"><%= nMembers %> pesquisadores em <%= items.length %> instituições: <%= nBrazil %> no Brasil e <%= items.length - nBrazil %> <%= ptList %>.</span></p>
+<p class="network-sentence"><span class="l-en"><%= nMembers %> researchers in <%= items.length %> institutions: <%= nBrazil %> in Brazil and <%= items.length - nBrazil %> in <%= enList %>.</span><span class="l-pt"><%= nMembers %> pesquisadores em <%= items.length %> instituições: <%= nBrazil %> no Brasil e <%= items.length - nBrazil %> <%= ptList %>.</span><span class="l-es"><%= nMembers %> investigadores en <%= items.length %> instituciones: <%= nBrazil %> en Brasil y <%= items.length - nBrazil %> en <%= esList %>.</span></p>
 <p class="inst-inline"><% items.forEach((i, k) => { %><abbr title="<%= i.name %>" style="text-decoration:none"><%= i.short %></abbr><%= k < items.length - 1 ? ", " : "." %><% }) %></p>
 ```

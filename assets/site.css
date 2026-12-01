@@ -14,4 +14,4 @@
   content: ""; display: block; width: 150px; height: 112px; margin-bottom: 0.9rem;
   background: url("img/logo-en-white.png") no-repeat left center / contain;
 }
-html[lang|="pt"] .nav-footer-left::before { background-image: url("img/logo-pt-white.png"); }
+html[lang|="pt"] .nav-footer-left::before, html[lang|="es"] .nav-footer-left::before { background-image: url("img/logo-pt-white.png"); }

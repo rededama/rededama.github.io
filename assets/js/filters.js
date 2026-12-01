@@ -1,7 +1,11 @@
 /* Search and filter for the People directory and the Publications list. */
 (function () {
-  const PT = (document.documentElement.lang || "").toLowerCase().startsWith("pt");
-  document.querySelectorAll("[data-placeholder-pt]").forEach((el) => { if (PT) el.placeholder = el.dataset.placeholderPt; });
+  const LANG = (document.documentElement.lang || "en").toLowerCase().slice(0, 2);
+  const T = (en, pt, es) => (LANG === "pt" ? pt : LANG === "es" ? es : en);
+  document.querySelectorAll("input[placeholder]").forEach((el) => {
+    if (LANG === "pt" && el.dataset.placeholderPt) el.placeholder = el.dataset.placeholderPt;
+    if (LANG === "es" && el.dataset.placeholderEs) el.placeholder = el.dataset.placeholderEs;
+  });
   const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
   // ---------- People ----------
@@ -70,8 +74,8 @@
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "dama-linkbtn more-authors";
-        const moreText = PT ? `e mais ${extra}` : `and ${extra} more`;
-        const lessText = PT ? "mostrar menos" : "show fewer";
+        const moreText = T(`and ${extra} more`, `e mais ${extra}`, `y ${extra} más`);
+        const lessText = T("show fewer", "mostrar menos", "mostrar menos");
         btn.textContent = moreText;
         btn.setAttribute("aria-expanded", "false");
         btn.addEventListener("click", () => {
@@ -99,7 +103,7 @@
       let shown = 0;
       rows.forEach((r) => { r.hidden = !!q && !r._text.includes(q); if (!r.hidden) shown++; });
       groups.forEach((g) => { g.hidden = !g.querySelector(".pub-row:not([hidden])"); });
-      if (status) status.textContent = q ? (PT ? `${shown} de ${total}` : `Showing ${shown} of ${total}`) : "";
+      if (status) status.textContent = q ? T(`Showing ${shown} of ${total}`, `${shown} de ${total}`, `${shown} de ${total}`) : "";
       if (empty) {
         empty.hidden = shown > 0;
         const term = empty.querySelector(".term");

@@ -1,12 +1,29 @@
 ---
 title: "Join the network"
 title-pt: "Participe da rede"
+title-es: "Únase a la red"
 description: "The DAMA Network is open to researchers who study the dynamics of Atlantic Forest trees, especially those who run long-term permanent plots."
 description-pt: "A Rede DAMA está aberta a pesquisadores que estudam a dinâmica das árvores da Mata Atlântica, especialmente quem mantém parcelas permanentes de longo prazo."
+description-es: "La Rede DAMA está abierta a investigadores que estudian la dinámica de los árboles de la Mata Atlántica, especialmente a quienes mantienen parcelas permanentes de largo plazo."
 ---
 
 ::: {.column-screen}
 ::: {.dama-wrap}
+
+::: {.content-visible when-profile="pt"}
+```{=html}
+<div class="dama-prose">
+  <h2>Fale conosco</h2>
+  <p>Envie um e-mail para <a href="mailto:rededama.mata.atlantica@gmail.com">rededama.mata.atlantica@gmail.com</a> com:</p>
+  <ul>
+    <li>seu nome, instituição e interesses de pesquisa;</li>
+    <li>uma breve descrição das suas parcelas: onde ficam, a área e quantos censos já têm;</li>
+    <li>como você gostaria de participar da rede.</li>
+  </ul>
+  <p>A coordenação vai responder e convidar você para a próxima reunião da rede.</p>
+</div>
+```
+:::
 
 ::: {.content-visible when-profile="en"}
 ```{=html}
@@ -23,17 +40,17 @@ description-pt: "A Rede DAMA está aberta a pesquisadores que estudam a dinâmic
 ```
 :::
 
-::: {.content-visible when-profile="pt"}
+::: {.content-visible when-profile="es"}
 ```{=html}
 <div class="dama-prose">
-  <h2>Fale conosco</h2>
-  <p>Envie um e-mail para <a href="mailto:rededama.mata.atlantica@gmail.com">rededama.mata.atlantica@gmail.com</a> com:</p>
+  <h2>Contáctenos</h2>
+  <p>Envíe un correo electrónico a <a href="mailto:rededama.mata.atlantica@gmail.com">rededama.mata.atlantica@gmail.com</a> con:</p>
   <ul>
-    <li>seu nome, instituição e interesses de pesquisa;</li>
-    <li>uma breve descrição das suas parcelas: onde ficam, a área e quantos censos já têm;</li>
-    <li>como você gostaria de participar da rede.</li>
+    <li>su nombre, institución e intereses de investigación;</li>
+    <li>una breve descripción de sus parcelas: dónde están, su área y cuántos censos tienen;</li>
+    <li>cómo le gustaría participar en la red.</li>
   </ul>
-  <p>A coordenação vai responder e convidar você para a próxima reunião da rede.</p>
+  <p>La coordinación responderá y le invitará a la próxima reunión de la red.</p>
 </div>
 ```
 :::

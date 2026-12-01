@@ -1,9 +1,13 @@
--- In the Portuguese build (site-lang: pt), use the "-pt" version of the
--- page title, description, subtitle and pagetitle when a page provides one.
+-- Language builds: the page front matter holds the English text in
+-- title / subtitle / description / pagetitle, and translations in the
+-- same keys with a language suffix (title-pt, title-es, ...). In the
+-- Portuguese and Spanish builds (site-lang: pt / es) use the translation
+-- when a page provides one.
 function Meta(m)
-  if pandoc.utils.stringify(m['site-lang'] or '') == 'pt' then
+  local lang = pandoc.utils.stringify(m['site-lang'] or 'en')
+  if lang ~= 'en' then
     for _, k in ipairs({ 'title', 'subtitle', 'description', 'pagetitle' }) do
-      if m[k .. '-pt'] then m[k] = m[k .. '-pt'] end
+      if m[k .. '-' .. lang] then m[k] = m[k .. '-' .. lang] end
     end
   end
   return m

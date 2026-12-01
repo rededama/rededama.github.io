@@ -9,7 +9,7 @@
 #   name     institution name as it should appear on the site
 #   short    acronym
 #   place    city / state or country shown under the name
-#   place-pt same in Portuguese (only needed when it differs)
+#   place-pt / place-es  same in Portuguese / Spanish (only when it differs)
 #   region   south | southeast | centre-west | northeast | north | abroad
 #            (no institution in the North region at the moment)
 #   country  country name
@@ -315,6 +315,7 @@
   short: Cambridge
   place: Cambridge, United Kingdom
   place-pt: Cambridge, Reino Unido
+  place-es: Cambridge, Reino Unido
   region: abroad
   country: United Kingdom
   lat: 52.20
@@ -336,6 +337,7 @@
   short: Leuphana
   place: Lüneburg, Germany
   place-pt: Lüneburg, Alemanha
+  place-es: Lüneburg, Alemania
   region: abroad
   country: Germany
   lat: 53.25
@@ -352,6 +354,7 @@
   short: CUNY
   place: New York, United States
   place-pt: Nova York, Estados Unidos
+  place-es: Nueva York, Estados Unidos
   region: abroad
   country: United States
   lat: 40.75
@@ -368,6 +371,7 @@
   short: UMD
   place: College Park, United States
   place-pt: College Park, Estados Unidos
+  place-es: College Park, Estados Unidos
   region: abroad
   country: United States
   lat: 38.99
@@ -384,6 +388,7 @@
   short: UCLA
   place: Los Angeles, United States   # Center for Tropical Research (confirmed)
   place-pt: Los Angeles, Estados Unidos
+  place-es: Los Ángeles, Estados Unidos
   region: abroad
   country: United States
   lat: 34.07

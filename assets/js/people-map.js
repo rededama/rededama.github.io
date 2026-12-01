@@ -8,7 +8,8 @@
   const el = document.getElementById("dama-map");
   if (!el || !window.L) return;
 
-  const PT = (document.documentElement.lang || "").toLowerCase().startsWith("pt");
+  const LANG = (document.documentElement.lang || "en").toLowerCase().slice(0, 2);
+  const T = (en, pt, es) => (LANG === "pt" ? pt : LANG === "es" ? es : en);
   const css = getComputedStyle(document.documentElement);
   const C = (name, fallback) => (css.getPropertyValue(name) || fallback).trim();
   const canopy = C("--canopy", "#13302B");
@@ -23,9 +24,9 @@
     minZoom: 1.5,
     maxZoom: 9
   });
-  map.setView([-18, -47], 4);
+  map.setView([5, -40], 2);
   map.attributionControl.setPrefix(false);
-  map.attributionControl.addAttribution(PT ? "Limites: Natural Earth" : "Borders: Natural Earth");
+  map.attributionControl.addAttribution(T("Borders: Natural Earth", "Limites: Natural Earth", "Límites: Natural Earth"));
 
   if (window.DAMA_COUNTRIES) {
     L.geoJSON(window.DAMA_COUNTRIES, {
@@ -42,7 +43,7 @@
     const lat = parseFloat(node.dataset.lat), lon = parseFloat(node.dataset.lon);
     if (isNaN(lat) || isNaN(lon)) return;
     const name = node.querySelector("h3").textContent.trim();
-    const placeEl = node.querySelector(".place " + (PT ? ".l-pt" : ".l-en")) || node.querySelector(".place");
+    const placeEl = node.querySelector(".place .l-" + LANG) || node.querySelector(".place");
     const place = placeEl.textContent.trim();
     const people = Array.from(node.querySelectorAll(".member .name")).map((n) => n.textContent.trim());
     const m = L.circleMarker([lat, lon], {
@@ -50,10 +51,11 @@
       fillColor: violet, fillOpacity: 0.85,
       color: "#fff", weight: 1.5
     }).addTo(map);
-    const word = PT ? (people.length === 1 ? "pesquisador(a)" : "pesquisadores") : (people.length === 1 ? "researcher" : "researchers");
+    const one = people.length === 1;
+    const word = T(one ? "researcher" : "researchers", one ? "pesquisador(a)" : "pesquisadores", one ? "investigador(a)" : "investigadores");
     m.bindTooltip(`${node.dataset.short}: ${people.length} ${word}`, { direction: "top", offset: [0, -4] });
     const list = people.map((p) => `<li>${p}</li>`).join("");
-    m.bindPopup(`<h4>${name}</h4><div>${place}</div><ul>${list}</ul><a href="#${node.id}" class="jump">${PT ? "Ver no diretório" : "Show in the directory"}</a>`);
+    m.bindPopup(`<h4>${name}</h4><div>${place}</div><ul>${list}</ul><a href="#${node.id}" class="jump">${T("Show in the directory", "Ver no diretório", "Ver en el directorio")}</a>`);
     m.on("popupopen", (e) => {
       const a = e.popup.getElement().querySelector("a.jump");
       if (a) a.addEventListener("click", (ev) => {
@@ -72,7 +74,7 @@
     document.querySelectorAll("[data-fit]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.fit === which)));
   };
   document.querySelectorAll("[data-fit]").forEach((b) => b.addEventListener("click", () => fit(b.dataset.fit)));
-  fit("brazil");
+  fit("all");
 
   // Dim institutions hidden by the directory filters
   document.addEventListener("dama:filtered", () => {

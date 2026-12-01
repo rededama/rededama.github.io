@@ -1,11 +1,21 @@
 ---
 title: "Our first meeting"
 title-pt: "Nossa primeira reunião"
+title-es: "Nuestra primera reunión"
 date: 2023-07-01
 description: "Our first meeting was in July 2023, the starting point for organising the group."
 description-pt: "Nossa primeira reunião foi em julho de 2023, o ponto de partida para organizar o grupo."
+description-es: "Nuestra primera reunión fue en julio de 2023, el punto de partida para organizar el grupo."
 image: photo.jpg
 ---
+
+::: {.content-visible when-profile="pt"}
+![A primeira reunião da rede, com membros na sala e outros participando on-line.](photo.jpg){fig-alt="Grupo de pesquisadores sentados diante de uma tela que mostra colegas em uma videochamada"}
+
+Nossa primeira reunião foi em julho de 2023! O encontro foi o ponto de partida para organizar o grupo e esteve cheio de ideias e aspirações!
+
+[Voltar para todas as notícias](../../../news.qmd)
+:::
 
 ::: {.content-visible when-profile="en"}
 ![The first network meeting, with members in the room and others joining online.](photo.jpg){fig-alt="Group of researchers seated in front of a screen showing colleagues on a video call"}
@@ -15,10 +25,10 @@ Our first meeting was in July 2023! The meeting was the starting point for organ
 [Back to all news](../../../news.qmd)
 :::
 
-::: {.content-visible when-profile="pt"}
-![A primeira reunião da rede, com membros na sala e outros participando on-line.](photo.jpg){fig-alt="Grupo de pesquisadores sentados diante de uma tela que mostra colegas em uma videochamada"}
+::: {.content-visible when-profile="es"}
+![La primera reunión de la red, con miembros en la sala y otros participando en línea.](photo.jpg){fig-alt="Grupo de investigadores sentados frente a una pantalla que muestra a colegas en una videollamada"}
 
-Nossa primeira reunião foi em julho de 2023! O encontro foi o ponto de partida para organizar o grupo e esteve cheio de ideias e aspirações!
+¡Nuestra primera reunión fue en julio de 2023! El encuentro fue el punto de partida para organizar el grupo y estuvo lleno de ideas y aspiraciones.
 
-[Voltar para todas as notícias](../../../news.qmd)
+[Volver a todas las noticias](../../../news.qmd)
 :::

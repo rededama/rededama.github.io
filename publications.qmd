@@ -1,6 +1,7 @@
 ---
 title: "Publications"
 title-pt: "Publicações"
+title-es: "Publicaciones"
 listing:
   - id: publications
     contents: data/publications.yml

@@ -1,6 +1,6 @@
-# Versão em português: gerada em /pt/ (_site/pt/)
+# Versão principal, em português: gerada na raiz do site (_site/)
 project:
-  output-dir: _site/pt
+  output-dir: _site
 
 lang: pt
 site-lang: pt
@@ -8,7 +8,7 @@ date-format: "MMMM [de] YYYY"
 
 website:
   title: "Rede DAMA"
-  site-url: https://rededama.github.io/pt
+  site-url: https://rededama.github.io
   description: "Rede Dinâmica Ambiental da Mata Atlântica: pesquisadores e parcelas permanentes de longo prazo em todo o bioma."
   image: assets/img/logo-pt.png
   navbar:

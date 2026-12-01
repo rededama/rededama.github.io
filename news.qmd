@@ -1,8 +1,10 @@
 ---
 title: "News"
 title-pt: "Notícias"
+title-es: "Noticias"
 description: "Meetings, new publications and other news from the network."
 description-pt: "Reuniões, novas publicações e outras notícias da rede."
+description-es: "Reuniones, nuevas publicaciones y otras noticias de la red."
 listing:
   - id: news-all
     contents: "news/posts/*/index.qmd"

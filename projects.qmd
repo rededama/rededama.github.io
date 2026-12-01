@@ -1,12 +1,26 @@
 ---
 title: "Projects"
 title-pt: "Projetos"
+title-es: "Proyectos"
 description: "Research carried out jointly by network members, using plot data from across the biome."
 description-pt: "Pesquisas feitas em conjunto por membros da rede, com dados de parcelas de todo o bioma."
+description-es: "Investigaciones realizadas en conjunto por miembros de la red, con datos de parcelas de todo el bioma."
 ---
 
 ::: {.column-screen}
 ::: {.dama-wrap}
+
+::: {.content-visible when-profile="pt"}
+```{=html}
+<article class="project">
+  <h2>Dinâmica florestal</h2>
+  <div class="dama-measure">
+    <p>Analisa a variação espacial do recrutamento, da mortalidade e da dinâmica de carbono das árvores em toda a Mata Atlântica.</p>
+    <p class="dama-muted">Em breve publicaremos mais detalhes sobre este projeto.</p>
+  </div>
+</article>
+```
+:::
 
 ::: {.content-visible when-profile="en"}
 ```{=html}
@@ -20,13 +34,13 @@ description-pt: "Pesquisas feitas em conjunto por membros da rede, com dados de 
 ```
 :::
 
-::: {.content-visible when-profile="pt"}
+::: {.content-visible when-profile="es"}
 ```{=html}
 <article class="project">
-  <h2>Dinâmica florestal</h2>
+  <h2>Dinámica forestal</h2>
   <div class="dama-measure">
-    <p>Analisa a variação espacial do recrutamento, da mortalidade e da dinâmica de carbono das árvores em toda a Mata Atlântica.</p>
-    <p class="dama-muted">Em breve publicaremos mais detalhes sobre este projeto.</p>
+    <p>Analiza la variación espacial del reclutamiento, la mortalidad y la dinámica del carbono de los árboles en toda la Mata Atlántica.</p>
+    <p class="dama-muted">Pronto publicaremos más detalles sobre este proyecto.</p>
   </div>
 </article>
 ```

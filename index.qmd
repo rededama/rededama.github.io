@@ -1,10 +1,13 @@
 ---
 title: "DAMA Network"
 title-pt: "Rede DAMA"
+title-es: "Rede DAMA"
 pagetitle: "Atlantic Forest Environmental Dynamics Network"
 pagetitle-pt: "Rede Dinâmica Ambiental da Mata Atlântica"
+pagetitle-es: "Red de Dinámica Ambiental de la Mata Atlántica"
 description: "Researchers and long-term forest plots across the Atlantic Forest, studying how climate change affects tree growth, mortality and recruitment."
 description-pt: "Pesquisadores e parcelas permanentes de longo prazo em toda a Mata Atlântica, estudando como as mudanças climáticas afetam o crescimento, a mortalidade e o recrutamento das árvores."
+description-es: "Investigadores y parcelas permanentes de largo plazo en toda la Mata Atlántica, que estudian cómo el cambio climático afecta el crecimiento, la mortalidad y el reclutamiento de los árboles."
 listing:
   - id: network-summary
     contents: data/network.yml
@@ -22,8 +25,9 @@ listing:
 ---
 
 <!--
-  Each section has an English block (when-profile="en") and a Portuguese
-  block (when-profile="pt"). Edit both when you change the text.
+  Each section has a Portuguese block (when-profile="pt"), an English block
+  (when-profile="en") and a Spanish block (when-profile="es").
+  Edit all three when you change the text.
 -->
 
 ```{=html}
@@ -32,37 +36,6 @@ listing:
 
 ::: {.column-screen .dama-hero}
 ::: {.dama-wrap}
-
-::: {.content-visible when-profile="en"}
-```{=html}
-<div class="dama-hero-grid">
-  <div>
-    <h1>How the Atlantic Forest grows, dies and regrows</h1>
-    <p class="lede">The DAMA Network (Atlantic Forest Environmental Dynamics Network) brings together researchers and long-term forest plots across the biome to understand how climate change is reshaping tree growth, mortality and recruitment.</p>
-    <div class="dama-actions">
-      <a class="dama-btn primary" href="people.html">Meet the people</a>
-      <a class="dama-btn" href="publications.html">Browse publications</a>
-    </div>
-  </div>
-  <figure class="stem-plot">
-    <div id="stem-map"></div>
-    <div class="stem-controls">
-      <div class="census-toggle" role="group" aria-label="Choose census">
-        <button type="button" data-census="1" aria-pressed="true">First census</button>
-        <button type="button" data-census="2" aria-pressed="false">Second census</button>
-      </div>
-      <span id="stem-status" aria-live="polite"></span>
-    </div>
-    <ul class="stem-legend" style="margin-top:.6rem">
-      <li><span class="key alive"></span>Surviving tree</li>
-      <li><span class="key dead"></span>Died</li>
-      <li><span class="key recruit"></span>Recruited</li>
-    </ul>
-    <figcaption>An illustrative one-hectare plot drawn from simulated data. Each circle is a tree, scaled by stem diameter; the grid marks 20 × 20 m subplots.</figcaption>
-  </figure>
-</div>
-```
-:::
 
 ::: {.content-visible when-profile="pt"}
 ```{=html}
@@ -95,31 +68,103 @@ listing:
 ```
 :::
 
+::: {.content-visible when-profile="en"}
+```{=html}
+<div class="dama-hero-grid">
+  <div>
+    <h1>How the Atlantic Forest grows, dies and regrows</h1>
+    <p class="lede">The DAMA Network (Atlantic Forest Environmental Dynamics Network) brings together researchers and long-term forest plots across the biome to understand how climate change is reshaping tree growth, mortality and recruitment.</p>
+    <div class="dama-actions">
+      <a class="dama-btn primary" href="people.html">Meet the people</a>
+      <a class="dama-btn" href="publications.html">Browse publications</a>
+    </div>
+  </div>
+  <figure class="stem-plot">
+    <div id="stem-map"></div>
+    <div class="stem-controls">
+      <div class="census-toggle" role="group" aria-label="Choose census">
+        <button type="button" data-census="1" aria-pressed="true">First census</button>
+        <button type="button" data-census="2" aria-pressed="false">Second census</button>
+      </div>
+      <span id="stem-status" aria-live="polite"></span>
+    </div>
+    <ul class="stem-legend" style="margin-top:.6rem">
+      <li><span class="key alive"></span>Surviving tree</li>
+      <li><span class="key dead"></span>Died</li>
+      <li><span class="key recruit"></span>Recruited</li>
+    </ul>
+    <figcaption>An illustrative one-hectare plot drawn from simulated data. Each circle is a tree, scaled by stem diameter; the grid marks 20 × 20 m subplots.</figcaption>
+  </figure>
+</div>
+```
+:::
+
+::: {.content-visible when-profile="es"}
+```{=html}
+<div class="dama-hero-grid">
+  <div>
+    <h1>Cómo la Mata Atlántica crece, muere y se regenera</h1>
+    <p class="lede">La Rede DAMA (Red de Dinámica Ambiental de la Mata Atlántica) reúne a investigadores y parcelas permanentes de largo plazo en todo el bioma para entender cómo el cambio climático está alterando el crecimiento, la mortalidad y el reclutamiento de los árboles.</p>
+    <div class="dama-actions">
+      <a class="dama-btn primary" href="people.html">Conozca al equipo</a>
+      <a class="dama-btn" href="publications.html">Ver publicaciones</a>
+    </div>
+  </div>
+  <figure class="stem-plot">
+    <div id="stem-map"></div>
+    <div class="stem-controls">
+      <div class="census-toggle" role="group" aria-label="Elegir el censo">
+        <button type="button" data-census="1" aria-pressed="true">Primer censo</button>
+        <button type="button" data-census="2" aria-pressed="false">Segundo censo</button>
+      </div>
+      <span id="stem-status" aria-live="polite"></span>
+    </div>
+    <ul class="stem-legend" style="margin-top:.6rem">
+      <li><span class="key alive"></span>Árbol sobreviviente</li>
+      <li><span class="key dead"></span>Murió</li>
+      <li><span class="key recruit"></span>Reclutado</li>
+    </ul>
+    <figcaption>Parcela ilustrativa de una hectárea, generada a partir de datos simulados. Cada círculo es un árbol, con tamaño proporcional al diámetro del tronco; la cuadrícula marca subparcelas de 20 × 20 m.</figcaption>
+  </figure>
+</div>
+```
+:::
+
 :::
 :::
 
 ::: {.column-screen .dama-band}
 ::: {.dama-wrap .dama-split}
 
-::: {.content-visible when-profile="en"}
-## Why a network
-:::
-
 ::: {.content-visible when-profile="pt"}
 ## Por que uma rede
 :::
 
+::: {.content-visible when-profile="en"}
+## Why a network
+:::
+
+::: {.content-visible when-profile="es"}
+## Por qué una red
+:::
+
 ::: {.dama-measure}
+::: {.content-visible when-profile="pt"}
+A Mata Atlântica é um dos ecossistemas mais biodiversos do planeta e abriga cerca de 70% da população brasileira. Ainda assim, sabemos pouco sobre como sua biodiversidade e seus serviços ecossistêmicos respondem às mudanças climáticas.
+
+Responder a essa pergunta exige parcelas permanentes de longo prazo, dados de parcelas que possam ser comparados em todo o bioma e colaboração entre regiões e instituições. É para isso que a rede existe.
+:::
+
 ::: {.content-visible when-profile="en"}
 The Atlantic Forest is one of the most biodiverse ecosystems on the planet and home to around 70% of Brazil's population. Yet we still know little about how its biodiversity and ecosystem services respond to climate change.
 
 Answering that question takes long-term permanent plots, plot data that can be compared across the whole biome, and collaboration between regions and institutions. That is what the network is for.
 :::
 
-::: {.content-visible when-profile="pt"}
-A Mata Atlântica é um dos ecossistemas mais biodiversos do planeta e abriga cerca de 70% da população brasileira. Ainda assim, sabemos pouco sobre como sua biodiversidade e seus serviços ecossistêmicos respondem às mudanças climáticas.
+::: {.content-visible when-profile="es"}
+La Mata Atlántica es uno de los ecosistemas más biodiversos del planeta y alberga a cerca del 70 % de la población de Brasil. Aun así, sabemos poco sobre cómo su biodiversidad y sus servicios ecosistémicos responden al cambio climático.
 
-Responder a essa pergunta exige parcelas permanentes de longo prazo, dados de parcelas que possam ser comparados em todo o bioma e colaboração entre regiões e instituições. É para isso que a rede existe.
+Responder a esa pregunta exige parcelas permanentes de largo plazo, datos de parcelas que puedan compararse en todo el bioma y colaboración entre regiones e instituciones. Para eso existe la red.
 :::
 :::
 
@@ -136,33 +181,16 @@ Responder a essa pergunta exige parcelas permanentes de longo prazo, dados de pa
 ::: {.column-screen .dama-band}
 ::: {.dama-wrap .dama-split}
 
-::: {.content-visible when-profile="en"}
-## What we do
-:::
-
 ::: {.content-visible when-profile="pt"}
 ## O que fazemos
 :::
 
 ::: {.content-visible when-profile="en"}
-::: {.dama-aims}
-::: {}
-### Connect monitoring
-We link scientists in Brazil and abroad with the long-term forest monitoring initiatives already running across the biome.
+## What we do
 :::
-::: {}
-### Measure change
-We study how climate change affects tree mortality, recruitment and growth, and what this means for forest carbon.
-:::
-::: {}
-### Share data
-We are building a shared space for plot data and metadata, and agree together on the network's core research priorities.
-:::
-::: {}
-### Inform decisions
-We turn results into evidence for conservation strategies and public policy for the future of the forest.
-:::
-:::
+
+::: {.content-visible when-profile="es"}
+## Qué hacemos
 :::
 
 ::: {.content-visible when-profile="pt"}
@@ -186,28 +214,77 @@ Transformamos resultados em evidências para estratégias de conservação e pol
 :::
 :::
 
+::: {.content-visible when-profile="en"}
+::: {.dama-aims}
+::: {}
+### Connect monitoring
+We link scientists in Brazil and abroad with the long-term forest monitoring initiatives already running across the biome.
+:::
+::: {}
+### Measure change
+We study how climate change affects tree mortality, recruitment and growth, and what this means for forest carbon.
+:::
+::: {}
+### Share data
+We are building a shared space for plot data and metadata, and agree together on the network's core research priorities.
+:::
+::: {}
+### Inform decisions
+We turn results into evidence for conservation strategies and public policy for the future of the forest.
+:::
+:::
+:::
+
+::: {.content-visible when-profile="es"}
+::: {.dama-aims}
+::: {}
+### Conectar el monitoreo
+Conectamos a científicos de Brasil y del exterior con las iniciativas de monitoreo forestal de largo plazo que ya existen en el bioma.
+:::
+::: {}
+### Medir cambios
+Estudiamos cómo el cambio climático afecta la mortalidad, el reclutamiento y el crecimiento de los árboles, y qué significa esto para el carbono forestal.
+:::
+::: {}
+### Compartir datos
+Estamos construyendo un espacio común para datos y metadatos de parcelas, y definimos juntos las prioridades de investigación de la red.
+:::
+::: {}
+### Orientar decisiones
+Transformamos los resultados en evidencia para estrategias de conservación y políticas públicas para el futuro del bosque.
+:::
+:::
+:::
+
 :::
 :::
 
 ::: {.column-screen .dama-band}
 ::: {.dama-wrap .dama-split}
-
-::: {.content-visible when-profile="en"}
-## The network
-:::
 
 ::: {.content-visible when-profile="pt"}
 ## A rede
 :::
 
+::: {.content-visible when-profile="en"}
+## The network
+:::
+
+::: {.content-visible when-profile="es"}
+## La red
+:::
+
 ::: {}
 ::: {#network-summary}
+:::
+::: {.content-visible when-profile="pt"}
+[Veja o mapa e todos os integrantes da rede](people.qmd)
 :::
 ::: {.content-visible when-profile="en"}
 [See the map and everyone in the network](people.qmd)
 :::
-::: {.content-visible when-profile="pt"}
-[Veja o mapa e todos os integrantes da rede](people.qmd)
+::: {.content-visible when-profile="es"}
+[Vea el mapa y a todos los integrantes de la red](people.qmd)
 :::
 :::
 
@@ -216,23 +293,30 @@ Transformamos resultados em evidências para estratégias de conservação e pol
 
 ::: {.column-screen .dama-band}
 ::: {.dama-wrap .dama-split}
-
-::: {.content-visible when-profile="en"}
-## Recent publications
-:::
 
 ::: {.content-visible when-profile="pt"}
 ## Publicações recentes
 :::
 
+::: {.content-visible when-profile="en"}
+## Recent publications
+:::
+
+::: {.content-visible when-profile="es"}
+## Publicaciones recientes
+:::
+
 ::: {}
 ::: {#pubs-recent}
+:::
+::: {.content-visible when-profile="pt"}
+[Todas as publicações](publications.qmd)
 :::
 ::: {.content-visible when-profile="en"}
 [All publications](publications.qmd)
 :::
-::: {.content-visible when-profile="pt"}
-[Todas as publicações](publications.qmd)
+::: {.content-visible when-profile="es"}
+[Todas las publicaciones](publications.qmd)
 :::
 :::
 
@@ -242,22 +326,29 @@ Transformamos resultados em evidências para estratégias de conservação e pol
 ::: {.column-screen .dama-band}
 ::: {.dama-wrap .dama-split}
 
+::: {.content-visible when-profile="pt"}
+## Notícias
+:::
+
 ::: {.content-visible when-profile="en"}
 ## News
 :::
 
-::: {.content-visible when-profile="pt"}
-## Notícias
+::: {.content-visible when-profile="es"}
+## Noticias
 :::
 
 ::: {}
 ::: {#news-recent}
 :::
+::: {.content-visible when-profile="pt"}
+[Todas as notícias](news.qmd)
+:::
 ::: {.content-visible when-profile="en"}
 [All news](news.qmd)
 :::
-::: {.content-visible when-profile="pt"}
-[Todas as notícias](news.qmd)
+::: {.content-visible when-profile="es"}
+[Todas las noticias](news.qmd)
 :::
 :::
 
@@ -267,6 +358,14 @@ Transformamos resultados em evidências para estratégias de conservação e pol
 ::: {.column-screen .dama-join}
 ::: {.dama-wrap}
 
+::: {.content-visible when-profile="pt"}
+## Você monitora parcelas florestais na Mata Atlântica?
+
+A rede cresce a cada parcela de longo prazo que se junta a ela. Conte sobre suas parcelas e como você gostaria de participar.
+
+[Fale conosco](join.qmd){.dama-btn}
+:::
+
 ::: {.content-visible when-profile="en"}
 ## Do you monitor forest plots in the Atlantic Forest?
 
@@ -275,12 +374,12 @@ The network grows with every long-term plot that joins it. Tell us about your pl
 [Get in touch](join.qmd){.dama-btn}
 :::
 
-::: {.content-visible when-profile="pt"}
-## Você monitora parcelas florestais na Mata Atlântica?
+::: {.content-visible when-profile="es"}
+## ¿Monitorea parcelas forestales en la Mata Atlántica?
 
-A rede cresce a cada parcela de longo prazo que se junta a ela. Conte sobre suas parcelas e como você gostaria de participar.
+La red crece con cada parcela de largo plazo que se suma. Cuéntenos sobre sus parcelas y cómo le gustaría participar.
 
-[Fale conosco](join.qmd){.dama-btn}
+[Contáctenos](join.qmd){.dama-btn}
 :::
 
 :::

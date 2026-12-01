@@ -1,5 +1,5 @@
-# Builds both language versions (English at the root, Portuguese in /pt/)
-# and publishes them to GitHub Pages.
+# Builds the three language versions (Portuguese at the site root, English
+# in /en/, Spanish in /es/) and publishes them to GitHub Pages.
 #
 # Runs on every push to main, and can also be started by hand
 # (Actions tab > Publish site > Run workflow).
@@ -31,11 +31,15 @@ jobs:
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
-      - name: Render English version (site root)
+      # Order matters: the Portuguese build cleans _site/ first
+      - name: Render Portuguese version (site root)
+        run: quarto render --profile pt
+
+      - name: Render English version (/en/)
         run: quarto render --profile en
 
-      - name: Render Portuguese version (/pt/)
-        run: quarto render --profile pt
+      - name: Render Spanish version (/es/)
+        run: quarto render --profile es
 
       - name: Upload site
         uses: actions/upload-pages-artifact@v3

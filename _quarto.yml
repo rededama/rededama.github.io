@@ -1,27 +1,28 @@
-# Shared settings for both languages.
-# English is rendered with the "en" profile (site root) and Portuguese with
-# the "pt" profile (/pt/). Language-specific settings live in
-# _quarto-en.yml and _quarto-pt.yml. See README.md.
+# Shared settings for all languages.
+# Portuguese is the main version (profile "pt", site root); English
+# (profile "en") goes to /en/ and Spanish (profile "es") to /es/.
+# Language-specific settings live in _quarto-pt.yml, _quarto-en.yml and
+# _quarto-es.yml. See README.md.
 project:
   type: website
   resources:
-    - assets/fonts/
-    - assets/js/
-    - assets/map/
-    - assets/vendor/
-    - assets/img/
+    - /assets/fonts/
+    - /assets/js/
+    - /assets/map/
+    - /assets/vendor/
+    - /assets/img/
 
 profile:
-  default: en
+  default: pt
   group:
-    - [en, pt]
+    - [pt, en, es]
 
 website:
   page-navigation: false
   favicon: assets/img/favicon.png
 
-# Swaps title / description / pagetitle for their "-pt" versions in the
-# Portuguese build (see assets/lang.lua)
+# Swaps title / description / pagetitle for their "-pt" / "-es" versions
+# in the Portuguese and Spanish builds (see assets/lang.lua)
 filters:
   - assets/lang.lua
 
@@ -42,22 +43,35 @@ format:
     include-after-body:
       - text: |
           <script>
-          /* Language switch: English lives at the site root, Portuguese under /pt/ */
+          /* Language selector (top right). Portuguese lives at the site root,
+             English under /en/ and Spanish under /es/. */
           (function () {
-            var pt = (document.documentElement.lang || "").toLowerCase().indexOf("pt") === 0;
-            var path = location.pathname;
-            var target = pt ? (path.replace(/^\/pt(\/|$)/, "/") || "/") : "/pt" + path;
+            var langs = [
+              { code: "pt", label: "PT", name: "Português", prefix: "", hreflang: "pt-BR" },
+              { code: "en", label: "EN", name: "English", prefix: "/en", hreflang: "en" },
+              { code: "es", label: "ES", name: "Español", prefix: "/es", hreflang: "es" }
+            ];
+            var current = (document.documentElement.lang || "pt").toLowerCase().slice(0, 2);
+            var page = location.pathname.replace(/^\/(en|es)(\/|$)/, "/");
             var list = document.querySelector(".navbar .navbar-nav.ms-auto");
             if (!list) return;
             var li = document.createElement("li");
-            li.className = "nav-item";
-            var a = document.createElement("a");
-            a.className = "nav-link lang-switch";
-            a.href = target;
-            a.textContent = pt ? "English" : "Português";
-            a.setAttribute("lang", pt ? "en" : "pt-BR");
-            a.setAttribute("hreflang", pt ? "en" : "pt-BR");
-            li.appendChild(a);
-            list.insertBefore(li, list.firstChild);
+            li.className = "nav-item lang-menu";
+            var group = document.createElement("div");
+            group.className = "lang-options";
+            group.setAttribute("role", "group");
+            group.setAttribute("aria-label", "Idioma / Language / Idioma");
+            langs.forEach(function (l) {
+              var a = document.createElement("a");
+              a.textContent = l.label;
+              a.title = l.name;
+              a.href = l.prefix + page;
+              a.setAttribute("hreflang", l.hreflang);
+              a.setAttribute("lang", l.hreflang);
+              if (l.code === current) a.setAttribute("aria-current", "true");
+              group.appendChild(a);
+            });
+            li.appendChild(group);
+            list.appendChild(li);
           })();
           </script>

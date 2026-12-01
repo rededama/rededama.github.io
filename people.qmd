@@ -1,8 +1,10 @@
 ---
 title: "People"
 title-pt: "Pessoas"
+title-es: "Personas"
 description: "Researchers from universities and research institutes in Brazil and abroad. Select a point on the map to see who works there."
 description-pt: "Pesquisadores de universidades e institutos de pesquisa no Brasil e no exterior. Clique em um ponto do mapa para ver quem trabalha ali."
+description-es: "Investigadores de universidades e institutos de investigación de Brasil y del exterior. Haga clic en un punto del mapa para ver quién trabaja allí."
 listing:
   - id: directory
     contents: data/network.yml
@@ -13,6 +15,38 @@ listing:
 ::: {.column-screen}
 ::: {.dama-wrap}
 
+::: {.content-visible when-profile="pt"}
+```{=html}
+<section class="map-shell" aria-labelledby="map-title">
+  <div class="map-head">
+    <div>
+      <h2 id="map-title" class="visually-hidden">Mapa das instituições da rede</h2>
+      <p>Os pontos marcam a cidade de cada instituição, não a localização das parcelas. Pontos maiores indicam mais pesquisadores.</p>
+    </div>
+    <div class="census-toggle" role="group" aria-label="Extensão do mapa">
+      <button type="button" data-fit="all" aria-pressed="true">Todos os países</button>
+      <button type="button" data-fit="brazil" aria-pressed="false">Brasil</button>
+    </div>
+  </div>
+  <div id="dama-map" aria-label="Mapa das instituições da rede"></div>
+</section>
+
+<div class="dama-filters">
+  <label class="visually-hidden" for="people-search">Buscar por nome ou instituição</label>
+  <input id="people-search" class="dama-search" type="search" placeholder="Buscar por nome ou instituição" autocomplete="off">
+  <div class="chip-row" role="group" aria-label="Filtrar por região">
+    <button type="button" class="chip" data-region-filter="all" aria-pressed="true">Todas</button>
+    <button type="button" class="chip" data-region-filter="south" aria-pressed="false">Sul</button>
+    <button type="button" class="chip" data-region-filter="southeast" aria-pressed="false">Sudeste</button>
+    <button type="button" class="chip" data-region-filter="centre-west" aria-pressed="false">Centro-Oeste</button>
+    <button type="button" class="chip" data-region-filter="northeast" aria-pressed="false">Nordeste</button>
+    <button type="button" class="chip" data-region-filter="abroad" aria-pressed="false">Fora do Brasil</button>
+  </div>
+</div>
+<p id="people-empty" class="dama-empty" hidden>Ninguém corresponde a “<span class="term"></span>” nesta região. <button type="button" id="people-clear" class="dama-linkbtn">Limpe a busca e os filtros</button> para ver todos.</p>
+```
+:::
+
 ::: {.content-visible when-profile="en"}
 ```{=html}
 <section class="map-shell" aria-labelledby="map-title">
@@ -22,8 +56,8 @@ listing:
       <p>Points mark the city of each institution, not the location of plots. Larger points mean more researchers.</p>
     </div>
     <div class="census-toggle" role="group" aria-label="Map extent">
-      <button type="button" data-fit="brazil" aria-pressed="true">Brazil</button>
-      <button type="button" data-fit="all" aria-pressed="false">All countries</button>
+      <button type="button" data-fit="all" aria-pressed="true">All countries</button>
+      <button type="button" data-fit="brazil" aria-pressed="false">Brazil</button>
     </div>
   </div>
   <div id="dama-map" aria-label="Map of member institutions"></div>
@@ -45,35 +79,35 @@ listing:
 ```
 :::
 
-::: {.content-visible when-profile="pt"}
+::: {.content-visible when-profile="es"}
 ```{=html}
 <section class="map-shell" aria-labelledby="map-title">
   <div class="map-head">
     <div>
-      <h2 id="map-title" class="visually-hidden">Mapa das instituições da rede</h2>
-      <p>Os pontos marcam a cidade de cada instituição, não a localização das parcelas. Pontos maiores indicam mais pesquisadores.</p>
+      <h2 id="map-title" class="visually-hidden">Mapa de las instituciones de la red</h2>
+      <p>Los puntos marcan la ciudad de cada institución, no la ubicación de las parcelas. Los puntos más grandes indican más investigadores.</p>
     </div>
-    <div class="census-toggle" role="group" aria-label="Extensão do mapa">
-      <button type="button" data-fit="brazil" aria-pressed="true">Brasil</button>
-      <button type="button" data-fit="all" aria-pressed="false">Todos os países</button>
+    <div class="census-toggle" role="group" aria-label="Extensión del mapa">
+      <button type="button" data-fit="all" aria-pressed="true">Todos los países</button>
+      <button type="button" data-fit="brazil" aria-pressed="false">Brasil</button>
     </div>
   </div>
-  <div id="dama-map" aria-label="Mapa das instituições da rede"></div>
+  <div id="dama-map" aria-label="Mapa de las instituciones de la red"></div>
 </section>
 
 <div class="dama-filters">
-  <label class="visually-hidden" for="people-search">Buscar por nome ou instituição</label>
-  <input id="people-search" class="dama-search" type="search" placeholder="Buscar por nome ou instituição" autocomplete="off">
-  <div class="chip-row" role="group" aria-label="Filtrar por região">
+  <label class="visually-hidden" for="people-search">Buscar por nombre o institución</label>
+  <input id="people-search" class="dama-search" type="search" placeholder="Buscar por nombre o institución" autocomplete="off">
+  <div class="chip-row" role="group" aria-label="Filtrar por región">
     <button type="button" class="chip" data-region-filter="all" aria-pressed="true">Todas</button>
-    <button type="button" class="chip" data-region-filter="south" aria-pressed="false">Sul</button>
+    <button type="button" class="chip" data-region-filter="south" aria-pressed="false">Sur</button>
     <button type="button" class="chip" data-region-filter="southeast" aria-pressed="false">Sudeste</button>
     <button type="button" class="chip" data-region-filter="centre-west" aria-pressed="false">Centro-Oeste</button>
     <button type="button" class="chip" data-region-filter="northeast" aria-pressed="false">Nordeste</button>
-    <button type="button" class="chip" data-region-filter="abroad" aria-pressed="false">Fora do Brasil</button>
+    <button type="button" class="chip" data-region-filter="abroad" aria-pressed="false">Fuera de Brasil</button>
   </div>
 </div>
-<p id="people-empty" class="dama-empty" hidden>Ninguém corresponde a “<span class="term"></span>” nesta região. <button type="button" id="people-clear" class="dama-linkbtn">Limpe a busca e os filtros</button> para ver todos.</p>
+<p id="people-empty" class="dama-empty" hidden>Nadie coincide con “<span class="term"></span>” en esta región. <button type="button" id="people-clear" class="dama-linkbtn">Borre la búsqueda y los filtros</button> para ver a todos.</p>
 ```
 :::
 

@@ -2,6 +2,8 @@
 <%
   const regionEn = { "south": "South", "southeast": "Southeast", "centre-west": "Centre-West", "northeast": "Northeast", "north": "North", "abroad": "Outside Brazil" };
   const regionPt = { "south": "Sul", "southeast": "Sudeste", "centre-west": "Centro-Oeste", "northeast": "Nordeste", "north": "Norte", "abroad": "Fora do Brasil" };
+  const regionEs = { "south": "Sur", "southeast": "Sudeste", "centre-west": "Centro-Oeste", "northeast": "Nordeste", "north": "Norte", "abroad": "Fuera de Brasil" };
+  const linkEs = { scholar: "Scholar", orcid: "ORCID", lattes: "Lattes", web: "Sitio web", linkedin: "LinkedIn" };
   const linkEn = { scholar: "Scholar", orcid: "ORCID", lattes: "Lattes", web: "Website", linkedin: "LinkedIn" };
   const linkPt = { scholar: "Scholar", orcid: "ORCID", lattes: "Lattes", web: "Site", linkedin: "LinkedIn" };
   const place = (i, p) => p.startsWith(i.short) ? p : i.short + ", " + p;
@@ -14,23 +16,23 @@
 <div class="directory">
 <% for (const i of items) { %>
   <% if (i.region !== current) { current = i.region; %>
-  <h2 class="region-head" data-region-head="<%= i.region %>"><span class="l-en"><%= regionEn[i.region] || i.region %></span><span class="l-pt"><%= regionPt[i.region] || i.region %></span></h2>
+  <h2 class="region-head" data-region-head="<%= i.region %>"><span class="l-en"><%= regionEn[i.region] || i.region %></span><span class="l-pt"><%= regionPt[i.region] || i.region %></span><span class="l-es"><%= regionEs[i.region] || i.region %></span></h2>
   <% } %>
   <article class="inst" id="inst-<%= i.id %>" data-region="<%= i.region %>" data-lat="<%= i.lat %>" data-lon="<%= i.lon %>" data-short="<%= i.short %>" data-country="<%= i.country %>">
     <div>
       <h3><%= i.name %></h3>
-      <p class="place"><span class="l-en"><%= place(i, i.place) %></span><span class="l-pt"><%= place(i, i["place-pt"] || i.place) %></span></p>
+      <p class="place"><span class="l-en"><%= place(i, i.place) %></span><span class="l-pt"><%= place(i, i["place-pt"] || i.place) %></span><span class="l-es"><%= place(i, i["place-es"] || i.place) %></span></p>
     </div>
     <ul class="member-list">
     <% for (const m of (i.members || [])) { %>
       <li class="member">
         <span class="who">
-          <% if (m.photo) { %><img class="avatar" src="assets/img/<%= m.photo %>" alt="<%= m.name %>" width="48" height="48" loading="lazy"><% } else { %><span class="avatar avatar-initials" aria-hidden="true"><%= initials(m.name) %></span><% } %>
+          <% if (m.photo) { %><img class="avatar" src="assets/img/<%= m.photo %>" alt="<%= m.name %>" width="55" height="55" loading="lazy"><% } else { %><span class="avatar avatar-initials" aria-hidden="true"><%= initials(m.name) %></span><% } %>
           <span class="name"><%= m.name %></span>
         </span>
         <span class="links">
         <% for (const key of ["scholar", "orcid", "lattes", "web", "linkedin"]) { if (m[key]) { %>
-          <a href="<%= m[key] %>" target="_blank" rel="noopener"><span class="l-en"><%= linkEn[key] %></span><span class="l-pt"><%= linkPt[key] %></span><span class="visually-hidden">: <%= m.name %></span></a>
+          <a href="<%= m[key] %>" target="_blank" rel="noopener"><span class="l-en"><%= linkEn[key] %></span><span class="l-pt"><%= linkPt[key] %></span><span class="l-es"><%= linkEs[key] %></span><span class="visually-hidden">: <%= m.name %></span></a>
         <% } } %>
         </span>
       </li>

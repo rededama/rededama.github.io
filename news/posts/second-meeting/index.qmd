@@ -1,10 +1,20 @@
 ---
 title: "Second meeting full of ideas and plans"
 title-pt: "Segunda reunião cheia de ideias e planos"
+title-es: "Segunda reunión llena de ideas y planes"
 description: "A hub of creativity and collaboration, with plans taking shape."
 description-pt: "Um encontro de criatividade e colaboração, com planos ganhando forma."
+description-es: "Un encuentro de creatividad y colaboración, con planes tomando forma."
 image: photo.jpg
 ---
+
+::: {.content-visible when-profile="pt"}
+![Membros da rede na segunda reunião.](photo.jpg){fig-alt="Grupo de pesquisadores em pé ao ar livre, entre plantas tropicais"}
+
+Nosso segundo encontro foi um espaço de criatividade e colaboração! Com muitas ideias trocadas e planos animadores ganhando forma, estamos mais perto de transformar visões em ações. Fique de olho: vem coisa boa por aí!
+
+[Voltar para todas as notícias](../../../news.qmd)
+:::
 
 ::: {.content-visible when-profile="en"}
 ![Network members at the second meeting.](photo.jpg){fig-alt="Group of researchers standing outdoors among tropical plants"}
@@ -14,10 +24,10 @@ Our second gathering was a hub of creativity and collaboration! With many ideas 
 [Back to all news](../../../news.qmd)
 :::
 
-::: {.content-visible when-profile="pt"}
-![Membros da rede na segunda reunião.](photo.jpg){fig-alt="Grupo de pesquisadores em pé ao ar livre, entre plantas tropicais"}
+::: {.content-visible when-profile="es"}
+![Miembros de la red en la segunda reunión.](photo.jpg){fig-alt="Grupo de investigadores de pie al aire libre, entre plantas tropicales"}
 
-Nosso segundo encontro foi um espaço de criatividade e colaboração! Com muitas ideias trocadas e planos animadores ganhando forma, estamos mais perto de transformar visões em ações. Fique de olho: vem coisa boa por aí!
+¡Nuestro segundo encuentro fue un espacio de creatividad y colaboración! Con muchas ideas intercambiadas y planes emocionantes tomando forma, estamos más cerca de convertir las visiones en acciones. Esté atento: ¡se vienen cosas buenas!
 
-[Voltar para todas as notícias](../../../news.qmd)
+[Volver a todas las noticias](../../../news.qmd)
 :::

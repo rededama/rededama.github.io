@@ -1,13 +1,14 @@
-# English version: rendered to the site root (_site/)
+# English version: rendered to /en/ (_site/en/)
 project:
-  output-dir: _site
+  output-dir: _site/en
 
 lang: en
+site-lang: en
 date-format: "MMMM YYYY"
 
 website:
   title: "DAMA Network"
-  site-url: https://rededama.github.io
+  site-url: https://rededama.github.io/en
   description: "Atlantic Forest Environmental Dynamics Network: researchers and long-term forest plots across the Atlantic Forest."
   image: assets/img/logo-en.png
   navbar:

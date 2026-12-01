@@ -1,12 +1,35 @@
 ---
 title: "Data"
 title-pt: "Dados"
+title-es: "Datos"
 description: "Sharing plot data and metadata is one of the network's core aims. This page will hold the catalogue of plots in the network and the rules for using their data."
 description-pt: "Compartilhar dados e metadados de parcelas é um dos objetivos centrais da rede. Esta página vai reunir o catálogo de parcelas da rede e as regras de uso dos dados."
+description-es: "Compartir datos y metadatos de parcelas es uno de los objetivos centrales de la red. Esta página reunirá el catálogo de parcelas de la red y las reglas de uso de los datos."
 ---
 
 ::: {.column-screen}
 ::: {.dama-wrap}
+
+::: {.content-visible when-profile="pt"}
+```{=html}
+<div class="dama-prose">
+  <h2>Catálogo de parcelas</h2>
+  <p>Estamos organizando uma lista das parcelas permanentes da rede, com as informações necessárias para encontrar uma parcela e pedir seus dados. Ela será publicada nesta página.</p>
+
+  <h2>Uso dos dados</h2>
+  <p>As regras de uso dos dados da rede serão definidas pelos membros. Pontos a decidir:</p>
+  <ul>
+    <li>quem pode pedir dados e como os pedidos são aprovados;</li>
+    <li>autoria e reconhecimento para quem coletou os dados;</li>
+    <li>se os dados serão abertos ou compartilhados sob pedido, e após qual período de embargo;</li>
+    <li>onde os conjuntos de dados serão arquivados, por exemplo um repositório que gere DOIs.</li>
+  </ul>
+
+  <h2>Pedido de dados</h2>
+  <p>Enquanto o catálogo não estiver no ar, escreva para a coordenação em <a href="mailto:rededama.mata.atlantica@gmail.com">rededama.mata.atlantica@gmail.com</a> descrevendo os dados de que precisa e o que pretende fazer com eles.</p>
+</div>
+```
+:::
 
 ::: {.content-visible when-profile="en"}
 ```{=html}
@@ -29,23 +52,23 @@ description-pt: "Compartilhar dados e metadados de parcelas é um dos objetivos 
 ```
 :::
 
-::: {.content-visible when-profile="pt"}
+::: {.content-visible when-profile="es"}
 ```{=html}
 <div class="dama-prose">
   <h2>Catálogo de parcelas</h2>
-  <p>Estamos organizando uma lista das parcelas permanentes da rede, com as informações necessárias para encontrar uma parcela e pedir seus dados. Ela será publicada nesta página.</p>
+  <p>Estamos organizando una lista de las parcelas permanentes de la red, con la información necesaria para encontrar una parcela y solicitar sus datos. Se publicará en esta página.</p>
 
-  <h2>Uso dos dados</h2>
-  <p>As regras de uso dos dados da rede serão definidas pelos membros. Pontos a decidir:</p>
+  <h2>Uso de los datos</h2>
+  <p>Las reglas de uso de los datos de la red serán definidas por los miembros. Puntos por decidir:</p>
   <ul>
-    <li>quem pode pedir dados e como os pedidos são aprovados;</li>
-    <li>autoria e reconhecimento para quem coletou os dados;</li>
-    <li>se os dados serão abertos ou compartilhados sob pedido, e após qual período de embargo;</li>
-    <li>onde os conjuntos de dados serão arquivados, por exemplo um repositório que gere DOIs.</li>
+    <li>quién puede solicitar datos y cómo se aprueban las solicitudes;</li>
+    <li>autoría y reconocimiento para quienes recolectaron los datos;</li>
+    <li>si los datos serán abiertos o compartidos a pedido, y después de qué período de embargo;</li>
+    <li>dónde se archivarán los conjuntos de datos, por ejemplo un repositorio que asigne DOI.</li>
   </ul>
 
-  <h2>Pedido de dados</h2>
-  <p>Enquanto o catálogo não estiver no ar, escreva para a coordenação em <a href="mailto:rededama.mata.atlantica@gmail.com">rededama.mata.atlantica@gmail.com</a> descrevendo os dados de que precisa e o que pretende fazer com eles.</p>
+  <h2>Solicitud de datos</h2>
+  <p>Mientras el catálogo no esté en línea, escriba a la coordinación a <a href="mailto:rededama.mata.atlantica@gmail.com">rededama.mata.atlantica@gmail.com</a> describiendo los datos que necesita y lo que planea hacer con ellos.</p>
 </div>
 ```
 :::

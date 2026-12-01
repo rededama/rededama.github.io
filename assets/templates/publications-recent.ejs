@@ -3,7 +3,7 @@
 <% for (const p of items.slice(0, 4)) { %>
   <li class="pub-row">
     <div class="pub-title"><a href="<%= p.url %>" target="_blank" rel="noopener"><%= p.title %></a></div>
-    <div class="pub-meta"><span><%= p.year %></span><% if (p.venue) { %>, <span class="venue"><%= p.venue %></span><% } %></div>
+    <div class="pub-meta"><% if (p.authors && p.authors.length) { %><%= p.authors.slice(0, 3).join(", ") %><%= p.authors.length > 3 ? " et al." : "." %> <% } %><span><%= p.year %></span><% if (p.venue) { %>, <span class="venue"><%= p.venue %></span><% } %></div>
   </li>
 <% } %>
 </ol>

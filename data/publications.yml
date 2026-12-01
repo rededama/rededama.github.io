@@ -1,200 +1,583 @@
 # Rede DAMA: publications
 # ---------------------------------------------------------------
-# Newest first. Fields: year, title, venue, doi (optional), url.
-# Venue names were read from the DOI / journal code in each link and
-# still need to be checked. Author lists are not filled in yet: the
-# plan is to generate this file from a shared reference library
-# (e.g. a Zotero group exported to BibTeX) so authors come for free.
+# Newest first. Fields: year, title, venue, doi, url, authors.
+# Venue, DOI and authors were taken from Crossref (api.crossref.org)
+# on 1 Dec 2026 and matched to each title. Titles and links are the
+# ones used on the previous site. Network members in the author lists
+# are highlighted automatically on the website.
 # ---------------------------------------------------------------
 
 - year: 2025
   title: Secondary natural vegetation gains in the Atlantic Forest do not offset losses of carbon stocks and conservation of priority areas
   venue: Biological Conservation
+  doi: 10.1016/j.biocon.2025.111512
   url: https://www.sciencedirect.com/science/article/abs/pii/S000632072500549X
+  authors:
+    - Ramon Felipe Bicudo da Silva
+    - James D.A. Millington
+    - Dou Yue
+    - Maurício Humberto Vancine
+    - Luiz Fernando Silva Magnago
+    - Andrés Viña
+    - Fu Bin
+    - Margarita Huesca
+    - Simone Aparecida Vieira  # Crossref spells this author "Viera"; corrected to Vieira
+    - Jianguo Liu
 - year: 2025
   title: "Reassembly dynamics of tropical secondary succession: evidence from Atlantic forests"
   venue: Journal of Ecology
   doi: 10.1111/1365-2745.70080
   url: https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2745.70080
+  authors:
+    - Renato Miazaki de Toledo
+    - Vania Regina Pivello
+    - Pieter Vangansbeke
+    - Catarina Jakovac
+    - Kris Verheyen
+    - Luciano Martins Verdade
+    - Renato A. F. de Lima
 
 - year: 2024
   title: Quantifying landscape fragmentation and forest carbon dynamics over 35 years in the Brazilian Atlantic Forest
   venue: Environmental Research Letters
   doi: 10.1088/1748-9326/ad281c
   url: https://iopscience.iop.org/article/10.1088/1748-9326/ad281c
+  authors:
+    - Igor S Broggio
+    - Celso H L Silva-Junior
+    - Marcelo T Nascimento
+    - Dora M Villela
+    - Luiz E O C Aragão
 - year: 2024
   title: Impacts of land use and land cover changes in phytophysiognomies in the Atlantic Forest
-  venue: Ambiente & Sociedade
+  venue: "Ambiente & Sociedade"
+  doi: 10.1590/1809-4422asoc0170r1vu27l1oa
   url: https://www.scielo.br/j/asoc/a/npvK9ZCdh4zSdLJNtk8B5Sn/?format=html&lang=en
+  authors:
+    - Patrícia Marques Santos
+    - Claudio Belmonte de Athayde Bohrer
+    - Marcelo Trindade Nascimento
 - year: 2024
   title: Elevational shifts in tree community composition in the Brazilian Atlantic Forest related to climate change
   venue: Journal of Vegetation Science
   doi: 10.1111/jvs.13289
   url: https://onlinelibrary.wiley.com/doi/full/10.1111/jvs.13289
+  authors:
+    - Rodrigo Scarton Bergamin
+    - Vinicius Augusto Galvão Bastazini
+    - Adriane Esquivel-Muelbert
+    - Kauane Maiara Bordin
+    - Joice Klipel
+    - Vanderlei Júlio Debastiani
+    - Alexander Christian Vibrans
+    - Rafael Loyola
+    - Sandra Cristina Müller
 - year: 2024
   title: Mixed effects of climate and species richness on aboveground carbon stock in subtropical Atlantic forests
-  venue: Science of the Total Environment
+  venue: Science of The Total Environment
+  doi: 10.1016/j.scitotenv.2024.174156
   url: https://www.sciencedirect.com/science/article/pii/S0048969724043043
+  authors:
+    - Júlio R. Bastos
+    - Elivane S. Capellesso
+    - Vinicius Marcilio-Silva
+    - Victor P. Zwiener
+    - Alexander C. Vibrans
+    - Márcia C.M. Marques
 - year: 2024
   title: Commonness as a reliable surrogacy strategy for the conservation planning of rare tree species in the subtropical Atlantic Forest
   venue: Biodiversity and Conservation
   doi: 10.1007/s10531-024-02849-2
   url: https://link.springer.com/article/10.1007/s10531-024-02849-2
+  authors:
+    - Guilherme Salgado Grittz
+    - Giesta Maria Olmedo Machado
+    - Alexander Christian Vibrans
+    - André Luís de Gasper
 - year: 2024
   title: Edge effect and species richness modulate biomass stocks and change over time in secondary forest fragments in the subtropical Atlantic Forest
-  venue: Plant Ecology & Diversity
+  venue: "Plant Ecology & Diversity"
   doi: 10.1080/17550874.2024.2430010
   url: https://www.tandfonline.com/doi/full/10.1080/17550874.2024.2430010
+  authors:
+    - Daniel A. da Silva
+    - Alexander C. Vibrans
+    - Marion Pfeifer
 - year: 2024
   title: Comprehensive conservation assessments reveal high extinction risks across Atlantic Forest trees
   venue: Science
   doi: 10.1126/science.abq5099
   url: https://www.science.org/doi/full/10.1126/science.abq5099
+  authors:
+    - Renato A. F. de Lima
+    - Gilles Dauby
+    - André L. de Gasper
+    - Eduardo P. Fernandez
+    - Alexander C. Vibrans
+    - Alexandre A. de Oliveira
+    - Paulo I. Prado
+    - Vinícius C. Souza
+    - Marinez F. de Siqueira
+    - Hans ter Steege
 
 - year: 2023
   title: Potential aboveground biomass increase in Brazilian Atlantic Forest fragments with climate change
   venue: Global Change Biology
   doi: 10.1111/gcb.16670
   url: https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.16670
+  authors:
+    - Igor José Malfetoni Ferreira
+    - Wesley Augusto Campanharo
+    - Marisa Gesteira Fonseca
+    - Maria Isabel Sobral Escada
+    - Marcelo Trindade Nascimento
+    - Dora M. Villela
+    - Pedro Brancalion
+    - Luiz Fernando Silva Magnago
+    - Liana Oighenstein Anderson
+    - Laszlo Nagy
+    - Luiz E. O. C. Aragão
 - year: 2023
   title: Toward a forest transition across the Brazilian Atlantic Forest biome
   venue: Frontiers in Forests and Global Change
   doi: 10.3389/ffgc.2023.1071495
   url: https://www.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2023.1071495/full
+  authors:
+    - Ramon Felipe Bicudo da Silva
+    - Emilio Moran
+    - Andrés Viña
+    - James D. A. Millington
+    - Yue Dou
+    - Simone A. Vieira
+    - Maria Claudia Lopez
+    - Jianguo Liu
 - year: 2023
   title: "Carbon stock and uptake in the high-elevation tropical montane forests of the threatened Atlantic Forest hotspot: ecosystem function and effects of elevation variation"
-  venue: Science of the Total Environment
+  venue: Science of The Total Environment
+  doi: 10.1016/j.scitotenv.2023.163503
   url: https://www.sciencedirect.com/science/article/abs/pii/S0048969723021228
+  authors:
+    - Cléber R. Souza
+    - Ravi Fernandes Mariano
+    - Vinícius Andrade Maia
+    - Patrícia Vieira Pompeu
+    - Rubens Manoel dos Santos
+    - Marco Aurélio Leite Fontes
 - year: 2023
   title: Trait interactions effects on tropical tree demography depend on the environmental context
-  venue: Perspectives in Plant Ecology, Evolution and Systematics
+  venue: "Perspectives in Plant Ecology, Evolution and Systematics"
+  doi: 10.1016/j.ppees.2023.125732
   url: https://www.sciencedirect.com/science/article/pii/S1433831923000161
+  authors:
+    - Vitor de A. Kamimura
+    - Priscilla de P. Loiola
+    - Carlos P. Carmona
+    - Marco A. Assis
+    - Carlos A. Joly
+    - Flavio A.M. Santos
+    - Simone A. Vieira
+    - Luciana F. Alves
+    - Valéria F. Martins
+    - Eliana Ramos
+    - Rafael F. Ramos
+    - Francesco de Bello
 
 - year: 2022
   title: Climatic distribution of tree species in the Atlantic Forest
   venue: Biotropica
   doi: 10.1111/btp.13140
   url: https://onlinelibrary.wiley.com/doi/10.1111/btp.13140
+  authors:
+    - Joice Klipel
+    - Rodrigo Scarton Bergamin
+    - Adriane Esquivel-Muelbert
+    - Renato A. F. de Lima
+    - Alexandre Adalardo de Oliveira
+    - Paulo Inácio Prado
+    - Sandra Cristina Müller
 - year: 2022
   title: Unprecedented large-area turnover estimates for the subtropical Brazilian Atlantic Forest based on systematically-gathered data
   venue: Forest Ecology and Management
+  doi: 10.1016/j.foreco.2021.119902
   url: https://www.sciencedirect.com/science/article/pii/S0378112721009932
+  authors:
+    - Alexander Christian Vibrans
+    - Laio Zimermann Oliveira
+    - André Luís de Gasper
+    - Débora Vanessa Lingner
+    - Lauri Amândio Schorn
+    - Daniel Augusto da Silva
 - year: 2022
   title: Human impacts as the main driver of tropical forest carbon
   venue: Science Advances
   doi: 10.1126/sciadv.abl7968
   url: https://www.science.org/doi/full/10.1126/sciadv.abl7968
+  authors:
+    - Marcela Venelli Pyles
+    - Luiz Fernando Silva Magnago
+    - Vinícius Andrade Maia
+    - Bruno X. Pinho
+    - Gregory Pitta
+    - André L. de Gasper
+    - Alexander C. Vibrans
+    - Rubens Manoel dos Santos
+    - Eduardo van den Berg
+    - Renato A. F. Lima
 
 - year: 2021
-  title: Climate and large-sized trees, but not diversity, drive above-ground biomass in subtropical forests
+  title: "Climate and large-sized trees, but not diversity, drive above-ground biomass in subtropical forests"
   venue: Forest Ecology and Management
+  doi: 10.1016/j.foreco.2021.119126
   url: https://www.sciencedirect.com/science/article/pii/S0378112721002140
+  authors:
+    - Kauane Maiara Bordin
+    - Adriane Esquivel-Muelbert
+    - Rodrigo Scarton Bergamin
+    - Joice Klipel
+    - Rayana Caroline Picolotto
+    - Marcelo Araújo Frangipani
+    - Katia Janaina Zanini
+    - Marcus Vinicius Cianciaruso
+    - João André Jarenkow
+    - Cristiane Follmann Jurinitz
+    - Martin Molz
+    - Pedro Higuchi
+    - Ana Carolina da Silva
+    - Sandra Cristina Müller
 - year: 2021
   title: Potential new areas for conservation of key botanical families in the subtropical Atlantic Forest
   venue: Biodiversity and Conservation
   doi: 10.1007/s10531-021-02280-x
   url: https://link.springer.com/article/10.1007/s10531-021-02280-x
+  authors:
+    - Laio Zimermann Oliveira
+    - André Luís de Gasper
+    - Alexander Christian Vibrans
 - year: 2021
   title: Biomass models for three species with different growth forms and geographic distribution in the Brazilian Atlantic forest
   venue: Canadian Journal of Forest Research
   doi: 10.1139/cjfr-2020-0215
   url: https://cdnsciencepub.com/doi/10.1139/cjfr-2020-0215
+  authors:
+    - Heitor Felippe Uller
+    - Laio Zimermann Oliveira
+    - Aline Renata Klitzke
+    - Joberto Veloso de Freitas
+    - Alexander Christian Vibrans
 - year: 2021
   title: "Tropical forests structure and diversity: a comparison of methodological choices"
   venue: Methods in Ecology and Evolution
-  doi: 10.1111/2041-210X.13670
+  doi: 10.1111/2041-210x.13670
   url: https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13670
+  authors:
+    - Cléber Rodrigo de Souza
+    - Fernanda Coelho de Souza
+    - Vinícius A. Maia
+    - Natália de Aguiar-Campos
+    - Polyanne A. Coelho
+    - Camila L. Farrapo
+    - Alisson B. M. Santos
+    - Felipe C. Araújo
+    - Fernanda M. Gianasi
+    - Gabriela G. P. Paula
+    - Jean D. Morel
+    - Nathalle C. A. Fagundes
+    - Paulo O. Garcia
+    - Paola F. Santos
+    - Wilder B. Silva
+    - Marco A. L. Fontes
+    - Rubens M. Santos
 - year: 2021
   title: "Tree diversity in the Brazilian Atlantic Forest: biases and general patterns using different sources of information"
-  venue: Book chapter (Springer)
+  venue: "The Atlantic Forest (book chapter, Springer)"
   doi: 10.1007/978-3-030-55322-7_6
   url: https://link.springer.com/chapter/10.1007/978-3-030-55322-7_6
+  authors:
+    - Victor P. Zwiener
+    - Renato A. F. de Lima
+    - Andrea Sánchez-Tapia
+    - Diogo S. B. Rocha
+    - Marcia C. M. Marques
 - year: 2021
   title: "Co-occurrences of tropical trees in eastern South America: disentangling abiotic and biotic forces"
   venue: Plant Ecology
   doi: 10.1007/s11258-021-01143-3
   url: https://link.springer.com/article/10.1007/s11258-021-01143-3
+  authors:
+    - Emma-Liina Marjakangas
+    - Otso Ovaskainen
+    - Nerea Abrego
+    - Vidar Grøtan
+    - Alexandre A. de Oliveira
+    - Paulo I. Prado
+    - Renato A. F. de Lima
 
 - year: 2020
   title: Temporal and environmental correlates of carbon stocks in a regenerating tropical forest
   venue: Applied Vegetation Science
   doi: 10.1111/avsc.12487
   url: https://onlinelibrary.wiley.com/doi/full/10.1111/avsc.12487
+  authors:
+    - Elivane Salete Capellesso
+    - Anamaria Cequinel
+    - Renato Marques
+    - Marcia Cristina Mendes Marques
 - year: 2020
   title: The carbon sink of tropical seasonal forests in southeastern Brazil can be under threat
   venue: Science Advances
   doi: 10.1126/sciadv.abd4548
   url: https://www.science.org/doi/10.1126/sciadv.abd4548
+  authors:
+    - Vinícius Andrade Maia
+    - Alisson Borges Miranda Santos
+    - Natália de Aguiar-Campos
+    - Cléber Rodrigo de Souza
+    - Matheus Coutinho Freitas de Oliveira
+    - Polyanne Aparecida Coelho
+    - Jean Daniel Morel
+    - Lauana Silva da Costa
+    - Camila Laís Farrapo
+    - Nathalle Cristine Alencar Fagundes
+    - Gabriela Gomes Pires de Paula
+    - Paola Ferreira Santos
+    - Fernanda Moreira Gianasi
+    - Wilder Bento da Silva
+    - Fernanda de Oliveira
+    - Diego Teixeira Girardelli
+    - Felipe de Carvalho Araújo
+    - Taynara Andrade Vilela
+    - Rafaella Tavares Pereira
+    - Lidiany Carolina Arantes da Silva
+    - Gisele Cristina de Oliveira Menino
+    - Paulo Oswaldo Garcia
+    - Marco Aurélio Leite Fontes
+    - Rubens Manoel dos Santos
 - year: 2020
   title: Insights from a large-scale inventory in the southern Brazilian Atlantic Forest
   venue: Scientia Agricola
+  doi: 10.1590/1678-992x-2018-0036
   url: https://www.scielo.br/j/sa/a/kCVrLkXBJYk68FhrNsYZgxg/?lang=en
+  authors:
+    - Alexander Christian Vibrans
+    - André Luís de Gasper
+    - Paolo Moser
+    - Laio Zimermann Oliveira
+    - Débora Vanessa Lingner
+    - Lucia Sevegnani
 - year: 2020
   title: "Defining endemism levels for biodiversity conservation: tree species in the Atlantic Forest hotspot"
   venue: Biological Conservation
+  doi: 10.1016/j.biocon.2020.108825
   url: https://www.sciencedirect.com/science/article/pii/S0006320720308831
+  authors:
+    - Renato A. Ferreira de Lima
+    - Vinícius Castro Souza
+    - Marinez Ferreira de Siqueira
+    - Hans ter Steege
 - year: 2020
   title: The erosion of biodiversity and biomass in the Atlantic Forest biodiversity hotspot
   venue: Nature Communications
   doi: 10.1038/s41467-020-20217-w
   url: https://www.nature.com/articles/s41467-020-20217-w
+  authors:
+    - Renato A. F. de Lima
+    - Alexandre A. Oliveira
+    - Gregory R. Pitta
+    - André L. de Gasper
+    - Alexander C. Vibrans
+    - Jérôme Chave
+    - Hans ter Steege
+    - Paulo I. Prado
 
 - year: 2019
   title: Aboveground biomass quantification and tree-level prediction models for the Brazilian subtropical Atlantic Forest
-  # The current link points to a DOI whose journal code does not look like a
-  # forestry journal. Check the link before publishing.
+  venue: "Southern Forests: a Journal of Forest Science"
+  doi: 10.2989/00306525.2019.1581498
   url: https://www.tandfonline.com/doi/abs/10.2989/00306525.2019.1581498
+  authors:
+    - Heitor Felippe Uller
+    - Laio Zimermann Oliveira
+    - Aline Renata Klitzke
+    - Jackson Roberto Eleotério
+    - Alfredo Celso Fantini
+    - Alexander Christian Vibrans
 - year: 2019
   title: Fragmented tropical forests lose mutualistic plant–animal interactions
   venue: Diversity and Distributions
   doi: 10.1111/ddi.13010
   url: https://onlinelibrary.wiley.com/doi/full/10.1111/ddi.13010
+  authors:
+    - Emma-Liina Marjakangas
+    - Nerea Abrego
+    - Vidar Grøtan
+    - Renato A. F. de Lima
+    - Carolina Bello
+    - Ricardo S. Bovendorp
+    - Laurence Culot
+    - Érica Hasui
+    - Fernando Lima
+    - Renata Lara Muylaert
+    - Bernardo Brandão Niebuhr
+    - Alexandre A. Oliveira
+    - Lucas Augusto Pereira
+    - Paulo I. Prado
+    - Richard D. Stevens
+    - Maurício Humberto Vancine
+    - Milton Cezar Ribeiro
+    - Mauro Galetti
+    - Otso Ovaskainen
 - year: 2019
   title: "Atlantic forest and leaf traits: an overview"
   venue: Trees
   doi: 10.1007/s00468-019-01864-z
   url: https://link.springer.com/article/10.1007/s00468-019-01864-z
+  authors:
+    - Angela Pierre Vitória
+    - Luciana F. Alves
+    - Louis S. Santiago
 
 - year: 2018
   title: Loss of biodiversity and shifts in aboveground biomass drivers in tropical rainforests with different disturbance histories
   venue: Biodiversity and Conservation
   doi: 10.1007/s10531-018-1598-7
   url: https://link.springer.com/article/10.1007/s10531-018-1598-7
+  authors:
+    - Marcela V. Pyles
+    - Jamir A. Prado-Junior
+    - Luiz F. S. Magnago
+    - Alessandro de Paula
+    - João A. A. Meira-Neto
 
 - year: 2017
   title: "Linking beta diversity patterns to protected areas: lessons from the Brazilian Atlantic Rainforest"
   venue: Biodiversity and Conservation
   doi: 10.1007/s10531-017-1315-y
   url: https://link.springer.com/article/10.1007/s10531-017-1315-y
+  authors:
+    - R. S. Bergamin
+    - V. A. G. Bastazini
+    - E. Vélez-Martin
+    - V. Debastiani
+    - K. J. Zanini
+    - R. Loyola
+    - S. C. Müller
 
 - year: 2015
-  title: How much do we know about the endangered Atlantic Forest? Reviewing nearly 70 years of information on tree community surveys
+  title: "How much do we know about the endangered Atlantic Forest? Reviewing nearly 70 years of information on tree community surveys"
   venue: Biodiversity and Conservation
   doi: 10.1007/s10531-015-0953-1
   url: https://link.springer.com/article/10.1007/s10531-015-0953-1
+  authors:
+    - Renato A. F. de Lima
+    - Danilo P. Mori
+    - Gregory Pitta
+    - Melina O. Melito
+    - Carolina Bello
+    - Luiz F. Magnago
+    - Victor P. Zwiener
+    - Daniel D. Saraiva
+    - Márcia C. M. Marques
+    - Alexandre A. de Oliveira
+    - Paulo I. Prado
 
 - year: 2013
-  title: Disturbances, elevation, topography and spatial proximity drive vegetation patterns along an altitudinal gradient of a top biodiversity hotspot
+  title: "Disturbances, elevation, topography and spatial proximity drive vegetation patterns along an altitudinal gradient of a top biodiversity hotspot"
   venue: Biodiversity and Conservation
   doi: 10.1007/s10531-013-0553-x
   url: https://link.springer.com/article/10.1007/s10531-013-0553-x
+  authors:
+    - Pedro V. Eisenlohr
+    - Luciana F. Alves
+    - Luís Carlos Bernacci
+    - Maíra C. G. Padgurschi
+    - Roseli B. Torres
+    - Eduardo M. B. Prata
+    - Flavio Antonio M. dos Santos
+    - Marco Antônio Assis
+    - Eliana Ramos
+    - André Luís C. Rochelle
+    - Fernando R. Martins
+    - Mariana C. R. Campos
+    - Fernando Pedroni
+    - Maryland Sanchez
+    - Larissa S. Pereira
+    - Simone A. Vieira
+    - José Ataliba M. A. Gomes
+    - Jorge Y. Tamashiro
+    - Marcos A. S. Scaranello
+    - Cora J. Caron
+    - Carlos Alfredo Joly
 
 - year: 2011
   title: Stocks of carbon and nitrogen and partitioning between above- and belowground pools in the Brazilian coastal Atlantic Forest elevation range
   venue: Ecology and Evolution
   doi: 10.1002/ece3.41
   url: https://onlinelibrary.wiley.com/doi/10.1002/ece3.41
+  authors:
+    - Simone A. Vieira
+    - Luciana F. Alves
+    - Paulo J. Duarte-Neto
+    - Susian C. Martins
+    - Larissa G. Veiga
+    - Marcos A. Scaranello
+    - Marisa C. Picollo
+    - Plinio B. Camargo
+    - Janaina B. do Carmo
+    - Eráclito Sousa Neto
+    - Flavio A. M. Santos
+    - Carlos A. Joly
+    - Luiz A. Martinelli
 - year: 2011
   title: "Fragmentation drives tropical forest fragments to early successional states: a modelling study for Brazilian Atlantic forests"
   venue: Ecological Modelling
+  doi: 10.1016/j.ecolmodel.2011.03.038
   url: https://www.sciencedirect.com/science/article/pii/S030438001100175X
+  authors:
+    - S. Pütz
+    - J. Groeneveld
+    - L.F. Alves
+    - J.P. Metzger
+    - A. Huth
 
 - year: 2010
   title: Forest structure and live aboveground biomass variation along an elevational gradient of tropical Atlantic moist forest (Brazil)
   venue: Forest Ecology and Management
+  doi: 10.1016/j.foreco.2010.05.023
   url: https://www.sciencedirect.com/science/article/pii/S0378112710002926
+  authors:
+    - Luciana F. Alves
+    - Simone A. Vieira
+    - Marcos A. Scaranello
+    - Plinio B. Camargo
+    - Flavio A.M. Santos
+    - Carlos A. Joly
+    - Luiz A. Martinelli
 
 - year: 2008
   title: "Estimation of biomass and carbon stocks: the case of the Atlantic Forest"
   venue: Biota Neotropica
+  doi: 10.1590/s1676-06032008000200001
   url: https://www.scielo.br/j/bn/a/ZSkFp4sxCYJLTft5GrPmqVr/?lang=en
+  authors:
+    - Simone Aparecida Vieira
+    - Luciana Ferreira Alves
+    - Marcos Aidar
+    - Luciana Spinelli Araújo
+    - Tim Baker
+    - João Luís Ferreira Batista
+    - Mariana Cruz Campos
+    - Plinio Barbosa Camargo
+    - Jerome Chave
+    - Welington Braz Carvalho Delitti
+    - Niro Higuchi
+    - Euridice Honorio
+    - Carlos Alfredo Joly
+    - Michael Keller
+    - Luiz Antonio Martinelli
+    - Eduardo Arcoverde de Mattos
+    - Thiago Metzker
+    - Oliver Phillips
+    - Flavio Antonio Maes dos Santos
+    - Mônica Takako Shimabukuro
+    - Marcos Silveira
+    - Susan Elizabeth Trumbore

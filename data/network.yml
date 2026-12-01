@@ -42,7 +42,7 @@
 - id: udesc
   name: Universidade do Estado de Santa Catarina
   short: UDESC
-  place: Lages, SC          # campus to confirm
+  place: Lages, SC          # CAV/UDESC campus (confirmed for Pedro Higuchi)
   region: south
   country: Brazil
   lat: -27.79
@@ -119,7 +119,7 @@
 - id: usp
   name: Universidade de São Paulo
   short: USP
-  place: São Paulo, SP      # campus to confirm
+  place: São Paulo, SP      # campus to confirm (not found in public sources)
   region: southeast
   country: Brazil
   lat: -23.56
@@ -203,7 +203,7 @@
 - id: incaper
   name: Instituto Capixaba de Pesquisa
   short: Incaper
-  place: Vitória, ES        # name and unit to confirm
+  place: Vitória, ES        # name and unit to confirm (not found in public sources)
   region: southeast
   country: Brazil
   lat: -20.30
@@ -217,11 +217,11 @@
 - id: ifes
   name: Instituto Federal do Espírito Santo
   short: IFES
-  place: Espírito Santo     # campus to confirm
+  place: Alegre, ES         # Campus de Alegre (confirmed for Karla M. Pedra de Abreu)
   region: southeast
   country: Brazil
-  lat: -20.55
-  lon: -41.10
+  lat: -20.76
+  lon: -41.53
   members:
     - name: Karla Maria Pedra de Abreu
       scholar: https://scholar.google.com/citations?user=UyXsvZ8AAAAJ&hl=pt-BR&oi=ao
@@ -247,7 +247,7 @@
 - id: ufsb
   name: Universidade Federal do Sul da Bahia
   short: UFSB
-  place: Itabuna, BA        # campus to confirm
+  place: Itabuna, BA        # Campus Jorge Amado (confirmed for Daniel Piotto; other members not checked)
   region: northeast
   country: Brazil
   lat: -14.79
@@ -269,7 +269,7 @@
 - id: ufpb
   name: Universidade Federal da Paraíba
   short: UFPB
-  place: João Pessoa, PB    # campus to confirm
+  place: João Pessoa, PB    # campus to confirm (not found in public sources)
   region: northeast
   country: Brazil
   lat: -7.14
@@ -284,7 +284,7 @@
 - id: itv
   name: Vale Institute of Technology
   short: ITV
-  place: Belém, PA          # unit to confirm
+  place: Belém, PA          # unit to confirm (ITV has units in Belém and Ouro Preto)
   region: north
   country: Brazil
   lat: -1.45
@@ -356,14 +356,14 @@
       orcid: https://orcid.org/0000-0001-9979-6456
       lattes: http://lattes.cnpq.br/4899119545128163
 
-- id: uc
-  name: University of California
-  short: UC
-  place: California, United States   # campus to confirm
+- id: ucla
+  name: University of California, Los Angeles
+  short: UCLA
+  place: Los Angeles, United States   # Center for Tropical Research (confirmed)
   region: abroad
   country: United States
-  lat: 36.80
-  lon: -119.40
+  lat: 34.07
+  lon: -118.44
   members:
     - name: Luciana F. Alves
       scholar: https://scholar.google.com.br/citations?user=ol5nIXkAAAAJ&hl=pt-BR

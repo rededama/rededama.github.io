@@ -183,6 +183,11 @@ h1, h2, h3 { color: $canopy; letter-spacing: -0.005em; }
 .pub-title a { color: $canopy; text-decoration-color: rgba($canopy, 0.35); }
 .pub-title a:hover { color: $quaresmeira; text-decoration-color: currentColor; }
 .pub-meta { color: $moss; font-size: 0.95rem; margin-top: 0.15rem; }
+.pub-authors { font-size: 0.97rem; margin-top: 0.2rem; line-height: 1.45; color: rgba($canopy, 0.85); }
+.pub-authors .author.is-member .nm { font-weight: 700; color: $canopy; }
+.pub-authors.is-collapsed .author.overflow { display: none; }
+.pub-authors .more-authors { margin-left: 0.3rem; font-size: 0.95rem; }
+.pub-meta a.doi { color: $moss; }
 .pub-meta .venue { font-style: italic; }
 .pub-meta .doi { margin-left: 0.6rem; }
 

@@ -10,13 +10,12 @@
   const first = Math.min(...items.map((p) => Number(p.year)));
   const last = Math.max(...items.map((p) => Number(p.year)));
 %>
-<p class="lede pub-lede"><%= items.length %> papers and book chapters by network members, published between <%= first %> and <%= last %>.</p>
+<p class="lede pub-lede"><%= items.length %> papers and book chapters by network members, published between <%= first %> and <%= last %>. Names of network members are highlighted.</p>
 <div class="dama-filters">
   <label class="visually-hidden" for="pub-search">Search publications</label>
-  <input id="pub-search" class="dama-search" type="search" placeholder="Search by title, journal or year" autocomplete="off">
+  <input id="pub-search" class="dama-search" type="search" placeholder="Search by title, author, journal or year" autocomplete="off">
   <span id="pub-status" class="dama-muted" aria-live="polite"></span>
 </div>
-<div class="dama-note"><p><strong>Preview note:</strong> author lists are not filled in yet. The plan is to generate this list from a shared reference library (for example a Zotero group), so authors, journals and DOIs come straight from the references. Journal names shown here were read from each link and still need checking.</p></div>
 <p id="pub-empty" class="dama-empty" hidden>No publication matches “<span class="term"></span>”. <button type="button" id="pub-clear" class="dama-linkbtn">Clear the search</button> to see the full list.</p>
 <div class="pub-groups" data-total="<%= items.length %>">
 <% for (const y of years) { %>
@@ -26,7 +25,8 @@
     <% for (const p of byYear[y]) { %>
       <li class="pub-row">
         <div class="pub-title"><a href="<%= p.url %>" target="_blank" rel="noopener"><%= p.title %></a></div>
-        <div class="pub-meta"><% if (p.venue) { %><span class="venue"><%= p.venue %></span><% } %><% if (p.doi) { %><span class="doi">doi:<%= p.doi %></span><% } %></div>
+        <% if (p.authors && p.authors.length) { %><div class="pub-authors"><% p.authors.forEach((a, k) => { %><span class="author"><span class="nm"><%= a %></span><% if (k < p.authors.length - 1) { %><span class="sep">, </span><% } %></span><% }) %></div><% } %>
+        <div class="pub-meta"><% if (p.venue) { %><span class="venue"><%= p.venue %></span><% } %><% if (p.doi) { %><a class="doi" href="https://doi.org/<%= p.doi %>" target="_blank" rel="noopener">doi:<%= p.doi %></a><% } %></div>
       </li>
     <% } %>
     </ol>

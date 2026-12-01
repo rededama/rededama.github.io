@@ -1,0 +1,5 @@
+```{=html}
+<ul id="member-index" hidden>
+<% for (const i of items) { for (const m of (i.members || [])) { %><li><%= m.name %></li><% } } %>
+</ul>
+```

@@ -6,11 +6,18 @@ listing:
     contents: data/publications.yml
     template: assets/templates/publications.ejs
     sort: false
+  - id: member-index
+    contents: data/network.yml
+    template: assets/templates/member-index.ejs
+    sort: false
 ---
 
 ::: {.column-screen}
 ::: {.dama-wrap}
 ::: {#publications}
+:::
+
+::: {#member-index}
 :::
 
 ```{=html}

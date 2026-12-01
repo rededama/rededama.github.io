@@ -45,7 +45,12 @@ Em `data/publications.yml`, acrescente no topo (mais recentes primeiro):
   venue: Nome do periódico
   doi: 10.xxxx/xxxxx
   url: https://doi.org/10.xxxx/xxxxx
+  authors:
+    - Nome Sobrenome
+    - Outro Autor
 ```
+
+Os nomes de membros da rede (de `data/network.yml`) aparecem em negrito automaticamente: o site compara sobrenome e inicial do primeiro nome. Autores, periódicos e DOIs das 38 publicações atuais vieram da Crossref (api.crossref.org) e foram conferidos título a título.
 
 ### Publicar uma notícia
 Crie a pasta `news/posts/AAAA-MM-nome-curto/` com um `index.qmd`:
@@ -81,16 +86,16 @@ Domínio próprio (ex.: `rededama.org`): configure em **Settings → Pages → C
 
 ## Pendências antes de publicar
 
-- [ ] **Autores das publicações**: ainda não estão no `publications.yml`. Sugestão: manter uma biblioteca de grupo no Zotero e gerar a lista a partir dela.
-- [ ] **Periódicos**: os nomes foram deduzidos dos links e precisam ser conferidos.
-- [ ] **Link da publicação de 2019** sobre biomassa e modelos em nível de árvore: o DOI do site atual não parece ser de um periódico florestal; conferir.
-- [ ] **Coordenadas e campus** marcados com `# campus to confirm` em `network.yml` (UDESC, USP, IFES, UFSB, UFPB, ITV, Incaper, University of California).
+- [ ] **Coordenadas e campus** ainda marcados com `to confirm` em `network.yml`: USP (Renato Lima), UFPB (Mario Moura), ITV (Igor Broggio) e Incaper (Maurício Dan, incluindo o nome completo da instituição).
 - [ ] **E-mail de contato** da rede (páginas Data e Join).
-- [ ] **Notícias**: copiar textos completos e fotos do site atual; confirmar a data da segunda reunião.
+- [ ] **Notícias**: data da segunda reunião e fotos dos posts.
+- [ ] **Fotos da página inicial** do site antigo (se a rede quiser mantê-las).
 - [ ] **Projeto Forest dynamics**: coordenação, parcelas/dados e produtos.
 - [ ] **Catálogo de parcelas** (página Data).
 - [ ] Decidir se o site terá versão em português.
 - [ ] Remover os avisos *Preview note* das páginas.
+
+Já resolvido: autores, periódicos e DOIs das publicações (via Crossref); textos das notícias copiados do site antigo; campus confirmados para UDESC (Lages), IFES (Alegre), UFSB (Itabuna) e UCLA (Los Angeles).
 
 ## Créditos
 

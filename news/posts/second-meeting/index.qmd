@@ -1,12 +1,12 @@
 ---
 title: "Second meeting full of ideas and plans"
-description: "A second gathering of the network, full of ideas, collaboration and plans for what comes next."
+description: "A hub of creativity and collaboration, with plans taking shape."
 ---
 
-A second gathering of the network, full of ideas, collaboration and plans for what comes next.
+Our second gathering was a hub of creativity and collaboration! With many ideas exchanged and exciting plans taking shape, we're moving closer to turning visions into action. Stay tuned: great things are on the horizon!
 
 ::: {.dama-note}
-**Preview note:** the current site does not show a date for this post. Add `date:` to the top of this file once it is confirmed, and copy the full text and photos.
+**Preview note:** the previous site does not show a date for this post. Add `date:` to the top of this file once it is confirmed.
 :::
 
 [Back to all news](../../../news.qmd)

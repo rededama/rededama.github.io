@@ -49,6 +49,37 @@
     });
   }
 
+  // ---------- Publications: highlight members, shorten long author lists ----------
+  const index = document.querySelectorAll("#member-index li");
+  if (index.length) {
+    const key = (name) => {
+      const t = fold(name).replace(/[\u2010-\u2015]/g, "-").replace(/\./g, " ").split(/\s+/).filter(Boolean);
+      return t.length ? t[t.length - 1] + "|" + t[0][0] : "";
+    };
+    const members = new Set(Array.from(index).map((li) => key(li.textContent)));
+    document.querySelectorAll(".pub-authors").forEach((box) => {
+      const names = Array.from(box.querySelectorAll(".author"));
+      names.forEach((n) => { if (members.has(key(n.querySelector(".nm").textContent))) n.classList.add("is-member"); });
+      const LIMIT = 10;
+      if (names.length > LIMIT + 2) {
+        const extra = names.length - LIMIT;
+        box.classList.add("is-collapsed");
+        names.slice(LIMIT).forEach((n) => n.classList.add("overflow"));
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "dama-linkbtn more-authors";
+        btn.textContent = `and ${extra} more`;
+        btn.setAttribute("aria-expanded", "false");
+        btn.addEventListener("click", () => {
+          const open = box.classList.toggle("is-collapsed") === false;
+          btn.textContent = open ? "show fewer" : `and ${extra} more`;
+          btn.setAttribute("aria-expanded", String(open));
+        });
+        box.appendChild(btn);
+      }
+    });
+  }
+
   // ---------- Publications ----------
   const pubSearch = document.getElementById("pub-search");
   if (pubSearch) {

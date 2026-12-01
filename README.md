@@ -60,10 +60,13 @@ Em `data/network.yml`, encontre a instituição e acrescente em `members:`
 
 ```yaml
     - name: Nome Sobrenome
+      photo: people/nome-sobrenome.jpg
       scholar: https://scholar.google.com/...
       orcid: https://orcid.org/...
       lattes: http://lattes.cnpq.br/...
 ```
+
+A foto é opcional: coloque o arquivo em `assets/img/people/` (quadrado, cerca de 240 × 240 px). Sem foto, o site mostra as iniciais. As 28 fotos atuais vieram da página Team do site antigo; os outros 8 membros não tinham foto lá.
 
 Para uma instituição nova, copie um bloco inteiro (de `- id:` até o fim dos membros) e ajuste nome, cidade, região e coordenadas. Para instituições no exterior, `place-pt` guarda o nome do lugar em português. O mapa, o diretório e a contagem da página inicial se atualizam sozinhos.
 

@@ -15,7 +15,8 @@
 #   country  country name
 #   lat/lon  APPROXIMATE city-level coordinates used for the map pin.
 #            Check them, especially where the campus is not certain.
-#   members  name + optional links (scholar, orcid, lattes, web)
+#   members  name, optional photo (file in assets/img/people/, square,
+#            about 240 px) and optional links (scholar, orcid, lattes, web, linkedin)
 # ---------------------------------------------------------------
 
 # ---------- South ----------
@@ -29,6 +30,7 @@
   lon: -49.07
   members:
     - name: André Luís de Gasper
+      photo: people/andre-luis-de-gasper.jpg
       scholar: https://scholar.google.com.br/citations?user=FPXYzWkAAAAJ&hl=pt-BR
       orcid: https://orcid.org/0000-0002-1940-9581
       lattes: http://lattes.cnpq.br/7964289151492195
@@ -37,6 +39,7 @@
       orcid: https://orcid.org/0000-0002-8789-5833
       lattes: http://lattes.cnpq.br/6063800901454053
     - name: Gabriel Yan Rosa
+      photo: people/gabriel-yan-rosa.jpg
       scholar: https://scholar.google.com/citations?user=cqnyVC0AAAAJ&hl=pt-BR
       orcid: https://orcid.org/0000-0002-2236-699X
       lattes: http://lattes.cnpq.br/1277601159053724
@@ -69,12 +72,15 @@
   lon: -49.23
   members:
     - name: Márcia C. M. Marques
+      photo: people/marcia-c-m-marques.jpg
       web: https://ecologialev.wixsite.com/levufpr
     - name: Victor Pereira Zwiener
+      photo: people/victor-pereira-zwiener.jpg
       scholar: https://scholar.google.com.br/citations?user=618c958AAAAJ&hl=pt-BR
       orcid: https://orcid.org/0000-0003-1693-8960
       lattes: http://lattes.cnpq.br/8164729738574289
     - name: Elivane S. Capellesso
+      photo: people/elivane-s-capellesso.jpg
       scholar: https://scholar.google.com.br/citations?user=YUFhZ10AAAAJ&hl=en
       orcid: https://orcid.org/0000-0002-2474-9994
       lattes: http://lattes.cnpq.br/3752553827933565
@@ -89,10 +95,12 @@
   lon: -51.22
   members:
     - name: Sandra Cristina Müller
+      photo: people/sandra-cristina-muller.jpg
       scholar: https://scholar.google.com.br/citations?user=YOhnblMAAAAJ&hl=pt-BR
       orcid: https://orcid.org/0000-0002-6316-2897
       lattes: http://lattes.cnpq.br/2689581996334355
     - name: Kauane Maiara Bordin
+      photo: people/kauane-maiara-bordin.jpg
       scholar: https://scholar.google.com/citations?user=RwJPjaEAAAAJ&hl=pt-BR
       lattes: http://lattes.cnpq.br/0142759261071759
 
@@ -107,13 +115,16 @@
   lon: -47.07
   members:
     - name: Simone Aparecida Vieira
+      photo: people/simone-aparecida-vieira.jpg
       scholar: https://scholar.google.com/citations?user=sxEVweUAAAAJ&hl=en
       orcid: https://orcid.org/0000-0002-0129-4181
       lattes: http://lattes.cnpq.br/3810088438992371
     - name: Carolina Casagrande Blanco
+      photo: people/carolina-casagrande-blanco.jpg
       scholar: https://scholar.google.com/citations?user=jzWKmYQAAAAJ&hl=pt-BR
       lattes: http://lattes.cnpq.br/0803122798080992
     - name: Ramon Felipe Bicudo da Silva
+      photo: people/ramon-felipe-bicudo-da-silva.jpg
       scholar: https://scholar.google.de/citations?user=eIa-3J4AAAAJ&hl=de
       orcid: https://orcid.org/0000-0002-3480-4539
       lattes: http://lattes.cnpq.br/7875306794876223
@@ -128,6 +139,7 @@
   lon: -47.63
   members:
     - name: Renato Augusto Ferreira de Lima
+      photo: people/renato-augusto-ferreira-de-lima.jpg
       scholar: https://scholar.google.com.br/citations?user=sMQpRpMAAAAJ&hl=pt-BR
       orcid: https://orcid.org/0000-0002-1048-0138
       lattes: http://lattes.cnpq.br/2656363859708228
@@ -142,18 +154,22 @@
   lon: -44.98
   members:
     - name: Rubens Manoel dos Santos
+      photo: people/rubens-manoel-dos-santos.jpg
       scholar: https://scholar.google.com.br/citations?user=FBwqJnAAAAAJ&hl=en
       orcid: https://orcid.org/0000-0002-4075-462X
       lattes: http://lattes.cnpq.br/2792650195497758
     - name: Cléber Rodrigo de Souza
+      photo: people/cleber-rodrigo-de-souza.jpg
       scholar: https://scholar.google.com/citations?user=aJSgtusAAAAJ&hl=pt-BR
       orcid: https://orcid.org/0000-0002-4122-2748
       lattes: http://lattes.cnpq.br/1056892310025226
     - name: Fernanda Moreira Gianasi
+      photo: people/fernanda-moreira-gianasi.jpg
       scholar: https://scholar.google.com.br/citations?user=DawwccEAAAAJ&hl=pt-BR
       orcid: https://orcid.org/0000-0003-3480-6646
       lattes: http://lattes.cnpq.br/6484142476255284
     - name: Camila Laís Farrapo
+      photo: people/camila-lais-farrapo.jpg
       linkedin: https://www.linkedin.com/in/camila-farrapo-04755b62/
 
 - id: jbrj
@@ -166,6 +182,7 @@
   lon: -43.23
   members:
     - name: Pablo J. F. P. Rodrigues
+      photo: people/pablo-j-f-p-rodrigues.jpg
       scholar: https://scholar.google.com.br/citations?user=bTsj5mgAAAAJ&hl=pt-BR
       orcid: https://orcid.org/0000-0001-8054-3643
       lattes: http://lattes.cnpq.br/5143899058496106
@@ -216,6 +233,7 @@
   lon: -41.11
   members:
     - name: Maurício Lima Dan
+      photo: people/mauricio-lima-dan.jpg
       scholar: https://scholar.google.com.br/citations?user=wgYrcKwAAAAJ&hl=pt-BR
       orcid: https://orcid.org/0000-0002-1483-081X
       lattes: http://lattes.cnpq.br/4634459670843421
@@ -230,6 +248,7 @@
   lon: -41.53
   members:
     - name: Karla Maria Pedra de Abreu
+      photo: people/karla-maria-pedra-de-abreu.jpg
       scholar: https://scholar.google.com/citations?user=UyXsvZ8AAAAJ&hl=pt-BR&oi=ao
       orcid: https://orcid.org/0000-0002-2747-9758
       lattes: http://lattes.cnpq.br/0454157124995556
@@ -245,6 +264,7 @@
   lon: -54.81
   members:
     - name: Sandro Menezes Silva
+      photo: people/sandro-menezes-silva.jpg
       scholar: https://scholar.google.com.br/citations?user=n5WPlh4AAAAJ&hl=en
       orcid: https://orcid.org/0000-0001-7412-7301
       lattes: http://lattes.cnpq.br/5871222611463684
@@ -264,10 +284,12 @@
       orcid: https://orcid.org/0000-0002-6505-0098
       lattes: http://lattes.cnpq.br/0527409617518472
     - name: Luiz Magnago
+      photo: people/luiz-magnago.jpg
       scholar: https://scholar.google.com/citations?user=eOj5FKoAAAAJ&hl=pt-BR
       orcid: https://orcid.org/0000-0001-6335-754X
       lattes: http://lattes.cnpq.br/1303667412079447
     - name: Samir Rolim
+      photo: people/samir-rolim.jpg
       scholar: https://scholar.google.com/citations?user=yX4BZ_8AAAAJ&hl=en
       orcid: https://orcid.org/0000-0002-9962-8708
       lattes: http://lattes.cnpq.br/0205991461200869
@@ -282,6 +304,7 @@
   lon: -35.69
   members:
     - name: Mario Moura
+      photo: people/mario-moura.jpg
       scholar: http://scholar.google.com/citations?user=JZHsDo4AAAAJ&hl=pt-BR
       orcid: https://orcid.org/0000-0002-7369-7502
       lattes: http://lattes.cnpq.br/5336500595805051
@@ -298,10 +321,12 @@
   lon: 0.12
   members:
     - name: Adriane Esquivel-Muelbert
+      photo: people/adriane-esquivel-muelbert.jpg
       scholar: https://scholar.google.com/citations?user=d6XOOK0AAAAJ&hl=en
       orcid: https://orcid.org/0000-0001-5335-1259
       lattes: http://lattes.cnpq.br/8512762333698427
     - name: Rodrigo Scarton Bergamin
+      photo: people/rodrigo-scarton-bergamin.jpg
       scholar: https://scholar.google.com/citations?user=uAoCb5gAAAAJ&hl=en
       orcid: https://orcid.org/0000-0002-2405-9977
       lattes: http://lattes.cnpq.br/3565035787581346
@@ -317,6 +342,7 @@
   lon: 10.41
   members:
     - name: Joice Klipel
+      photo: people/joice-klipel.jpg
       scholar: https://scholar.google.com/citations?user=oG4eV9MAAAAJ&hl=pt-BR
       orcid: https://orcid.org/0000-0003-3936-9692
       lattes: http://lattes.cnpq.br/4055740127330809
@@ -332,6 +358,7 @@
   lon: -73.98
   members:
     - name: Ana Carolina Carnaval
+      photo: people/ana-carolina-carnaval.jpg
       scholar: https://scholar.google.com/citations?user=aJMTGKEAAAAJ&hl=en
       orcid: https://orcid.org/0000-0002-4399-1313
       lattes: http://lattes.cnpq.br/1268469210243345
@@ -347,6 +374,7 @@
   lon: -76.94
   members:
     - name: Matheus Henrique Nunes
+      photo: people/matheus-henrique-nunes.jpg
       scholar: https://scholar.google.com.br/citations?user=x_KpbFAAAAAJ&hl=pt-BR&oi=ao
       orcid: https://orcid.org/0000-0001-9979-6456
       lattes: http://lattes.cnpq.br/4899119545128163
@@ -362,6 +390,7 @@
   lon: -118.44
   members:
     - name: Luciana F. Alves
+      photo: people/luciana-f-alves.jpg
       scholar: https://scholar.google.com.br/citations?user=ol5nIXkAAAAJ&hl=pt-BR
       orcid: https://orcid.org/0000-0002-8944-1851
       lattes: http://lattes.cnpq.br/2192319769370175

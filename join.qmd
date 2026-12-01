@@ -19,10 +19,6 @@ description-pt: "A Rede DAMA está aberta a pesquisadores que estudam a dinâmic
     <li>how you would like to take part in the network.</li>
   </ul>
   <p>The coordination team will reply and invite you to the next network meeting.</p>
-
-  <div class="dama-note">
-    <p><strong>Preview note:</strong> the joining criteria need to be confirmed by the coordination team. An online form (for example Google Forms) can replace the e-mail if the network prefers.</p>
-  </div>
 </div>
 ```
 :::
@@ -38,10 +34,6 @@ description-pt: "A Rede DAMA está aberta a pesquisadores que estudam a dinâmic
     <li>como você gostaria de participar da rede.</li>
   </ul>
   <p>A coordenação vai responder e convidar você para a próxima reunião da rede.</p>
-
-  <div class="dama-note">
-    <p><strong>Nota da prévia:</strong> os critérios de entrada precisam ser confirmados pela coordenação. Um formulário on-line (por exemplo, Google Forms) pode substituir o e-mail, se a rede preferir.</p>
-  </div>
 </div>
 ```
 :::

@@ -14,17 +14,9 @@ description-pt: "Pesquisas feitas em conjunto por membros da rede, com dados de 
   <h2>Forest dynamics</h2>
   <div class="dama-measure">
     <p>Analyses spatial variation in tree recruitment, mortality and carbon dynamics across the Atlantic Forest.</p>
-    <dl>
-      <dt>Coordination</dt><dd class="dama-muted"><em>To be added</em></dd>
-      <dt>Plots and data</dt><dd class="dama-muted"><em>To be added</em></dd>
-      <dt>Outputs</dt><dd class="dama-muted"><em>To be added</em></dd>
-    </dl>
+    <p class="dama-muted">More details about this project will be published soon.</p>
   </div>
 </article>
-
-<div class="dama-note" style="max-width:42em">
-  <p><strong>Preview note:</strong> the project details are still being discussed by the network. Each project can carry its coordination, the plots and data it uses, and its outputs. A new project is added by copying the block above in <code>projects.qmd</code> (in both languages).</p>
-</div>
 ```
 :::
 
@@ -34,17 +26,9 @@ description-pt: "Pesquisas feitas em conjunto por membros da rede, com dados de 
   <h2>Dinâmica florestal</h2>
   <div class="dama-measure">
     <p>Analisa a variação espacial do recrutamento, da mortalidade e da dinâmica de carbono das árvores em toda a Mata Atlântica.</p>
-    <dl>
-      <dt>Coordenação</dt><dd class="dama-muted"><em>A definir</em></dd>
-      <dt>Parcelas e dados</dt><dd class="dama-muted"><em>A definir</em></dd>
-      <dt>Produtos</dt><dd class="dama-muted"><em>A definir</em></dd>
-    </dl>
+    <p class="dama-muted">Em breve publicaremos mais detalhes sobre este projeto.</p>
   </div>
 </article>
-
-<div class="dama-note" style="max-width:42em">
-  <p><strong>Nota da prévia:</strong> os detalhes do projeto ainda estão em discussão na rede. Cada projeto pode trazer sua coordenação, as parcelas e os dados que usa e seus produtos. Para incluir um projeto novo, copie o bloco acima em <code>projects.qmd</code> (nos dois idiomas).</p>
-</div>
 ```
 :::
 

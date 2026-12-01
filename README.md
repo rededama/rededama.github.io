@@ -1,8 +1,8 @@
-# Site da Rede DAMA (versão preliminar)
+# Site da Rede DAMA
 
 Site da **Rede DAMA – Rede Dinâmica Ambiental da Mata Atlântica** (em inglês, *DAMA Network – Atlantic Forest Environmental Dynamics Network*), feito com [Quarto](https://quarto.org) e pensado para ser hospedado de graça no GitHub Pages.
 
-> **Status:** prévia, ainda não publicada. Os avisos *Preview note* / *Nota da prévia* nas páginas e a lista de pendências abaixo precisam ser resolvidos antes de publicar.
+> **Status:** publicado em <https://rededama.github.io> (inglês) e <https://rededama.github.io/pt/> (português). Cada envio (`push`) para a `main` republica o site automaticamente.
 
 ## Dois idiomas
 
@@ -124,27 +124,19 @@ Texto da notícia.
 
 Esta prévia foi gerada com o Quarto 1.11.
 
-## Publicar no GitHub Pages (quando a rede aprovar)
+## Publicação
 
-A publicação usa o GitHub Actions para gerar as duas versões e enviá-las ao GitHub Pages (arquivo `.github/workflows/publish.yml`). Confira os passos na documentação do GitHub Pages antes, porque podem mudar.
-
-1. O repositório já existe: `rededama/rededama.github.io` (privado). Para publicar pelo plano gratuito, ele precisa ser tornado **público** (Settings → General → Danger Zone → Change visibility).
-2. Em **Settings → Pages → Build and deployment**, escolha **Source: GitHub Actions**.
-3. Na aba **Actions**, abra **Publish site** e clique em **Run workflow**.
-4. Para republicar automaticamente a cada envio (`push`) para a `main`, descomente as duas linhas de `push` no início de `.github/workflows/publish.yml`.
+O site é publicado pelo GitHub Actions (arquivo `.github/workflows/publish.yml`), que gera as duas versões e as envia ao GitHub Pages a cada envio (`push`) para a `main`. Também dá para publicar manualmente: aba **Actions → Publish site → Run workflow**. A configuração está em **Settings → Pages → Build and deployment → Source: GitHub Actions**, e o repositório precisa continuar **público** para o GitHub Pages funcionar no plano gratuito.
 
 Domínio próprio (ex.: `rededama.org`): configure em **Settings → Pages → Custom domain** depois de registrar o domínio, e atualize `site-url` em `_quarto-en.yml` e `_quarto-pt.yml`.
 
-## Pendências antes de publicar
+## Pendências
 
 - [ ] **Notícias**: data da segunda reunião (em discussão).
 - [ ] **Projeto Forest dynamics**: coordenação, parcelas/dados e produtos (em discussão).
 - [ ] **Catálogo de parcelas** (página Data).
-- [ ] Revisar as traduções para o português.
 - [ ] **Critérios de entrada** na rede (página Join).
-- [ ] Remover os avisos *Preview note* / *Nota da prévia* das páginas.
-
-Já resolvido: e-mail de contato (rededama.mata.atlantica@gmail.com, nas páginas Data e Join e no rodapé); versão em português com logo próprio; autores, periódicos e DOIs das publicações (via Crossref); textos e fotos das notícias, logo e fotos da página inicial copiados do site antigo; localização de todas as instituições conferida.
+- [ ] Revisar as traduções para o português.
 
 ## Créditos
 

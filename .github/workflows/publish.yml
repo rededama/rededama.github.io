@@ -1,17 +1,16 @@
 # Builds both language versions (English at the root, Portuguese in /pt/)
 # and publishes them to GitHub Pages.
 #
-# While the site is a preview, it only runs when started by hand
-# (Actions tab > Publish site > Run workflow). To publish on every push to
-# main, uncomment the two "push" lines below.
+# Runs on every push to main, and can also be started by hand
+# (Actions tab > Publish site > Run workflow).
 #
 # Requires Settings > Pages > Build and deployment > Source: GitHub Actions.
 name: Publish site
 
 on:
   workflow_dispatch:
-  # push:
-  #   branches: main
+  push:
+    branches: main
 
 permissions:
   contents: read

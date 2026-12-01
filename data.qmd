@@ -12,17 +12,7 @@ description-pt: "Compartilhar dados e metadados de parcelas é um dos objetivos 
 ```{=html}
 <div class="dama-prose">
   <h2>Plot catalogue</h2>
-  <p>A list of the permanent plots in the network, with the details needed to find a plot and ask for its data.</p>
-  <table class="dama-table">
-    <thead><tr><th>Plot</th><th>Location</th><th>Area (ha)</th><th>Censuses</th><th>Contact</th></tr></thead>
-    <tbody>
-      <tr><td>To be added</td><td>…</td><td>…</td><td>…</td><td>…</td></tr>
-      <tr><td>To be added</td><td>…</td><td>…</td><td>…</td><td>…</td></tr>
-    </tbody>
-  </table>
-  <div class="dama-note">
-    <p><strong>Preview note:</strong> to fill this table, each group sends basic metadata for its plots. The table can be built from a spreadsheet kept in the repository, and the plots can then also appear on the People map.</p>
-  </div>
+  <p>We are putting together a list of the permanent plots in the network, with the details needed to find a plot and ask for its data. It will be published on this page.</p>
 
   <h2>Using the data</h2>
   <p>The rules for using network data will be agreed by the members. Points to settle:</p>
@@ -43,17 +33,7 @@ description-pt: "Compartilhar dados e metadados de parcelas é um dos objetivos 
 ```{=html}
 <div class="dama-prose">
   <h2>Catálogo de parcelas</h2>
-  <p>Uma lista das parcelas permanentes da rede, com as informações necessárias para encontrar uma parcela e pedir seus dados.</p>
-  <table class="dama-table">
-    <thead><tr><th>Parcela</th><th>Local</th><th>Área (ha)</th><th>Censos</th><th>Contato</th></tr></thead>
-    <tbody>
-      <tr><td>A definir</td><td>…</td><td>…</td><td>…</td><td>…</td></tr>
-      <tr><td>A definir</td><td>…</td><td>…</td><td>…</td><td>…</td></tr>
-    </tbody>
-  </table>
-  <div class="dama-note">
-    <p><strong>Nota da prévia:</strong> para preencher esta tabela, cada grupo envia os metadados básicos de suas parcelas. A tabela pode ser gerada a partir de uma planilha mantida no repositório, e as parcelas também podem aparecer no mapa da página Pessoas.</p>
-  </div>
+  <p>Estamos organizando uma lista das parcelas permanentes da rede, com as informações necessárias para encontrar uma parcela e pedir seus dados. Ela será publicada nesta página.</p>
 
   <h2>Uso dos dados</h2>
   <p>As regras de uso dos dados da rede serão definidas pelos membros. Pontos a decidir:</p>

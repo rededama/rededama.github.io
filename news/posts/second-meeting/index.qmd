@@ -11,10 +11,6 @@ image: photo.jpg
 
 Our second gathering was a hub of creativity and collaboration! With many ideas exchanged and exciting plans taking shape, we're moving closer to turning visions into action. Stay tuned: great things are on the horizon!
 
-::: {.dama-note}
-**Preview note:** the date of this meeting is still being confirmed. Add `date:` to the top of this file once it is.
-:::
-
 [Back to all news](../../../news.qmd)
 :::
 
@@ -22,10 +18,6 @@ Our second gathering was a hub of creativity and collaboration! With many ideas 
 ![Membros da rede na segunda reunião.](photo.jpg){fig-alt="Grupo de pesquisadores em pé ao ar livre, entre plantas tropicais"}
 
 Nosso segundo encontro foi um espaço de criatividade e colaboração! Com muitas ideias trocadas e planos animadores ganhando forma, estamos mais perto de transformar visões em ações. Fique de olho: vem coisa boa por aí!
-
-::: {.dama-note}
-**Nota da prévia:** a data desta reunião ainda está sendo confirmada. Acrescente `date:` no topo deste arquivo quando for definida.
-:::
 
 [Voltar para todas as notícias](../../../news.qmd)
 :::

@@ -1,0 +1,10 @@
+```{=html}
+<ol class="pub-list">
+<% for (const p of items.slice(0, 4)) { %>
+  <li class="pub-row">
+    <div class="pub-title"><a href="<%= p.url %>" target="_blank" rel="noopener"><%= p.title %></a></div>
+    <div class="pub-meta"><span><%= p.year %></span><% if (p.venue) { %>, <span class="venue"><%= p.venue %></span><% } %></div>
+  </li>
+<% } %>
+</ol>
+```

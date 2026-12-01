@@ -1,0 +1,14 @@
+---
+title: "Our first meeting"
+date: 2023-07-01
+date-format: "MMMM YYYY"
+description: "The network met for the first time in July 2023."
+---
+
+Our first meeting was in July 2023.
+
+::: {.dama-note}
+**Preview note:** the full text and photos of this post still need to be copied from the current site. The exact day of the meeting is unknown, so only the month is shown.
+:::
+
+[Back to all news](../../../news.qmd)

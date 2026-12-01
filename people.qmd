@@ -1,0 +1,57 @@
+---
+title: "People"
+pagetitle: "People | Rede DAMA"
+description: "Researchers from universities and research institutes in Brazil and abroad. Select a point on the map to see who works there."
+listing:
+  - id: directory
+    contents: data/network.yml
+    template: assets/templates/network-directory.ejs
+    sort: false
+---
+
+::: {.column-screen}
+::: {.dama-wrap}
+```{=html}
+<section class="map-shell" aria-labelledby="map-title">
+  <div class="map-head">
+    <div>
+      <h2 id="map-title" class="visually-hidden">Map of member institutions</h2>
+      <p>Points mark the city of each institution, not the location of plots. Larger points mean more researchers.</p>
+    </div>
+    <div class="census-toggle" role="group" aria-label="Map extent">
+      <button type="button" data-fit="brazil" aria-pressed="true">Brazil</button>
+      <button type="button" data-fit="all" aria-pressed="false">All countries</button>
+    </div>
+  </div>
+  <div id="dama-map" aria-label="Map of member institutions"></div>
+</section>
+
+<div class="dama-filters">
+  <label class="visually-hidden" for="people-search">Search by name or institution</label>
+  <input id="people-search" class="dama-search" type="search" placeholder="Search by name or institution" autocomplete="off">
+  <div class="chip-row" role="group" aria-label="Filter by region">
+    <button type="button" class="chip" data-region-filter="all" aria-pressed="true">All</button>
+    <button type="button" class="chip" data-region-filter="south" aria-pressed="false">South</button>
+    <button type="button" class="chip" data-region-filter="southeast" aria-pressed="false">Southeast</button>
+    <button type="button" class="chip" data-region-filter="centre-west" aria-pressed="false">Centre-West</button>
+    <button type="button" class="chip" data-region-filter="northeast" aria-pressed="false">Northeast</button>
+    <button type="button" class="chip" data-region-filter="north" aria-pressed="false">North</button>
+    <button type="button" class="chip" data-region-filter="abroad" aria-pressed="false">Outside Brazil</button>
+  </div>
+</div>
+<p id="people-empty" class="dama-empty" hidden>No one matches “<span class="term"></span>” in this region. <button type="button" id="people-clear" class="dama-linkbtn">Clear the search and filters</button> to see everyone.</p>
+```
+
+::: {#directory}
+:::
+
+```{=html}
+<div style="height:4rem"></div>
+<link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+<script src="assets/vendor/leaflet/leaflet.js"></script>
+<script src="assets/map/countries.js"></script>
+<script src="assets/js/filters.js"></script>
+<script src="assets/js/people-map.js"></script>
+```
+:::
+:::

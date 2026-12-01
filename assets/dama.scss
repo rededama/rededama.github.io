@@ -1,0 +1,327 @@
+/*-- scss:defaults --*/
+
+// Palette: shaded understorey greens, with the violet of the
+// quaresmeira (Pleroma / Tibouchina) that flowers across the
+// Atlantic Forest as the single accent.
+$canopy: #13302B;       // text, dark bands
+$moss: #3E6B57;         // secondary text, lines, surviving trees
+$lichen: #EDF1EC;       // page background
+$paper: #F8FAF7;        // raised surfaces, land on the map
+$quaresmeira: #6B3FA0;  // links, actions, recruited trees
+$bark: #8C7B68;         // dead trees, muted marks
+
+$body-bg: $lichen;
+$body-color: $canopy;
+$link-color: $quaresmeira;
+$link-decoration: underline;
+$link-hover-color: darken($quaresmeira, 12%);
+
+$font-family-sans-serif: "Alegreya Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+$headings-font-family: "Alegreya", Georgia, "Times New Roman", serif;
+$font-size-base: 1.125rem;
+$line-height-base: 1.55;
+$headings-font-weight: 700;
+$headings-line-height: 1.15;
+$border-radius: 3px;
+
+$navbar-bg: $lichen;
+$navbar-fg: $canopy;
+$navbar-hl: $quaresmeira;
+$footer-bg: $canopy;
+$footer-fg: #D5E0D9;
+
+/*-- scss:rules --*/
+
+:root {
+  --canopy: #{$canopy};
+  --moss: #{$moss};
+  --lichen: #{$lichen};
+  --paper: #{$paper};
+  --quaresmeira: #{$quaresmeira};
+  --bark: #{$bark};
+  --rule: #{rgba($canopy, 0.14)};
+}
+
+body { font-feature-settings: "kern", "liga", "onum"; }
+main.content { margin-top: 0; padding-top: 0; margin-bottom: 0; }
+main.content h2 { border-bottom: 0; padding-bottom: 0; }
+
+a { text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid $quaresmeira; outline-offset: 2px; border-radius: 2px; }
+
+h1, h2, h3 { color: $canopy; letter-spacing: -0.005em; }
+
+/* ---------- Navbar ---------- */
+.navbar {
+  border-bottom: 1px solid var(--rule);
+  font-size: 1.05rem;
+  .navbar-brand .navbar-title {
+    font-family: $headings-font-family;
+    font-weight: 800;
+    font-size: 1.45rem;
+    letter-spacing: 0;
+  }
+  .nav-link { padding-left: 0.7rem !important; padding-right: 0.7rem !important; }
+  .nav-link.active { text-decoration: underline; text-underline-offset: 0.35em; text-decoration-thickness: 2px; }
+  .navbar-nav.ms-auto .nav-link,
+  #navbarCollapse .navbar-nav:last-child .nav-link[href$="join.html"] {
+    border: 1.5px solid $canopy;
+    border-radius: 999px;
+    padding: 0.3rem 1rem !important;
+    margin-left: 0.5rem;
+  }
+}
+
+.navbar > .navbar-container, .navbar > .container-fluid { max-width: calc(1160px + 1.5rem); margin: 0 auto; padding-left: 1.5rem; padding-right: 1.5rem; }
+#title-block-header .quarto-title-meta-heading { text-transform: none !important; letter-spacing: 0 !important; }
+
+/* ---------- Layout ---------- */
+.dama-wrap { max-width: 1160px; margin: 0 auto; padding: 0 1.5rem; }
+.dama-band { padding: 4rem 0; border-top: 1px solid var(--rule); }
+.dama-split {
+  display: grid;
+  align-items: start;
+  grid-template-columns: 13rem minmax(0, 1fr);
+  gap: 1rem 3rem;
+  > h2 { font-size: 1.9rem; margin: 0; }
+}
+.dama-measure { max-width: 40em; }
+.dama-muted { color: $moss; }
+.dama-small { font-size: 0.95rem; }
+
+.dama-pagehead {
+  padding: 3.5rem 0 2.25rem;
+  h1 { font-family: $headings-font-family; font-weight: 800; font-size: clamp(2.3rem, 4.2vw, 3.4rem); line-height: 1.05; margin: 0 0 0.9rem; }
+  .lede { font-size: 1.28rem; max-width: 38em; margin: 0; }
+}
+
+/* ---------- Buttons ---------- */
+.dama-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+.dama-btn {
+  display: inline-block;
+  font-weight: 500;
+  padding: 0.6rem 1.25rem;
+  border-radius: 999px;
+  text-decoration: none;
+  border: 1.5px solid $canopy;
+  color: $canopy;
+  line-height: 1.3;
+  &:hover { background: rgba($canopy, 0.06); text-decoration: none; color: $canopy; }
+  &.primary { background: $quaresmeira; border-color: $quaresmeira; color: #fff; }
+  &.primary:hover { background: darken($quaresmeira, 8%); color: #fff; }
+}
+
+/* ---------- Home: hero ---------- */
+.dama-hero { padding: 4.5rem 0 4rem; }
+.dama-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 3.5rem;
+  align-items: center;
+}
+.dama-hero h1 {
+  font-family: $headings-font-family;
+  font-weight: 800;
+  font-size: clamp(2.6rem, 5.2vw, 4.3rem);
+  line-height: 1.0;
+  letter-spacing: -0.015em;
+  margin: 0 0 1.4rem;
+  max-width: 13.5ch;
+}
+.dama-hero .lede { font-size: 1.3rem; line-height: 1.5; max-width: 32em; margin: 0; }
+.dama-hero .network-name { margin: 0 0 1.25rem; color: $moss; font-size: 1.05rem; }
+
+/* Stem map of an illustrative permanent plot */
+.stem-plot {
+  margin: 0;
+  background: $paper;
+  border: 1px solid var(--rule);
+  padding: 1.1rem 1.1rem 0.9rem;
+  svg { display: block; width: 100%; height: auto; }
+  .grid line { stroke: rgba($canopy, 0.12); stroke-width: 0.18; }
+  .frame { fill: none; stroke: rgba($canopy, 0.45); stroke-width: 0.3; }
+  .tree { transition: r 900ms ease, fill-opacity 900ms ease, stroke-opacity 900ms ease, opacity 900ms ease; }
+  .tree.alive { fill: $moss; fill-opacity: 0.78; stroke: $paper; stroke-width: 0.15; }
+  .tree.dead { fill: $bark; fill-opacity: 0; stroke: $bark; stroke-width: 0.28; stroke-dasharray: 0.5 0.4; }
+  .tree.recruit { fill: $quaresmeira; fill-opacity: 0.95; stroke: none; }
+  .tree.recruit.hidden { opacity: 0; }
+}
+.stem-controls {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+  gap: 0.6rem 1rem; margin-top: 0.8rem; font-size: 0.95rem;
+}
+.census-toggle {
+  display: inline-flex; border: 1.5px solid $canopy; border-radius: 999px; overflow: hidden;
+  button { border: 0; background: transparent; color: $canopy; padding: 0.25rem 0.85rem; font: inherit; cursor: pointer; }
+  button[aria-pressed="true"] { background: $canopy; color: $lichen; }
+}
+.stem-legend { display: flex; gap: 0.9rem; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; color: $canopy; }
+.stem-legend li { display: inline-flex; align-items: center; gap: 0.35rem; }
+.stem-legend .key { width: 0.8rem; height: 0.8rem; border-radius: 50%; display: inline-block; }
+.key.alive { background: $moss; }
+.key.dead { border: 1.5px dashed $bark; }
+.key.recruit { background: $quaresmeira; }
+.stem-plot figcaption { margin-top: 0.7rem; font-size: 0.92rem; color: $moss; line-height: 1.45; }
+
+/* ---------- Home: aims ---------- */
+.dama-aims {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 3rem;
+  h3 { font-size: 1.3rem; margin: 0 0 0.4rem; }
+  p { margin: 0; }
+}
+
+/* ---------- Network summary ---------- */
+.network-sentence { font-family: $headings-font-family; font-weight: 500; font-size: clamp(1.6rem, 2.6vw, 2.1rem); line-height: 1.25; margin: 0 0 1rem; max-width: 26em; }
+.inst-inline { color: $moss; margin: 0 0 1.25rem; max-width: 52em; }
+
+/* ---------- Publication rows ---------- */
+.pub-list { list-style: none; margin: 0; padding: 0; }
+.pub-row { padding: 0.85rem 0; border-top: 1px solid var(--rule); }
+.pub-row:first-child { border-top: 0; padding-top: 0; }
+.pub-title { font-weight: 500; font-size: 1.08rem; line-height: 1.4; }
+.pub-title a { color: $canopy; text-decoration-color: rgba($canopy, 0.35); }
+.pub-title a:hover { color: $quaresmeira; text-decoration-color: currentColor; }
+.pub-meta { color: $moss; font-size: 0.95rem; margin-top: 0.15rem; }
+.pub-meta .venue { font-style: italic; }
+.pub-meta .doi { margin-left: 0.6rem; }
+
+.pub-year-group {
+  display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 0 2rem;
+  padding: 1.5rem 0; border-top: 1px solid var(--rule);
+  .pub-year { font-family: $headings-font-family; font-weight: 800; font-size: 2.2rem; line-height: 1; color: $moss; margin: 0; position: sticky; top: 5rem; align-self: start; }
+}
+
+/* ---------- News rows ---------- */
+.news-list { list-style: none; margin: 0; padding: 0; }
+.news-row { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 0 1.5rem; padding: 1rem 0; border-top: 1px solid var(--rule); }
+.news-row:first-child { border-top: 0; padding-top: 0; }
+.news-date { color: $moss; font-size: 0.98rem; }
+.news-title { font-family: $headings-font-family; font-weight: 700; font-size: 1.3rem; line-height: 1.25; }
+.news-title a { color: $canopy; text-decoration: none; }
+.news-title a:hover { color: $quaresmeira; text-decoration: underline; }
+.news-desc { margin: 0.25rem 0 0; }
+
+/* ---------- Join band ---------- */
+.dama-join { background: $canopy; color: $lichen; padding: 4rem 0; }
+.dama-join h2 { color: $lichen; font-size: clamp(1.8rem, 3vw, 2.4rem); max-width: 22em; margin: 0 0 0.9rem; }
+.dama-join p { max-width: 40em; }
+.dama-join .dama-btn { border-color: $lichen; color: $canopy; background: $lichen; }
+.dama-join .dama-btn:hover { background: #fff; }
+
+/* ---------- Filters ---------- */
+.dama-filters { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: center; margin: 0 0 1.5rem; }
+.dama-search {
+  flex: 1 1 18rem; max-width: 26rem;
+  font: inherit; padding: 0.55rem 0.9rem; border: 1.5px solid rgba($canopy, 0.45); border-radius: 999px; background: $paper; color: $canopy;
+  &::placeholder { color: rgba($canopy, 0.55); }
+  &:focus { outline: 3px solid $quaresmeira; outline-offset: 1px; border-color: $canopy; }
+}
+.chip-row { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.chip {
+  font: inherit; font-size: 0.98rem; padding: 0.3rem 0.85rem; border-radius: 999px; cursor: pointer;
+  border: 1.5px solid rgba($canopy, 0.35); background: transparent; color: $canopy;
+  &[aria-pressed="true"] { background: $canopy; border-color: $canopy; color: $lichen; }
+  &:hover { border-color: $canopy; }
+}
+.dama-empty { padding: 2rem 0; color: $moss; }
+.dama-empty[hidden] { display: none; }
+.dama-linkbtn { font: inherit; background: none; border: 0; padding: 0; color: $quaresmeira; text-decoration: underline; cursor: pointer; }
+
+/* ---------- People: map ---------- */
+.map-shell { position: relative; margin-bottom: 2.5rem; }
+.map-head { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 0.5rem 1rem; margin-bottom: 0.6rem; }
+.map-head p { margin: 0; color: $moss; font-size: 0.98rem; }
+#dama-map { height: 500px; border: 1px solid var(--rule); background: #D9E4E0; }
+.leaflet-container { font-family: $font-family-sans-serif; font-size: 0.95rem; }
+.leaflet-popup-content-wrapper { border-radius: 4px; }
+.leaflet-popup-content { margin: 0.8rem 1rem; line-height: 1.4; }
+.leaflet-popup-content h4 { font-family: $headings-font-family; font-size: 1.1rem; margin: 0 0 0.25rem; }
+.leaflet-popup-content ul { margin: 0.35rem 0 0.4rem; padding-left: 1.1rem; }
+.leaflet-tooltip { font-family: $font-family-sans-serif; font-size: 0.9rem; }
+
+/* ---------- People: directory ---------- */
+.region-head { font-size: 1.55rem; margin: 2.5rem 0 0.25rem; padding-bottom: 0.4rem; border-bottom: 2px solid $canopy; }
+.region-head:first-child { margin-top: 0; }
+.inst {
+  display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr); gap: 0.5rem 2.5rem;
+  padding: 1.2rem 0; border-top: 1px solid var(--rule);
+  scroll-margin-top: 6rem;
+  transition: background-color 600ms ease;
+}
+.region-head + .inst { border-top: 0; }
+.inst.is-flash { background: rgba($quaresmeira, 0.08); }
+.inst h3 { font-size: 1.22rem; margin: 0 0 0.15rem; line-height: 1.25; }
+.inst .place { color: $moss; font-size: 0.98rem; margin: 0; }
+.member-list { list-style: none; margin: 0; padding: 0; }
+.member { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.1rem 1rem; padding: 0.3rem 0; }
+.member + .member { border-top: 1px dotted rgba($canopy, 0.2); }
+.member .name { font-weight: 500; }
+.member .links { display: flex; gap: 0.75rem; font-size: 0.95rem; }
+.member .links a { color: $moss; }
+.member .links a:hover { color: $quaresmeira; }
+
+/* ---------- Generic content pages ---------- */
+.dama-prose { max-width: 42em; }
+.dama-prose h2 { font-size: 1.75rem; margin: 2.5rem 0 0.75rem; }
+.dama-prose h3 { font-size: 1.3rem; margin: 1.75rem 0 0.5rem; }
+.dama-note {
+  border-left: 3px solid $quaresmeira; background: $paper; padding: 0.85rem 1.1rem; margin: 1.5rem 0; font-size: 1rem;
+  p:last-child { margin-bottom: 0; }
+}
+.dama-table { width: 100%; border-collapse: collapse; font-size: 1rem; margin: 1rem 0 0.5rem; }
+.dama-table th { text-align: left; font-weight: 700; border-bottom: 2px solid $canopy; padding: 0.45rem 0.6rem 0.45rem 0; }
+.dama-table td { border-bottom: 1px solid var(--rule); padding: 0.5rem 0.6rem 0.5rem 0; color: rgba($canopy, 0.55); }
+.project {
+  display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 0.5rem 3rem; padding: 2rem 0; border-top: 1px solid var(--rule);
+  h2 { font-size: 1.75rem; margin: 0; }
+  dl { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 0.5rem 1.5rem; margin: 1.25rem 0 0; }
+  dt { font-weight: 700; }
+  dd { margin: 0; }
+}
+
+/* ---------- Page titles (Quarto title block) ---------- */
+$gutter: unquote("max(1.5rem, calc((100% - 1160px) / 2 + 1.5rem))");
+#title-block-header {
+  grid-column: screen-start / screen-end !important;
+  max-width: none !important; width: auto !important; margin: 0 !important;
+  padding: 3.5rem $gutter 2rem !important;
+}
+#title-block-header .quarto-title h1.title {
+  font-family: $headings-font-family; font-weight: 800; font-size: clamp(2.3rem, 4.2vw, 3.4rem);
+  line-height: 1.05; letter-spacing: -0.01em; margin: 0 0 0.9rem;
+}
+#title-block-header .description p, #title-block-header .description { font-size: 1.28rem; max-width: 38em; margin: 0; }
+#title-block-header .quarto-title-meta { margin-top: 1rem; color: $moss; }
+#title-block-header .quarto-title-meta-heading { font-weight: 700; text-transform: none; letter-spacing: 0; font-size: 0.95rem; }
+.pub-lede { font-size: 1.28rem; max-width: 38em; margin: -1.25rem 0 1.75rem; }
+main.content > p, main.content > div.dama-note, main.content > .dama-note { max-width: 40em; }
+
+/* News posts */
+.quarto-title-block + * { }
+body:not(.fullcontent) .post-body { max-width: 1160px; }
+
+/* ---------- Footer ---------- */
+footer.footer { background: $canopy; }
+footer.footer .nav-footer { border-top: 0; padding: 2.25rem $gutter !important; font-size: 0.98rem; line-height: 1.5; margin-top: 0; }
+.nav-footer a { color: #fff; }
+.nav-footer-left, .nav-footer-right { text-align: left; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .dama-hero { padding: 2.5rem 0 3rem; }
+  .dama-hero-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .dama-split, .project { grid-template-columns: 1fr; }
+  .dama-aims { grid-template-columns: 1fr; gap: 1.5rem; }
+  .inst { grid-template-columns: 1fr; }
+  .pub-year-group { grid-template-columns: 1fr; gap: 0.6rem; }
+  .pub-year-group .pub-year { position: static; font-size: 1.8rem; }
+  .news-row { grid-template-columns: 1fr; }
+  #dama-map { height: 380px; }
+  .project dl { grid-template-columns: 1fr; gap: 0.15rem; }
+  .project dd { margin-bottom: 0.6rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stem-plot .tree, .inst { transition: none !important; }
+}

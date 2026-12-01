@@ -1,0 +1,39 @@
+---
+title: "Data"
+pagetitle: "Data | Rede DAMA"
+description: "Sharing plot data and metadata is one of the network's core aims. This page will hold the catalogue of plots in the network and the rules for using their data."
+---
+
+::: {.column-screen}
+::: {.dama-wrap}
+```{=html}
+<div class="dama-prose">
+  <h2>Plot catalogue</h2>
+  <p>A list of the permanent plots in the network, with the details needed to find a plot and ask for its data.</p>
+  <table class="dama-table">
+    <thead><tr><th>Plot</th><th>Location</th><th>Area (ha)</th><th>Censuses</th><th>Contact</th></tr></thead>
+    <tbody>
+      <tr><td>To be added</td><td>…</td><td>…</td><td>…</td><td>…</td></tr>
+      <tr><td>To be added</td><td>…</td><td>…</td><td>…</td><td>…</td></tr>
+    </tbody>
+  </table>
+  <div class="dama-note">
+    <p><strong>Preview note:</strong> to fill this table, each group sends basic metadata for its plots. The table can be built from a spreadsheet kept in the repository, and the plots can then also appear on the People map.</p>
+  </div>
+
+  <h2>Using the data</h2>
+  <p>The rules for using network data will be agreed by the members. Points to settle:</p>
+  <ul>
+    <li>who can request data, and how requests are approved;</li>
+    <li>authorship and acknowledgement for the people who collected the data;</li>
+    <li>whether data are shared openly or on request, and after what embargo;</li>
+    <li>where datasets are archived, for example a repository that issues DOIs.</li>
+  </ul>
+
+  <h2>Requesting data</h2>
+  <p>Until the catalogue is online, write to the coordination team at <strong>[network e-mail]</strong> describing the data you need and what you plan to do with it.</p>
+</div>
+<div style="height:4rem"></div>
+```
+:::
+:::

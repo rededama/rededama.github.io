@@ -1,0 +1,32 @@
+```{=html}
+<%
+  const regionLabel = { "south": "South", "southeast": "Southeast", "centre-west": "Centre-West", "northeast": "Northeast", "north": "North", "abroad": "Outside Brazil" };
+  let current = null;
+  const linkLabel = { scholar: "Scholar", orcid: "ORCID", lattes: "Lattes", web: "Website", linkedin: "LinkedIn" };
+%>
+<div class="directory">
+<% for (const i of items) { %>
+  <% if (i.region !== current) { current = i.region; %>
+  <h2 class="region-head" data-region-head="<%= i.region %>"><%= regionLabel[i.region] || i.region %></h2>
+  <% } %>
+  <article class="inst" id="inst-<%= i.id %>" data-region="<%= i.region %>" data-lat="<%= i.lat %>" data-lon="<%= i.lon %>" data-short="<%= i.short %>" data-country="<%= i.country %>">
+    <div>
+      <h3><%= i.name %></h3>
+      <p class="place"><%= i.place.startsWith(i.short) ? i.place : i.short + ", " + i.place %></p>
+    </div>
+    <ul class="member-list">
+    <% for (const m of (i.members || [])) { %>
+      <li class="member">
+        <span class="name"><%= m.name %></span>
+        <span class="links">
+        <% for (const key of ["scholar", "orcid", "lattes", "web", "linkedin"]) { if (m[key]) { %>
+          <a href="<%= m[key] %>" target="_blank" rel="noopener" aria-label="<%= linkLabel[key] %> profile of <%= m.name %>"><%= linkLabel[key] %></a>
+        <% } } %>
+        </span>
+      </li>
+    <% } %>
+    </ul>
+  </article>
+<% } %>
+</div>
+```

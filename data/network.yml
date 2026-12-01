@@ -1,0 +1,371 @@
+# Rede DAMA: institutions and members
+# ---------------------------------------------------------------
+# One entry per institution, members listed inside it.
+# This single file feeds the People page (map + directory) and the
+# network summary on the home page.
+#
+# Fields
+#   id       short unique key (no spaces)
+#   name     institution name as it should appear on the site
+#   short    acronym
+#   place    city / state or country shown under the name
+#   region   south | southeast | centre-west | northeast | north | abroad
+#   country  country name
+#   lat/lon  APPROXIMATE city-level coordinates used for the map pin.
+#            Check them, especially where the campus is not certain.
+#   members  name + optional links (scholar, orcid, lattes, web)
+# ---------------------------------------------------------------
+
+# ---------- South ----------
+- id: furb
+  name: Universidade Regional de Blumenau
+  short: FURB
+  place: Blumenau, SC
+  region: south
+  country: Brazil
+  lat: -26.92
+  lon: -49.07
+  members:
+    - name: André Luís de Gasper
+      scholar: https://scholar.google.com.br/citations?user=FPXYzWkAAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0002-1940-9581
+      lattes: http://lattes.cnpq.br/7964289151492195
+    - name: Alexander C. Vibrans
+      scholar: https://scholar.google.com.br/citations?user=HzKGK5AAAAAJ&hl=en
+      orcid: https://orcid.org/0000-0002-8789-5833
+      lattes: http://lattes.cnpq.br/6063800901454053
+    - name: Gabriel Yan Rosa
+      scholar: https://scholar.google.com/citations?user=cqnyVC0AAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0002-2236-699X
+      lattes: http://lattes.cnpq.br/1277601159053724
+
+- id: udesc
+  name: Universidade do Estado de Santa Catarina
+  short: UDESC
+  place: Lages, SC          # campus to confirm
+  region: south
+  country: Brazil
+  lat: -27.79
+  lon: -50.30
+  members:
+    - name: Pedro Higuchi
+      scholar: https://scholar.google.com/citations?user=r_BAbBYAAAAJ&hl=en
+      orcid: https://orcid.org/0000-0002-3855-555X
+      lattes: http://lattes.cnpq.br/0068554244216474
+    - name: Ana Carolina da Silva
+      scholar: https://scholar.google.com/citations?user=nn4ht1sAAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0002-1285-640X
+      lattes: http://lattes.cnpq.br/7913281228807266
+
+- id: ufpr
+  name: Universidade Federal do Paraná
+  short: UFPR
+  place: Curitiba, PR
+  region: south
+  country: Brazil
+  lat: -25.45
+  lon: -49.23
+  members:
+    - name: Márcia C. M. Marques
+      web: https://ecologialev.wixsite.com/levufpr
+    - name: Victor Pereira Zwiener
+      scholar: https://scholar.google.com.br/citations?user=618c958AAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0003-1693-8960
+      lattes: http://lattes.cnpq.br/8164729738574289
+    - name: Elivane S. Capellesso
+      scholar: https://scholar.google.com.br/citations?user=YUFhZ10AAAAJ&hl=en
+      orcid: https://orcid.org/0000-0002-2474-9994
+      lattes: http://lattes.cnpq.br/3752553827933565
+
+- id: ufrgs
+  name: Universidade Federal do Rio Grande do Sul
+  short: UFRGS
+  place: Porto Alegre, RS
+  region: south
+  country: Brazil
+  lat: -30.03
+  lon: -51.22
+  members:
+    - name: Sandra Cristina Müller
+      scholar: https://scholar.google.com.br/citations?user=YOhnblMAAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0002-6316-2897
+      lattes: http://lattes.cnpq.br/2689581996334355
+    - name: Kauane Maiara Bordin
+      scholar: https://scholar.google.com/citations?user=RwJPjaEAAAAJ&hl=pt-BR
+      lattes: http://lattes.cnpq.br/0142759261071759
+
+# ---------- Southeast ----------
+- id: unicamp
+  name: Universidade Estadual de Campinas
+  short: UNICAMP
+  place: Campinas, SP
+  region: southeast
+  country: Brazil
+  lat: -22.82
+  lon: -47.07
+  members:
+    - name: Simone Aparecida Vieira
+      scholar: https://scholar.google.com/citations?user=sxEVweUAAAAJ&hl=en
+      orcid: https://orcid.org/0000-0002-0129-4181
+      lattes: http://lattes.cnpq.br/3810088438992371
+    - name: Carolina Casagrande Blanco
+      scholar: https://scholar.google.com/citations?user=jzWKmYQAAAAJ&hl=pt-BR
+      lattes: http://lattes.cnpq.br/0803122798080992
+    - name: Ramon Felipe Bicudo da Silva
+      scholar: https://scholar.google.de/citations?user=eIa-3J4AAAAJ&hl=de
+      orcid: https://orcid.org/0000-0002-3480-4539
+      lattes: http://lattes.cnpq.br/7875306794876223
+
+- id: usp
+  name: Universidade de São Paulo
+  short: USP
+  place: São Paulo, SP      # campus to confirm
+  region: southeast
+  country: Brazil
+  lat: -23.56
+  lon: -46.73
+  members:
+    - name: Renato Augusto Ferreira de Lima
+      scholar: https://scholar.google.com.br/citations?user=sMQpRpMAAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0002-1048-0138
+      lattes: http://lattes.cnpq.br/2656363859708228
+
+- id: ufla
+  name: Universidade Federal de Lavras
+  short: UFLA
+  place: Lavras, MG
+  region: southeast
+  country: Brazil
+  lat: -21.23
+  lon: -44.98
+  members:
+    - name: Rubens Manoel dos Santos
+      scholar: https://scholar.google.com.br/citations?user=FBwqJnAAAAAJ&hl=en
+      orcid: https://orcid.org/0000-0002-4075-462X
+      lattes: http://lattes.cnpq.br/2792650195497758
+    - name: Cléber Rodrigo de Souza
+      scholar: https://scholar.google.com/citations?user=aJSgtusAAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0002-4122-2748
+      lattes: http://lattes.cnpq.br/1056892310025226
+    - name: Fernanda Moreira Gianasi
+      scholar: https://scholar.google.com.br/citations?user=DawwccEAAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0003-3480-6646
+      lattes: http://lattes.cnpq.br/6484142476255284
+    - name: Camila Laís Farrapo
+      linkedin: https://www.linkedin.com/in/camila-farrapo-04755b62/
+
+- id: jbrj
+  name: Instituto de Pesquisas Jardim Botânico do Rio de Janeiro
+  short: JBRJ
+  place: Rio de Janeiro, RJ
+  region: southeast
+  country: Brazil
+  lat: -22.97
+  lon: -43.23
+  members:
+    - name: Pablo J. F. P. Rodrigues
+      scholar: https://scholar.google.com.br/citations?user=bTsj5mgAAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0001-8054-3643
+      lattes: http://lattes.cnpq.br/5143899058496106
+
+- id: ufrrj
+  name: Universidade Federal Rural do Rio de Janeiro
+  short: UFRRJ
+  place: Seropédica, RJ
+  region: southeast
+  country: Brazil
+  lat: -22.76
+  lon: -43.69
+  members:
+    - name: Rodolfo C. R. Abreu
+      scholar: https://scholar.google.com/citations?user=demlf7tnMZ4C&hl=en
+      orcid: https://orcid.org/0000-0002-8797-4654
+      lattes: http://lattes.cnpq.br/8289532949210116
+
+- id: uenf
+  name: Universidade Estadual do Norte Fluminense Darcy Ribeiro
+  short: UENF
+  place: Campos dos Goytacazes, RJ
+  region: southeast
+  country: Brazil
+  lat: -21.76
+  lon: -41.29
+  members:
+    - name: Marcelo Trindade Nascimento
+      scholar: https://scholar.google.com.br/citations?user=D5Peey4AAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0003-4492-3344
+      lattes: http://lattes.cnpq.br/3704305950005564
+    - name: Dora Maria Villela
+      scholar: https://scholar.google.com.br/citations?user=_f24t5YAAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0002-3507-0186
+      lattes: http://lattes.cnpq.br/4385307852514638
+
+- id: incaper
+  name: Instituto Capixaba de Pesquisa
+  short: Incaper
+  place: Vitória, ES        # name and unit to confirm
+  region: southeast
+  country: Brazil
+  lat: -20.30
+  lon: -40.30
+  members:
+    - name: Maurício Lima Dan
+      scholar: https://scholar.google.com.br/citations?user=wgYrcKwAAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0002-1483-081X
+      lattes: http://lattes.cnpq.br/4634459670843421
+
+- id: ifes
+  name: Instituto Federal do Espírito Santo
+  short: IFES
+  place: Espírito Santo     # campus to confirm
+  region: southeast
+  country: Brazil
+  lat: -20.55
+  lon: -41.10
+  members:
+    - name: Karla Maria Pedra de Abreu
+      scholar: https://scholar.google.com/citations?user=UyXsvZ8AAAAJ&hl=pt-BR&oi=ao
+      orcid: https://orcid.org/0000-0002-2747-9758
+      lattes: http://lattes.cnpq.br/0454157124995556
+
+# ---------- Centre-West ----------
+- id: ufgd
+  name: Universidade Federal da Grande Dourados
+  short: UFGD
+  place: Dourados, MS
+  region: centre-west
+  country: Brazil
+  lat: -22.22
+  lon: -54.81
+  members:
+    - name: Sandro Menezes Silva
+      scholar: https://scholar.google.com.br/citations?user=n5WPlh4AAAAJ&hl=en
+      orcid: https://orcid.org/0000-0001-7412-7301
+      lattes: http://lattes.cnpq.br/5871222611463684
+
+# ---------- Northeast ----------
+- id: ufsb
+  name: Universidade Federal do Sul da Bahia
+  short: UFSB
+  place: Itabuna, BA        # campus to confirm
+  region: northeast
+  country: Brazil
+  lat: -14.79
+  lon: -39.28
+  members:
+    - name: Daniel Piotto
+      scholar: https://scholar.google.com/citations?user=BF1ECe0AAAAJ&hl=en
+      orcid: https://orcid.org/0000-0002-6505-0098
+      lattes: http://lattes.cnpq.br/0527409617518472
+    - name: Luiz Magnago
+      scholar: https://scholar.google.com/citations?user=eOj5FKoAAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0001-6335-754X
+      lattes: http://lattes.cnpq.br/1303667412079447
+    - name: Samir Rolim
+      scholar: https://scholar.google.com/citations?user=yX4BZ_8AAAAJ&hl=en
+      orcid: https://orcid.org/0000-0002-9962-8708
+      lattes: http://lattes.cnpq.br/0205991461200869
+
+- id: ufpb
+  name: Universidade Federal da Paraíba
+  short: UFPB
+  place: João Pessoa, PB    # campus to confirm
+  region: northeast
+  country: Brazil
+  lat: -7.14
+  lon: -34.85
+  members:
+    - name: Mario Moura
+      scholar: http://scholar.google.com/citations?user=JZHsDo4AAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0002-7369-7502
+      lattes: http://lattes.cnpq.br/5336500595805051
+
+# ---------- North ----------
+- id: itv
+  name: Vale Institute of Technology
+  short: ITV
+  place: Belém, PA          # unit to confirm
+  region: north
+  country: Brazil
+  lat: -1.45
+  lon: -48.47
+  members:
+    - name: Igor Broggio
+      scholar: https://scholar.google.com/citations?user=zniWeRUAAAAJ&hl=en
+      orcid: https://orcid.org/0000-0002-9045-9135
+      lattes: http://lattes.cnpq.br/1122647301668553
+
+# ---------- Abroad ----------
+- id: cambridge
+  name: University of Cambridge
+  short: Cambridge
+  place: Cambridge, United Kingdom
+  region: abroad
+  country: United Kingdom
+  lat: 52.20
+  lon: 0.12
+  members:
+    - name: Adriane Esquivel-Muelbert
+      scholar: https://scholar.google.com/citations?user=d6XOOK0AAAAJ&hl=en
+      orcid: https://orcid.org/0000-0001-5335-1259
+      lattes: http://lattes.cnpq.br/8512762333698427
+    - name: Rodrigo Scarton Bergamin
+      scholar: https://scholar.google.com/citations?user=uAoCb5gAAAAJ&hl=en
+      orcid: https://orcid.org/0000-0002-2405-9977
+      lattes: http://lattes.cnpq.br/3565035787581346
+
+- id: leuphana
+  name: Leuphana University of Lüneburg
+  short: Leuphana
+  place: Lüneburg, Germany
+  region: abroad
+  country: Germany
+  lat: 53.25
+  lon: 10.41
+  members:
+    - name: Joice Klipel
+      scholar: https://scholar.google.com/citations?user=oG4eV9MAAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0003-3936-9692
+      lattes: http://lattes.cnpq.br/4055740127330809
+
+- id: cuny
+  name: City University of New York
+  short: CUNY
+  place: New York, United States
+  region: abroad
+  country: United States
+  lat: 40.75
+  lon: -73.98
+  members:
+    - name: Ana Carolina Carnaval
+      scholar: https://scholar.google.com/citations?user=aJMTGKEAAAAJ&hl=en
+      orcid: https://orcid.org/0000-0002-4399-1313
+      lattes: http://lattes.cnpq.br/1268469210243345
+
+- id: umd
+  name: University of Maryland
+  short: UMD
+  place: College Park, United States
+  region: abroad
+  country: United States
+  lat: 38.99
+  lon: -76.94
+  members:
+    - name: Matheus Henrique Nunes
+      scholar: https://scholar.google.com.br/citations?user=x_KpbFAAAAAJ&hl=pt-BR&oi=ao
+      orcid: https://orcid.org/0000-0001-9979-6456
+      lattes: http://lattes.cnpq.br/4899119545128163
+
+- id: uc
+  name: University of California
+  short: UC
+  place: California, United States   # campus to confirm
+  region: abroad
+  country: United States
+  lat: 36.80
+  lon: -119.40
+  members:
+    - name: Luciana F. Alves
+      scholar: https://scholar.google.com.br/citations?user=ol5nIXkAAAAJ&hl=pt-BR
+      orcid: https://orcid.org/0000-0002-8944-1851
+      lattes: http://lattes.cnpq.br/2192319769370175

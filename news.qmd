@@ -1,0 +1,22 @@
+---
+title: "News"
+pagetitle: "News | Rede DAMA"
+description: "Meetings, new publications and other news from the network."
+listing:
+  - id: news-all
+    contents: "news/posts/*/index.qmd"
+    template: assets/templates/news.ejs
+    sort: "date desc"
+    date-format: "MMMM YYYY"
+---
+
+::: {.column-screen}
+::: {.dama-wrap}
+::: {#news-all}
+:::
+
+```{=html}
+<div style="height:4rem"></div>
+```
+:::
+:::

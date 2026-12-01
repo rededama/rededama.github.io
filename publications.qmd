@@ -1,0 +1,21 @@
+---
+title: "Publications"
+pagetitle: "Publications | Rede DAMA"
+listing:
+  - id: publications
+    contents: data/publications.yml
+    template: assets/templates/publications.ejs
+    sort: false
+---
+
+::: {.column-screen}
+::: {.dama-wrap}
+::: {#publications}
+:::
+
+```{=html}
+<div style="height:4rem"></div>
+<script src="assets/js/filters.js"></script>
+```
+:::
+:::

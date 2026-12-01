@@ -1,0 +1,12 @@
+---
+title: "Second meeting full of ideas and plans"
+description: "A second gathering of the network, full of ideas, collaboration and plans for what comes next."
+---
+
+A second gathering of the network, full of ideas, collaboration and plans for what comes next.
+
+::: {.dama-note}
+**Preview note:** the current site does not show a date for this post. Add `date:` to the top of this file once it is confirmed, and copy the full text and photos.
+:::
+
+[Back to all news](../../../news.qmd)

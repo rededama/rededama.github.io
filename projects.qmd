@@ -1,0 +1,28 @@
+---
+title: "Projects"
+pagetitle: "Projects | Rede DAMA"
+description: "Research carried out jointly by network members, using plot data from across the biome."
+---
+
+::: {.column-screen}
+::: {.dama-wrap}
+```{=html}
+<article class="project">
+  <h2>Forest dynamics</h2>
+  <div class="dama-measure">
+    <p>Analyses spatial variation in tree recruitment, mortality and carbon dynamics across the Atlantic Forest.</p>
+    <dl>
+      <dt>Coordination</dt><dd class="dama-muted"><em>To be added</em></dd>
+      <dt>Plots and data</dt><dd class="dama-muted"><em>To be added</em></dd>
+      <dt>Outputs</dt><dd class="dama-muted"><em>To be added</em></dd>
+    </dl>
+  </div>
+</article>
+
+<div class="dama-note" style="max-width:42em">
+  <p><strong>Preview note:</strong> the current site lists one project with a one-line aim. Each project can carry its coordination, the plots and data it uses, and its outputs. A new project is added by copying the block above in <code>projects.qmd</code>.</p>
+</div>
+<div style="height:4rem"></div>
+```
+:::
+:::

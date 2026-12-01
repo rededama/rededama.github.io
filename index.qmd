@@ -1,0 +1,144 @@
+---
+title: "Rede DAMA"
+pagetitle: "Rede DAMA: Atlantic Forest Environmental Dynamics Network"
+description: "Researchers and long-term forest plots across the Atlantic Forest, studying how climate change affects tree growth, mortality and recruitment."
+listing:
+  - id: network-summary
+    contents: data/network.yml
+    template: assets/templates/network-summary.ejs
+    sort: false
+  - id: pubs-recent
+    contents: data/publications.yml
+    template: assets/templates/publications-recent.ejs
+    sort: false
+  - id: news-recent
+    contents: "news/posts/*/index.qmd"
+    template: assets/templates/news.ejs
+    sort: "date desc"
+    date-format: "MMMM YYYY"
+    max-items: 2
+---
+
+```{=html}
+<style>#title-block-header{display:none}</style>
+```
+
+::: {.column-screen .dama-hero}
+::: {.dama-wrap}
+```{=html}
+<div class="dama-hero-grid">
+  <div>
+    <h1>How the Atlantic Forest grows, dies and regrows</h1>
+    <p class="lede">Rede DAMA, the Atlantic Forest Environmental Dynamics Network, brings together researchers and long-term forest plots across the biome to understand how climate change is reshaping tree growth, mortality and recruitment.</p>
+    <div class="dama-actions">
+      <a class="dama-btn primary" href="people.html">Meet the people</a>
+      <a class="dama-btn" href="publications.html">Browse publications</a>
+    </div>
+  </div>
+  <figure class="stem-plot">
+    <div id="stem-map"></div>
+    <div class="stem-controls">
+      <div class="census-toggle" role="group" aria-label="Choose census">
+        <button type="button" data-census="1" aria-pressed="true">First census</button>
+        <button type="button" data-census="2" aria-pressed="false">Second census</button>
+      </div>
+      <span id="stem-status" aria-live="polite"></span>
+    </div>
+    <ul class="stem-legend" style="margin-top:.6rem">
+      <li><span class="key alive"></span>Surviving tree</li>
+      <li><span class="key dead"></span>Died</li>
+      <li><span class="key recruit"></span>Recruited</li>
+    </ul>
+    <figcaption>An illustrative one-hectare plot drawn from simulated data. Each circle is a tree, scaled by stem diameter; the grid marks 20 × 20 m subplots.</figcaption>
+  </figure>
+</div>
+```
+:::
+:::
+
+::: {.column-screen .dama-band}
+::: {.dama-wrap .dama-split}
+## Why a network
+
+::: {.dama-measure}
+The Atlantic Forest is one of the most biodiverse ecosystems on the planet and home to around 70% of Brazil's population. Yet we still know little about how its biodiversity and ecosystem services respond to climate change.
+
+Answering that question takes long-term permanent plots, plot data that can be compared across the whole biome, and collaboration between regions and institutions. That is what the network is for.
+:::
+:::
+:::
+
+::: {.column-screen .dama-band}
+::: {.dama-wrap .dama-split}
+## What we do
+
+::: {.dama-aims}
+::: {}
+### Connect monitoring
+We link scientists in Brazil and abroad with the long-term forest monitoring initiatives already running across the biome.
+:::
+::: {}
+### Measure change
+We study how climate change affects tree mortality, recruitment and growth, and what this means for forest carbon.
+:::
+::: {}
+### Share data
+We are building a shared space for plot data and metadata, and agree together on the network's core research priorities.
+:::
+::: {}
+### Inform decisions
+We turn results into evidence for conservation strategies and public policy for the future of the forest.
+:::
+:::
+:::
+:::
+
+::: {.column-screen .dama-band}
+::: {.dama-wrap .dama-split}
+## The network
+
+::: {}
+::: {#network-summary}
+:::
+[See the map and everyone in the network](people.qmd)
+:::
+:::
+:::
+
+::: {.column-screen .dama-band}
+::: {.dama-wrap .dama-split}
+## Recent publications
+
+::: {}
+::: {#pubs-recent}
+:::
+[All publications](publications.qmd)
+:::
+:::
+:::
+
+::: {.column-screen .dama-band}
+::: {.dama-wrap .dama-split}
+## News
+
+::: {}
+::: {#news-recent}
+:::
+[All news](news.qmd)
+:::
+:::
+:::
+
+::: {.column-screen .dama-join}
+::: {.dama-wrap}
+## Do you monitor forest plots in the Atlantic Forest?
+
+The network grows with every long-term plot that joins it. Tell us about your plots and how you would like to take part.
+
+[Get in touch](join.qmd){.dama-btn}
+:::
+:::
+
+```{=html}
+<script src="assets/js/stem-map.js"></script>
+```

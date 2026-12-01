@@ -1,0 +1,27 @@
+---
+title: "Join the network"
+pagetitle: "Join the network | Rede DAMA"
+description: "Rede DAMA is open to researchers who study the dynamics of Atlantic Forest trees, especially those who run long-term permanent plots."
+---
+
+::: {.column-screen}
+::: {.dama-wrap}
+```{=html}
+<div class="dama-prose">
+  <h2>Get in touch</h2>
+  <p>Send an e-mail to <strong>[network e-mail]</strong> with:</p>
+  <ul>
+    <li>your name, institution and research interests;</li>
+    <li>a short description of your plots: where they are, their area and how many censuses they have;</li>
+    <li>how you would like to take part in the network.</li>
+  </ul>
+  <p>The coordination team will reply and invite you to the next network meeting.</p>
+
+  <div class="dama-note">
+    <p><strong>Preview note:</strong> the contact e-mail and the joining criteria need to be confirmed by the coordination team. An online form (for example Google Forms) can replace the e-mail if the network prefers.</p>
+  </div>
+</div>
+<div style="height:4rem"></div>
+```
+:::
+:::

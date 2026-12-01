@@ -1,0 +1,200 @@
+# Rede DAMA: publications
+# ---------------------------------------------------------------
+# Newest first. Fields: year, title, venue, doi (optional), url.
+# Venue names were read from the DOI / journal code in each link and
+# still need to be checked. Author lists are not filled in yet: the
+# plan is to generate this file from a shared reference library
+# (e.g. a Zotero group exported to BibTeX) so authors come for free.
+# ---------------------------------------------------------------
+
+- year: 2025
+  title: Secondary natural vegetation gains in the Atlantic Forest do not offset losses of carbon stocks and conservation of priority areas
+  venue: Biological Conservation
+  url: https://www.sciencedirect.com/science/article/abs/pii/S000632072500549X
+- year: 2025
+  title: "Reassembly dynamics of tropical secondary succession: evidence from Atlantic forests"
+  venue: Journal of Ecology
+  doi: 10.1111/1365-2745.70080
+  url: https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2745.70080
+
+- year: 2024
+  title: Quantifying landscape fragmentation and forest carbon dynamics over 35 years in the Brazilian Atlantic Forest
+  venue: Environmental Research Letters
+  doi: 10.1088/1748-9326/ad281c
+  url: https://iopscience.iop.org/article/10.1088/1748-9326/ad281c
+- year: 2024
+  title: Impacts of land use and land cover changes in phytophysiognomies in the Atlantic Forest
+  venue: Ambiente & Sociedade
+  url: https://www.scielo.br/j/asoc/a/npvK9ZCdh4zSdLJNtk8B5Sn/?format=html&lang=en
+- year: 2024
+  title: Elevational shifts in tree community composition in the Brazilian Atlantic Forest related to climate change
+  venue: Journal of Vegetation Science
+  doi: 10.1111/jvs.13289
+  url: https://onlinelibrary.wiley.com/doi/full/10.1111/jvs.13289
+- year: 2024
+  title: Mixed effects of climate and species richness on aboveground carbon stock in subtropical Atlantic forests
+  venue: Science of the Total Environment
+  url: https://www.sciencedirect.com/science/article/pii/S0048969724043043
+- year: 2024
+  title: Commonness as a reliable surrogacy strategy for the conservation planning of rare tree species in the subtropical Atlantic Forest
+  venue: Biodiversity and Conservation
+  doi: 10.1007/s10531-024-02849-2
+  url: https://link.springer.com/article/10.1007/s10531-024-02849-2
+- year: 2024
+  title: Edge effect and species richness modulate biomass stocks and change over time in secondary forest fragments in the subtropical Atlantic Forest
+  venue: Plant Ecology & Diversity
+  doi: 10.1080/17550874.2024.2430010
+  url: https://www.tandfonline.com/doi/full/10.1080/17550874.2024.2430010
+- year: 2024
+  title: Comprehensive conservation assessments reveal high extinction risks across Atlantic Forest trees
+  venue: Science
+  doi: 10.1126/science.abq5099
+  url: https://www.science.org/doi/full/10.1126/science.abq5099
+
+- year: 2023
+  title: Potential aboveground biomass increase in Brazilian Atlantic Forest fragments with climate change
+  venue: Global Change Biology
+  doi: 10.1111/gcb.16670
+  url: https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.16670
+- year: 2023
+  title: Toward a forest transition across the Brazilian Atlantic Forest biome
+  venue: Frontiers in Forests and Global Change
+  doi: 10.3389/ffgc.2023.1071495
+  url: https://www.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2023.1071495/full
+- year: 2023
+  title: "Carbon stock and uptake in the high-elevation tropical montane forests of the threatened Atlantic Forest hotspot: ecosystem function and effects of elevation variation"
+  venue: Science of the Total Environment
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0048969723021228
+- year: 2023
+  title: Trait interactions effects on tropical tree demography depend on the environmental context
+  venue: Perspectives in Plant Ecology, Evolution and Systematics
+  url: https://www.sciencedirect.com/science/article/pii/S1433831923000161
+
+- year: 2022
+  title: Climatic distribution of tree species in the Atlantic Forest
+  venue: Biotropica
+  doi: 10.1111/btp.13140
+  url: https://onlinelibrary.wiley.com/doi/10.1111/btp.13140
+- year: 2022
+  title: Unprecedented large-area turnover estimates for the subtropical Brazilian Atlantic Forest based on systematically-gathered data
+  venue: Forest Ecology and Management
+  url: https://www.sciencedirect.com/science/article/pii/S0378112721009932
+- year: 2022
+  title: Human impacts as the main driver of tropical forest carbon
+  venue: Science Advances
+  doi: 10.1126/sciadv.abl7968
+  url: https://www.science.org/doi/full/10.1126/sciadv.abl7968
+
+- year: 2021
+  title: Climate and large-sized trees, but not diversity, drive above-ground biomass in subtropical forests
+  venue: Forest Ecology and Management
+  url: https://www.sciencedirect.com/science/article/pii/S0378112721002140
+- year: 2021
+  title: Potential new areas for conservation of key botanical families in the subtropical Atlantic Forest
+  venue: Biodiversity and Conservation
+  doi: 10.1007/s10531-021-02280-x
+  url: https://link.springer.com/article/10.1007/s10531-021-02280-x
+- year: 2021
+  title: Biomass models for three species with different growth forms and geographic distribution in the Brazilian Atlantic forest
+  venue: Canadian Journal of Forest Research
+  doi: 10.1139/cjfr-2020-0215
+  url: https://cdnsciencepub.com/doi/10.1139/cjfr-2020-0215
+- year: 2021
+  title: "Tropical forests structure and diversity: a comparison of methodological choices"
+  venue: Methods in Ecology and Evolution
+  doi: 10.1111/2041-210X.13670
+  url: https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13670
+- year: 2021
+  title: "Tree diversity in the Brazilian Atlantic Forest: biases and general patterns using different sources of information"
+  venue: Book chapter (Springer)
+  doi: 10.1007/978-3-030-55322-7_6
+  url: https://link.springer.com/chapter/10.1007/978-3-030-55322-7_6
+- year: 2021
+  title: "Co-occurrences of tropical trees in eastern South America: disentangling abiotic and biotic forces"
+  venue: Plant Ecology
+  doi: 10.1007/s11258-021-01143-3
+  url: https://link.springer.com/article/10.1007/s11258-021-01143-3
+
+- year: 2020
+  title: Temporal and environmental correlates of carbon stocks in a regenerating tropical forest
+  venue: Applied Vegetation Science
+  doi: 10.1111/avsc.12487
+  url: https://onlinelibrary.wiley.com/doi/full/10.1111/avsc.12487
+- year: 2020
+  title: The carbon sink of tropical seasonal forests in southeastern Brazil can be under threat
+  venue: Science Advances
+  doi: 10.1126/sciadv.abd4548
+  url: https://www.science.org/doi/10.1126/sciadv.abd4548
+- year: 2020
+  title: Insights from a large-scale inventory in the southern Brazilian Atlantic Forest
+  venue: Scientia Agricola
+  url: https://www.scielo.br/j/sa/a/kCVrLkXBJYk68FhrNsYZgxg/?lang=en
+- year: 2020
+  title: "Defining endemism levels for biodiversity conservation: tree species in the Atlantic Forest hotspot"
+  venue: Biological Conservation
+  url: https://www.sciencedirect.com/science/article/pii/S0006320720308831
+- year: 2020
+  title: The erosion of biodiversity and biomass in the Atlantic Forest biodiversity hotspot
+  venue: Nature Communications
+  doi: 10.1038/s41467-020-20217-w
+  url: https://www.nature.com/articles/s41467-020-20217-w
+
+- year: 2019
+  title: Aboveground biomass quantification and tree-level prediction models for the Brazilian subtropical Atlantic Forest
+  # The current link points to a DOI whose journal code does not look like a
+  # forestry journal. Check the link before publishing.
+  url: https://www.tandfonline.com/doi/abs/10.2989/00306525.2019.1581498
+- year: 2019
+  title: Fragmented tropical forests lose mutualistic plant–animal interactions
+  venue: Diversity and Distributions
+  doi: 10.1111/ddi.13010
+  url: https://onlinelibrary.wiley.com/doi/full/10.1111/ddi.13010
+- year: 2019
+  title: "Atlantic forest and leaf traits: an overview"
+  venue: Trees
+  doi: 10.1007/s00468-019-01864-z
+  url: https://link.springer.com/article/10.1007/s00468-019-01864-z
+
+- year: 2018
+  title: Loss of biodiversity and shifts in aboveground biomass drivers in tropical rainforests with different disturbance histories
+  venue: Biodiversity and Conservation
+  doi: 10.1007/s10531-018-1598-7
+  url: https://link.springer.com/article/10.1007/s10531-018-1598-7
+
+- year: 2017
+  title: "Linking beta diversity patterns to protected areas: lessons from the Brazilian Atlantic Rainforest"
+  venue: Biodiversity and Conservation
+  doi: 10.1007/s10531-017-1315-y
+  url: https://link.springer.com/article/10.1007/s10531-017-1315-y
+
+- year: 2015
+  title: How much do we know about the endangered Atlantic Forest? Reviewing nearly 70 years of information on tree community surveys
+  venue: Biodiversity and Conservation
+  doi: 10.1007/s10531-015-0953-1
+  url: https://link.springer.com/article/10.1007/s10531-015-0953-1
+
+- year: 2013
+  title: Disturbances, elevation, topography and spatial proximity drive vegetation patterns along an altitudinal gradient of a top biodiversity hotspot
+  venue: Biodiversity and Conservation
+  doi: 10.1007/s10531-013-0553-x
+  url: https://link.springer.com/article/10.1007/s10531-013-0553-x
+
+- year: 2011
+  title: Stocks of carbon and nitrogen and partitioning between above- and belowground pools in the Brazilian coastal Atlantic Forest elevation range
+  venue: Ecology and Evolution
+  doi: 10.1002/ece3.41
+  url: https://onlinelibrary.wiley.com/doi/10.1002/ece3.41
+- year: 2011
+  title: "Fragmentation drives tropical forest fragments to early successional states: a modelling study for Brazilian Atlantic forests"
+  venue: Ecological Modelling
+  url: https://www.sciencedirect.com/science/article/pii/S030438001100175X
+
+- year: 2010
+  title: Forest structure and live aboveground biomass variation along an elevational gradient of tropical Atlantic moist forest (Brazil)
+  venue: Forest Ecology and Management
+  url: https://www.sciencedirect.com/science/article/pii/S0378112710002926
+
+- year: 2008
+  title: "Estimation of biomass and carbon stocks: the case of the Atlantic Forest"
+  venue: Biota Neotropica
+  url: https://www.scielo.br/j/bn/a/ZSkFp4sxCYJLTft5GrPmqVr/?lang=en

@@ -1,0 +1,13 @@
+```{=html}
+<ol class="news-list">
+<% for (const n of items) { %>
+  <li class="news-row">
+    <div class="news-date"><%= n.date ? n.date : "Date to confirm" %></div>
+    <div>
+      <div class="news-title"><a href="<%- n.path %>"><%= n.title %></a></div>
+      <% if (n.description) { %><p class="news-desc"><%= n.description %></p><% } %>
+    </div>
+  </li>
+<% } %>
+</ol>
+```

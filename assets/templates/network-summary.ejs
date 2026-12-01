@@ -1,0 +1,11 @@
+```{=html}
+<%
+  const nMembers = items.reduce((n, i) => n + ((i.members || []).length), 0);
+  const nBrazil = items.filter((i) => i.country === "Brazil").length;
+  const article = { "United Kingdom": "the United Kingdom", "United States": "the United States", "Netherlands": "the Netherlands" };
+  const abroad = [...new Set(items.filter((i) => i.country !== "Brazil").map((i) => i.country))].sort().map((c) => article[c] || c);
+  const joined = abroad.length > 1 ? abroad.slice(0, -1).join(", ") + " and " + abroad[abroad.length - 1] : abroad.join("");
+%>
+<p class="network-sentence"><%= nMembers %> researchers in <%= items.length %> institutions: <%= nBrazil %> in Brazil and <%= items.length - nBrazil %> in <%= joined %>.</p>
+<p class="inst-inline"><% items.forEach((i, k) => { %><abbr title="<%= i.name %>" style="text-decoration:none"><%= i.short %></abbr><%= k < items.length - 1 ? ", " : "." %><% }) %></p>
+```

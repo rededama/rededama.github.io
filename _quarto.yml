@@ -6,14 +6,19 @@ project:
     - assets/js/
     - assets/map/
     - assets/vendor/
+    - assets/img/
 
 website:
   title: "Rede DAMA"
   description: "Atlantic Forest Environmental Dynamics Network: researchers and long-term forest plots across the Atlantic Forest."
   site-url: https://rededama.github.io
   page-navigation: false
+  favicon: assets/img/favicon.png
+  image: assets/img/rededama-logo.png
   navbar:
     title: "Rede DAMA"
+    logo: assets/img/rededama-mark.png
+    logo-alt: "Rede DAMA logo"
     collapse-below: lg
     left:
       - text: "About"

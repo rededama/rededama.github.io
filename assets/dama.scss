@@ -164,6 +164,11 @@ h1, h2, h3 { color: $canopy; letter-spacing: -0.005em; }
 .key.recruit { background: $quaresmeira; }
 .stem-plot figcaption { margin-top: 0.7rem; font-size: 0.92rem; color: $moss; line-height: 1.45; }
 
+/* ---------- Home: photo band ---------- */
+.dama-photos { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 0; }
+.dama-photos img { width: 100%; height: clamp(240px, 32vw, 440px); object-fit: cover; display: block; }
+.dama-photos img:first-child { object-position: 50% 30%; }
+
 /* ---------- Home: aims ---------- */
 .dama-aims {
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 3rem;
@@ -206,6 +211,13 @@ h1, h2, h3 { color: $canopy; letter-spacing: -0.005em; }
 .news-title a { color: $canopy; text-decoration: none; }
 .news-title a:hover { color: $quaresmeira; text-decoration: underline; }
 .news-desc { margin: 0.25rem 0 0; }
+.news-body { display: grid; grid-template-columns: 9rem minmax(0, 1fr); column-gap: 1.25rem; }
+.news-body > :not(.news-thumb) { grid-column: 2; }
+.news-thumb { grid-column: 1; grid-row: 1 / span 2; display: block; }
+.news-thumb img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 2px; }
+.navbar .navbar-brand img.navbar-logo, .navbar .navbar-logo { max-height: 38px; width: auto; margin-right: 0.15rem; }
+.quarto-figure figcaption, figure figcaption { color: $moss; font-size: 0.95rem; }
+.post-body img, main.content figure img { max-width: 100%; height: auto; }
 
 /* ---------- Join band ---------- */
 .dama-join { background: $canopy; color: $lichen; padding: 4rem 0; }
@@ -306,6 +318,18 @@ main.content > p, main.content > div.dama-note, main.content > .dama-note { max-
 .quarto-title-block + * { }
 body:not(.fullcontent) .post-body { max-width: 1160px; }
 
+/* News post pages: align the body with the title block */
+body.dama-post main.content > :not(#title-block-header) {
+  grid-column: screen-start / screen-end;
+  padding-left: $gutter; padding-right: $gutter;
+}
+$measure-left: unquote("calc(max(1.5rem, calc((100% - 1160px) / 2 + 1.5rem)) + 40em)");
+body.dama-post main.content > p { max-width: $measure-left; padding-right: 0; }
+body.dama-post main.content > .dama-note { max-width: $measure-left; padding-right: 0; border-left: 0; background: none; }
+body.dama-post main.content > .dama-note > * { border-left: 3px solid $quaresmeira; background: $paper; padding: 0.85rem 1.1rem; }
+body.dama-post main.content .quarto-figure { max-width: calc(720px + 2 * 1.5rem); }
+body.dama-post main.content .quarto-figure figure { margin: 0 0 1.25rem; }
+
 /* ---------- Footer ---------- */
 footer.footer { background: $canopy; }
 footer.footer .nav-footer { border-top: 0; padding: 2.25rem $gutter !important; font-size: 0.98rem; line-height: 1.5; margin-top: 0; }
@@ -323,8 +347,16 @@ footer.footer .nav-footer { border-top: 0; padding: 2.25rem $gutter !important; 
   .pub-year-group .pub-year { position: static; font-size: 1.8rem; }
   .news-row { grid-template-columns: 1fr; }
   #dama-map { height: 380px; }
+  .dama-photos { grid-template-columns: 1fr; }
+  .dama-photos img { height: 240px; }
+  .news-body { grid-template-columns: 6rem minmax(0, 1fr); }
   .project dl { grid-template-columns: 1fr; gap: 0.15rem; }
   .project dd { margin-bottom: 0.6rem; }
+}
+
+@media (max-width: 575px) {
+  .navbar .navbar-brand .navbar-title { font-size: 1.2rem; }
+  .navbar .navbar-logo { max-height: 30px !important; }
 }
 
 @media (prefers-reduced-motion: reduce) {

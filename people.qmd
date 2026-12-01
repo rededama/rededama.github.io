@@ -35,7 +35,6 @@ listing:
     <button type="button" class="chip" data-region-filter="southeast" aria-pressed="false">Southeast</button>
     <button type="button" class="chip" data-region-filter="centre-west" aria-pressed="false">Centre-West</button>
     <button type="button" class="chip" data-region-filter="northeast" aria-pressed="false">Northeast</button>
-    <button type="button" class="chip" data-region-filter="north" aria-pressed="false">North</button>
     <button type="button" class="chip" data-region-filter="abroad" aria-pressed="false">Outside Brazil</button>
   </div>
 </div>

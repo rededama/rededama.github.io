@@ -1,7 +1,10 @@
 ---
 title: "Second meeting full of ideas and plans"
 description: "A hub of creativity and collaboration, with plans taking shape."
+image: photo.jpg
 ---
+
+![Network members at the second meeting.](photo.jpg){fig-alt="Group of researchers standing outdoors among tropical plants"}
 
 Our second gathering was a hub of creativity and collaboration! With many ideas exchanged and exciting plans taking shape, we're moving closer to turning visions into action. Stay tuned: great things are on the horizon!
 

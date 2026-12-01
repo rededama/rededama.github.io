@@ -3,7 +3,8 @@
 <% for (const n of items) { %>
   <li class="news-row">
     <div class="news-date"><%= n.date ? n.date : "Date to confirm" %></div>
-    <div>
+    <div class="news-body">
+      <% if (n.image) { %><a class="news-thumb" href="<%- n.path %>" tabindex="-1" aria-hidden="true"><img src="<%- n.image %>" alt="" loading="lazy"></a><% } %>
       <div class="news-title"><a href="<%- n.path %>"><%= n.title %></a></div>
       <% if (n.description) { %><p class="news-desc"><%= n.description %></p><% } %>
     </div>

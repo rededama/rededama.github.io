@@ -68,6 +68,13 @@ Answering that question takes long-term permanent plots, plot data that can be c
 :::
 :::
 
+```{=html}
+<div class="column-screen dama-photos">
+  <img src="assets/img/home-forest.jpg" alt="A tall tree trunk rising into the forest canopy" loading="lazy">
+  <img src="assets/img/home-mountains.jpg" alt="Forested mountain ridge at dusk" loading="lazy">
+</div>
+```
+
 ::: {.column-screen .dama-band}
 ::: {.dama-wrap .dama-split}
 ## What we do

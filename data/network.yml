@@ -10,6 +10,7 @@
 #   short    acronym
 #   place    city / state or country shown under the name
 #   region   south | southeast | centre-west | northeast | north | abroad
+#            (no institution in the North region at the moment)
 #   country  country name
 #   lat/lon  APPROXIMATE city-level coordinates used for the map pin.
 #            Check them, especially where the campus is not certain.
@@ -119,11 +120,11 @@
 - id: usp
   name: Universidade de São Paulo
   short: USP
-  place: São Paulo, SP      # campus to confirm (not found in public sources)
+  place: ESALQ, Piracicaba, SP
   region: southeast
   country: Brazil
-  lat: -23.56
-  lon: -46.73
+  lat: -22.71
+  lon: -47.63
   members:
     - name: Renato Augusto Ferreira de Lima
       scholar: https://scholar.google.com.br/citations?user=sMQpRpMAAAAJ&hl=pt-BR
@@ -199,15 +200,19 @@
       scholar: https://scholar.google.com.br/citations?user=_f24t5YAAAAJ&hl=pt-BR
       orcid: https://orcid.org/0000-0002-3507-0186
       lattes: http://lattes.cnpq.br/4385307852514638
+    - name: Igor Broggio              # Laboratório de Ciências Ambientais
+      scholar: https://scholar.google.com/citations?user=zniWeRUAAAAJ&hl=en
+      orcid: https://orcid.org/0000-0002-9045-9135
+      lattes: http://lattes.cnpq.br/1122647301668553
 
 - id: incaper
-  name: Instituto Capixaba de Pesquisa
+  name: Instituto Capixaba de Pesquisa, Assistência Técnica e Extensão Rural
   short: Incaper
-  place: Vitória, ES        # name and unit to confirm (not found in public sources)
+  place: Cachoeiro de Itapemirim, ES   # Centro de Pesquisa, Desenvolvimento e Inovação Sul
   region: southeast
   country: Brazil
-  lat: -20.30
-  lon: -40.30
+  lat: -20.85
+  lon: -41.11
   members:
     - name: Maurício Lima Dan
       scholar: https://scholar.google.com.br/citations?user=wgYrcKwAAAAJ&hl=pt-BR
@@ -269,31 +274,16 @@
 - id: ufpb
   name: Universidade Federal da Paraíba
   short: UFPB
-  place: João Pessoa, PB    # campus to confirm (not found in public sources)
+  place: Areia, PB          # Department of Biological Sciences
   region: northeast
   country: Brazil
-  lat: -7.14
-  lon: -34.85
+  lat: -6.96
+  lon: -35.69
   members:
     - name: Mario Moura
       scholar: http://scholar.google.com/citations?user=JZHsDo4AAAAJ&hl=pt-BR
       orcid: https://orcid.org/0000-0002-7369-7502
       lattes: http://lattes.cnpq.br/5336500595805051
-
-# ---------- North ----------
-- id: itv
-  name: Vale Institute of Technology
-  short: ITV
-  place: Belém, PA          # unit to confirm (ITV has units in Belém and Ouro Preto)
-  region: north
-  country: Brazil
-  lat: -1.45
-  lon: -48.47
-  members:
-    - name: Igor Broggio
-      scholar: https://scholar.google.com/citations?user=zniWeRUAAAAJ&hl=en
-      orcid: https://orcid.org/0000-0002-9045-9135
-      lattes: http://lattes.cnpq.br/1122647301668553
 
 # ---------- Abroad ----------
 - id: cambridge

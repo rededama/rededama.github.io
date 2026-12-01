@@ -2,8 +2,11 @@
 title: "Our first meeting"
 date: 2023-07-01
 date-format: "MMMM YYYY"
+image: photo.jpg
 description: "Our first meeting was in July 2023, the starting point for organising the group."
 ---
+
+![The first network meeting, with members in the room and others joining online.](photo.jpg){fig-alt="Group of researchers seated in front of a screen showing colleagues on a video call"}
 
 Our first meeting was in July 2023! The meeting was the starting point for organizing the group and was full of ideas and aspirations!
 

@@ -18,7 +18,7 @@ join.qmd                    como participar
 news/posts/<pasta>/index.qmd   uma pasta por notícia
 data/network.yml            instituições e membros  ← editar aqui
 data/publications.yml       publicações             ← editar aqui
-assets/                     tema (dama.scss), fontes, scripts, mapa base
+assets/                     tema (dama.scss), fontes, scripts, mapa base, imagens (assets/img)
 .github/workflows/publish.yml  publicação automática no GitHub Pages
 ```
 
@@ -86,16 +86,14 @@ Domínio próprio (ex.: `rededama.org`): configure em **Settings → Pages → C
 
 ## Pendências antes de publicar
 
-- [ ] **Coordenadas e campus** ainda marcados com `to confirm` em `network.yml`: USP (Renato Lima), UFPB (Mario Moura), ITV (Igor Broggio) e Incaper (Maurício Dan, incluindo o nome completo da instituição).
 - [ ] **E-mail de contato** da rede (páginas Data e Join).
-- [ ] **Notícias**: data da segunda reunião e fotos dos posts.
-- [ ] **Fotos da página inicial** do site antigo (se a rede quiser mantê-las).
-- [ ] **Projeto Forest dynamics**: coordenação, parcelas/dados e produtos.
+- [ ] **Notícias**: data da segunda reunião (em discussão).
+- [ ] **Projeto Forest dynamics**: coordenação, parcelas/dados e produtos (em discussão).
 - [ ] **Catálogo de parcelas** (página Data).
 - [ ] Decidir se o site terá versão em português.
 - [ ] Remover os avisos *Preview note* das páginas.
 
-Já resolvido: autores, periódicos e DOIs das publicações (via Crossref); textos das notícias copiados do site antigo; campus confirmados para UDESC (Lages), IFES (Alegre), UFSB (Itabuna) e UCLA (Los Angeles).
+Já resolvido: autores, periódicos e DOIs das publicações (via Crossref); textos e fotos das notícias, logo e fotos da página inicial copiados do site antigo; localização de todas as instituições conferida. Igor Broggio passou para a UENF.
 
 ## Créditos
 

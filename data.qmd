@@ -34,7 +34,7 @@ description-pt: "Compartilhar dados e metadados de parcelas é um dos objetivos 
   </ul>
 
   <h2>Requesting data</h2>
-  <p>Until the catalogue is online, write to the coordination team at <strong>[network e-mail]</strong> describing the data you need and what you plan to do with it.</p>
+  <p>Until the catalogue is online, write to the coordination team at <a href="mailto:rededama.mata.atlantica@gmail.com">rededama.mata.atlantica@gmail.com</a> describing the data you need and what you plan to do with it.</p>
 </div>
 ```
 :::
@@ -65,7 +65,7 @@ description-pt: "Compartilhar dados e metadados de parcelas é um dos objetivos 
   </ul>
 
   <h2>Pedido de dados</h2>
-  <p>Enquanto o catálogo não estiver no ar, escreva para a coordenação em <strong>[e-mail da rede]</strong> descrevendo os dados de que precisa e o que pretende fazer com eles.</p>
+  <p>Enquanto o catálogo não estiver no ar, escreva para a coordenação em <a href="mailto:rededama.mata.atlantica@gmail.com">rededama.mata.atlantica@gmail.com</a> descrevendo os dados de que precisa e o que pretende fazer com eles.</p>
 </div>
 ```
 :::

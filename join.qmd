@@ -12,7 +12,7 @@ description-pt: "A Rede DAMA está aberta a pesquisadores que estudam a dinâmic
 ```{=html}
 <div class="dama-prose">
   <h2>Get in touch</h2>
-  <p>Send an e-mail to <strong>[network e-mail]</strong> with:</p>
+  <p>Send an e-mail to <a href="mailto:rededama.mata.atlantica@gmail.com">rededama.mata.atlantica@gmail.com</a> with:</p>
   <ul>
     <li>your name, institution and research interests;</li>
     <li>a short description of your plots: where they are, their area and how many censuses they have;</li>
@@ -21,7 +21,7 @@ description-pt: "A Rede DAMA está aberta a pesquisadores que estudam a dinâmic
   <p>The coordination team will reply and invite you to the next network meeting.</p>
 
   <div class="dama-note">
-    <p><strong>Preview note:</strong> the contact e-mail and the joining criteria need to be confirmed by the coordination team. An online form (for example Google Forms) can replace the e-mail if the network prefers.</p>
+    <p><strong>Preview note:</strong> the joining criteria need to be confirmed by the coordination team. An online form (for example Google Forms) can replace the e-mail if the network prefers.</p>
   </div>
 </div>
 ```
@@ -31,7 +31,7 @@ description-pt: "A Rede DAMA está aberta a pesquisadores que estudam a dinâmic
 ```{=html}
 <div class="dama-prose">
   <h2>Fale conosco</h2>
-  <p>Envie um e-mail para <strong>[e-mail da rede]</strong> com:</p>
+  <p>Envie um e-mail para <a href="mailto:rededama.mata.atlantica@gmail.com">rededama.mata.atlantica@gmail.com</a> com:</p>
   <ul>
     <li>seu nome, instituição e interesses de pesquisa;</li>
     <li>uma breve descrição das suas parcelas: onde ficam, a área e quantos censos já têm;</li>
@@ -40,7 +40,7 @@ description-pt: "A Rede DAMA está aberta a pesquisadores que estudam a dinâmic
   <p>A coordenação vai responder e convidar você para a próxima reunião da rede.</p>
 
   <div class="dama-note">
-    <p><strong>Nota da prévia:</strong> o e-mail de contato e os critérios de entrada precisam ser confirmados pela coordenação. Um formulário on-line (por exemplo, Google Forms) pode substituir o e-mail, se a rede preferir.</p>
+    <p><strong>Nota da prévia:</strong> os critérios de entrada precisam ser confirmados pela coordenação. Um formulário on-line (por exemplo, Google Forms) pode substituir o e-mail, se a rede preferir.</p>
   </div>
 </div>
 ```

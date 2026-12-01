@@ -137,14 +137,14 @@ Domínio próprio (ex.: `rededama.org`): configure em **Settings → Pages → C
 
 ## Pendências antes de publicar
 
-- [ ] **E-mail de contato** da rede (páginas Data e Join, nos dois idiomas).
 - [ ] **Notícias**: data da segunda reunião (em discussão).
 - [ ] **Projeto Forest dynamics**: coordenação, parcelas/dados e produtos (em discussão).
 - [ ] **Catálogo de parcelas** (página Data).
 - [ ] Revisar as traduções para o português.
+- [ ] **Critérios de entrada** na rede (página Join).
 - [ ] Remover os avisos *Preview note* / *Nota da prévia* das páginas.
 
-Já resolvido: versão em português com logo próprio; autores, periódicos e DOIs das publicações (via Crossref); textos e fotos das notícias, logo e fotos da página inicial copiados do site antigo; localização de todas as instituições conferida.
+Já resolvido: e-mail de contato (rededama.mata.atlantica@gmail.com, nas páginas Data e Join e no rodapé); versão em português com logo próprio; autores, periódicos e DOIs das publicações (via Crossref); textos e fotos das notícias, logo e fotos da página inicial copiados do site antigo; localização de todas as instituições conferida.
 
 ## Créditos
 

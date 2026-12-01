@@ -36,5 +36,6 @@ website:
     left: |
       Rede Dinâmica Ambiental da Mata Atlântica
     right: |
+      Contato: [rededama.mata.atlantica@gmail.com](mailto:rededama.mata.atlantica@gmail.com)<br>
       Feito com [Quarto](https://quarto.org) e hospedado no GitHub Pages.<br>
       Limites do mapa: Natural Earth (domínio público).

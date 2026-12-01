@@ -31,7 +31,7 @@
           <span class="name"><%= m.name %></span>
         </span>
         <span class="links">
-        <% for (const key of ["scholar", "orcid", "lattes", "web", "linkedin"]) { if (m[key]) { %>
+        <% for (const key of ["web", "linkedin", "scholar", "orcid", "lattes"]) { if (m[key]) { %>
           <a href="<%= m[key] %>" target="_blank" rel="noopener"><span class="l-en"><%= linkEn[key] %></span><span class="l-pt"><%= linkPt[key] %></span><span class="l-es"><%= linkEs[key] %></span><span class="visually-hidden">: <%= m.name %></span></a>
         <% } } %>
         </span>

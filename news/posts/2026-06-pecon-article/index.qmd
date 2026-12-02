@@ -6,9 +6,12 @@ date: 2026-06-05
 description: "Network researchers present the DAMA Network and argue that integrated long-term data are needed to understand how the Atlantic Forest can adapt to climate change."
 description-pt: "Pesquisadores da rede apresentam a Rede DAMA e defendem a integração de dados de longo prazo para entender como a Mata Atlântica pode se adaptar às mudanças climáticas."
 description-es: "Investigadores de la red presentan la Rede DAMA y defienden la integración de datos de largo plazo para entender cómo la Mata Atlántica puede adaptarse al cambio climático."
+image: graphical-abstract.jpg
 ---
 
 ::: {.content-visible when-profile="pt"}
+![Resumo gráfico do artigo. Fonte: de Gasper et al. (2026), *Perspectives in Ecology and Conservation*, licença CC BY 4.0.](graphical-abstract.jpg){fig-alt="Resumo gráfico intitulado Towards a coordinated monitoring network for the Atlantic Forest: mapa do domínio da Mata Atlântica, um quadro sobre a integração de redes existentes (PPBio, PELD, inventários e iniciativas independentes), a frase de que só 0,01% da Mata Atlântica foi quantificada e ícones de biodiversidade, mudanças climáticas, estressores e políticas públicas, unidos por colaboração e trabalho em rede"}
+
 A Mata Atlântica, um dos hotspots de biodiversidade mais ameaçados do mundo, sofre forte pressão do uso da terra e das mudanças climáticas. Entender como suas florestas funcionam e como podem se adaptar exige dados integrados de longo prazo. Hoje, porém, a pesquisa é fragmentada e cobre só uma pequena parte do bioma.
 
 Em artigo publicado na *Perspectives in Ecology and Conservation*, pesquisadores da Rede DAMA apresentam a rede como resposta a esse problema. A iniciativa reúne cientistas de todo o bioma para harmonizar métodos, compartilhar dados e conhecimento e formar novos pesquisadores. A proposta é integrar as iniciativas de monitoramento de longo prazo que já existem, em vez de começar do zero, com liderança de parceiros regionais e espaço para pesquisadores em início de carreira.
@@ -25,6 +28,8 @@ André Luís de Gasper, Joice Klipel, Rodrigo Scarton Bergamin, Simone Vieira, K
 :::
 
 ::: {.content-visible when-profile="en"}
+![Graphical abstract of the article. Source: de Gasper et al. (2026), *Perspectives in Ecology and Conservation*, CC BY 4.0 licence.](graphical-abstract.jpg){fig-alt="Graphical abstract titled Towards a coordinated monitoring network for the Atlantic Forest: a map of the Atlantic Forest domain, a box on integrating existing networks (PPBio, LTER, inventories and independent initiatives), a note that only 0.01% of the Atlantic Forest has been quantified, and icons for biodiversity, climate change, stressors and policy, linked by collaboration and networking"}
+
 The Atlantic Forest, one of the world's most threatened biodiversity hotspots, is under heavy pressure from land use and climate change. Understanding how its forests work and how they can adapt requires integrated long-term data. Yet research today is fragmented and covers only a small part of the biome.
 
 In an article published in *Perspectives in Ecology and Conservation*, DAMA Network researchers present the network as a response to this gap. The initiative brings together scientists from across the biome to harmonize methods, share data and knowledge, and train new researchers. The aim is to integrate the long-term monitoring efforts that already exist rather than start from scratch, with regional partners in leading roles and room for early-career researchers.
@@ -41,6 +46,8 @@ André Luís de Gasper, Joice Klipel, Rodrigo Scarton Bergamin, Simone Vieira, K
 :::
 
 ::: {.content-visible when-profile="es"}
+![Resumen gráfico del artículo. Fuente: de Gasper et al. (2026), *Perspectives in Ecology and Conservation*, licencia CC BY 4.0.](graphical-abstract.jpg){fig-alt="Resumen gráfico titulado Towards a coordinated monitoring network for the Atlantic Forest: mapa del dominio de la Mata Atlántica, un recuadro sobre la integración de redes existentes (PPBio, LTER, inventarios e iniciativas independientes), la frase de que solo el 0,01% de la Mata Atlántica ha sido cuantificado e íconos de biodiversidad, cambio climático, factores de estrés y políticas públicas, unidos por la colaboración y el trabajo en red"}
+
 La Mata Atlántica, uno de los hotspots de biodiversidad más amenazados del mundo, sufre una fuerte presión del uso del suelo y del cambio climático. Entender cómo funcionan sus bosques y cómo pueden adaptarse requiere datos integrados de largo plazo. Sin embargo, hoy la investigación está fragmentada y cubre solo una pequeña parte del bioma.
 
 En un artículo publicado en *Perspectives in Ecology and Conservation*, investigadores de la Rede DAMA presentan la red como respuesta a ese problema. La iniciativa reúne a científicos de todo el bioma para armonizar métodos, compartir datos y conocimiento y formar nuevos investigadores. La propuesta es integrar las iniciativas de monitoreo de largo plazo que ya existen, en lugar de empezar de cero, con liderazgo de socios regionales y espacio para investigadores en inicio de carrera.

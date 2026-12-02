@@ -6,9 +6,12 @@ date: 2026-11-10
 description: "The network researcher is among the 30 winners of the prize awarded by the Leverhulme Trust, in the United Kingdom."
 description-pt: "A pesquisadora da rede está entre os 30 vencedores do prêmio concedido pelo Leverhulme Trust, do Reino Unido."
 description-es: "La investigadora de la red está entre los 30 ganadores del premio otorgado por el Leverhulme Trust, del Reino Unido."
+image: photo.jpg
 ---
 
 ::: {.content-visible when-profile="pt"}
+![Adriane Esquivel-Muelbert. Foto: Roberto Mecca / Universidade de Cambridge.](photo.jpg){fig-alt="Adriane Esquivel-Muelbert sorrindo, de blusa clara e colar azul, ao lado de uma árvore de ginkgo"}
+
 A Dra. Adriane Esquivel-Muelbert, pesquisadora da Rede DAMA, está entre os 30 vencedores do Prêmio Philip Leverhulme 2026, escolhidos entre mais de 400 indicações. Ela foi premiada na área de Ciências Biológicas.
 
 Concedido pelo Leverhulme Trust, do Reino Unido, o prêmio reconhece pesquisadores cujo trabalho já tem projeção internacional e cuja carreira tem um futuro promissor. Cada premiado recebe £100.000, que podem ser usados em qualquer atividade que faça avançar sua pesquisa.
@@ -25,6 +28,8 @@ Parabéns, Adriane! É um orgulho ter você na rede.
 :::
 
 ::: {.content-visible when-profile="en"}
+![Adriane Esquivel-Muelbert. Photo: Roberto Mecca / University of Cambridge.](photo.jpg){fig-alt="Adriane Esquivel-Muelbert smiling, wearing a light top and a blue necklace, next to a ginkgo tree"}
+
 Dr Adriane Esquivel-Muelbert, a DAMA Network researcher, is among the 30 winners of a 2026 Philip Leverhulme Prize, chosen from more than 400 nominations. She received the prize in Biological Sciences.
 
 Awarded by the Leverhulme Trust in the United Kingdom, the prize recognizes researchers whose work already has international reach and whose careers are exceptionally promising. Each winner receives £100,000, which can be used for any purpose that advances their research.
@@ -41,6 +46,8 @@ Congratulations, Adriane! We are proud to have you in the network.
 :::
 
 ::: {.content-visible when-profile="es"}
+![Adriane Esquivel-Muelbert. Foto: Roberto Mecca / Universidad de Cambridge.](photo.jpg){fig-alt="Adriane Esquivel-Muelbert sonriendo, con blusa clara y collar azul, junto a un árbol de ginkgo"}
+
 La Dra. Adriane Esquivel-Muelbert, investigadora de la Rede DAMA, está entre los 30 ganadores del Premio Philip Leverhulme 2026, elegidos entre más de 400 nominaciones. Recibió el premio en el área de Ciencias Biológicas.
 
 Otorgado por el Leverhulme Trust, del Reino Unido, el premio reconoce a investigadores cuyo trabajo ya tiene proyección internacional y cuya carrera tiene un futuro prometedor. Cada ganador recibe £100.000, que puede usar en cualquier actividad que haga avanzar su investigación.

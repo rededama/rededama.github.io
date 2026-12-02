@@ -2,6 +2,7 @@
 title: "Second meeting full of ideas and plans"
 title-pt: "Segunda reunião cheia de ideias e planos"
 title-es: "Segunda reunión llena de ideas y planes"
+date: 2025-05-01  # May 2025; the day is not known, and the site shows only month and year
 description: "A hub of creativity and collaboration, with plans taking shape."
 description-pt: "Um encontro de criatividade e colaboração, com planos ganhando forma."
 description-es: "Un encuentro de creatividad y colaboración, con planes tomando forma."

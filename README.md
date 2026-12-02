@@ -149,7 +149,6 @@ Domínio próprio (ex.: `rededama.org`): configure em **Settings → Pages → C
 
 ## Pendências
 
-- [ ] **Notícias**: data da segunda reunião (em discussão).
 - [ ] **Projeto Forest dynamics**: coordenação, parcelas/dados e produtos (em discussão).
 - [ ] **Catálogo de parcelas** (página Data).
 - [ ] **Critérios de entrada** na rede (página Join).

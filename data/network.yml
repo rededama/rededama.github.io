@@ -106,6 +106,10 @@
       photo: people/kauane-maiara-bordin.jpg
       scholar: https://scholar.google.com/citations?user=RwJPjaEAAAAJ&hl=pt-BR
       lattes: http://lattes.cnpq.br/0142759261071759
+    - name: Carolina Casagrande Blanco
+      photo: people/carolina-casagrande-blanco.jpg
+      scholar: https://scholar.google.com/citations?user=jzWKmYQAAAAJ&hl=pt-BR
+      lattes: http://lattes.cnpq.br/0803122798080992
 
 # ---------- Southeast ----------
 - id: unicamp
@@ -122,10 +126,6 @@
       scholar: https://scholar.google.com/citations?user=sxEVweUAAAAJ&hl=en
       orcid: https://orcid.org/0000-0002-0129-4181
       lattes: http://lattes.cnpq.br/3810088438992371
-    - name: Carolina Casagrande Blanco
-      photo: people/carolina-casagrande-blanco.jpg
-      scholar: https://scholar.google.com/citations?user=jzWKmYQAAAAJ&hl=pt-BR
-      lattes: http://lattes.cnpq.br/0803122798080992
     - name: Ramon Felipe Bicudo da Silva
       photo: people/ramon-felipe-bicudo-da-silva.jpg
       scholar: https://scholar.google.de/citations?user=eIa-3J4AAAAJ&hl=de

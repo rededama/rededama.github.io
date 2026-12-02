@@ -8,6 +8,47 @@
 # ---------------------------------------------------------------
 
 - year: 2026
+  title: "Functional traits underlie dominance and rarity patterns across the subtropical Brazilian Atlantic Forest"
+  venue: Forest Ecology and Management
+  doi: 10.1016/j.foreco.2026.124110
+  url: https://www.sciencedirect.com/science/article/pii/S0378112726006080
+  authors:
+    - Kauane Maiara Bordin
+    - Tanise Luisa Sausen
+    - Marcus Vinicius Cianciaruso
+    - Rodrigo Scarton Bergamin
+    - Joice Klipel
+    - Davi da Cunha Morales
+    - Pedro Higuchi
+    - Ana Carolina da Silva
+    - Elivane Salete Capellesso
+    - Márcia C.M. Marques
+    - Marina Correa Scalon
+    - Renato Marques
+    - Victor Pereira Zwiener
+    - Marcos Bergmann Carlucci
+    - André Luís de Gasper
+    - Alexander Vibrans
+    - Débora Lingner
+    - Katia J. Zanini
+    - Ronaldo dos Santos-Junior
+    - João André Jarenkow
+    - Cimélio Bayer
+    - Sandra Cristina Müller
+
+- year: 2026
+  title: "Demographic Rates of Tree Species in Subtropical Forests Vary Across Ontogenetic Stages Regardless of Their Biogeographical Origin and Leaf Habit"
+  venue: Austral Ecology
+  doi: 10.1111/aec.70307
+  url: https://onlinelibrary.wiley.com/doi/10.1111/aec.70307
+  authors:
+    - Davi da Cunha Morales
+    - Joice Klipel
+    - Rodrigo Scarton Bergamin
+    - Sandra Cristina Müller
+    - Kauane Maiara Bordin
+
+- year: 2026
   title: Understanding the potential for climate adaptation of the Atlantic Forest hotspot requires a research collaboration network
   venue: Perspectives in Ecology and Conservation
   doi: 10.1016/j.pecon.2026.03.003
@@ -61,6 +102,25 @@
     - Kris Verheyen
     - Luciano Martins Verdade
     - Renato A. F. de Lima
+
+- year: 2025
+  title: "Tall stature and small leaves: ecological strategies that enhance tree growth across the subtropical Brazilian Atlantic Forest"
+  venue: Oikos
+  doi: 10.1002/oik.11235
+  url: https://nsojournals.onlinelibrary.wiley.com/doi/10.1002/oik.11235
+  authors:
+    - Kauane Maiara Bordin
+    - Marcus Vinicius Cianciaruso
+    - Leandro da Silva Duarte
+    - Rodrigo Scarton Bergamin
+    - Joice Klipel
+    - Rayana Caroline Picolotto
+    - Davi da Cunha Morales
+    - Pedro Higuchi
+    - Ana Carolina da Silva
+    - Elivane Salete Capellesso
+    - Márcia C. M. Marques
+    - Sandra Cristina Müller
 
 - year: 2024
   title: Quantifying landscape fragmentation and forest carbon dynamics over 35 years in the Brazilian Atlantic Forest
@@ -206,6 +266,24 @@
     - Eliana Ramos
     - Rafael F. Ramos
     - Francesco de Bello
+
+- year: 2023
+  title: "No relationship between biodiversity and forest carbon sink across the subtropical Brazilian Atlantic Forest"
+  venue: Perspectives in Ecology and Conservation
+  doi: 10.1016/j.pecon.2023.02.003
+  url: https://www.sciencedirect.com/science/article/pii/S2530064423000068
+  authors:
+    - Kauane Maiara Bordin
+    - Adriane Esquivel-Muelbert
+    - Joice Klipel
+    - Rayana Caroline Picolotto
+    - Rodrigo Scarton Bergamin
+    - Ana Carolina da Silva
+    - Pedro Higuchi
+    - Elivane Salete Capellesso
+    - Márcia Cristina Mendes Marques
+    - Alexandre F. Souza
+    - Sandra Cristina Müller
 
 - year: 2022
   title: Climatic distribution of tree species in the Atlantic Forest

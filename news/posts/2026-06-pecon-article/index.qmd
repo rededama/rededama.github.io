@@ -3,19 +3,19 @@ title: "New DAMA Network article in Perspectives in Ecology and Conservation"
 title-pt: "Novo artigo da Rede DAMA na Perspectives in Ecology and Conservation"
 title-es: "Nuevo artículo de la Rede DAMA en Perspectives in Ecology and Conservation"
 date: 2026-06-05
-description: "Network researchers make the case for collaboration to understand how the Atlantic Forest can adapt to climate change."
-description-pt: "Pesquisadores da rede defendem a colaboração para entender como a Mata Atlântica pode se adaptar às mudanças climáticas."
-description-es: "Investigadores de la red defienden la colaboración para entender cómo la Mata Atlántica puede adaptarse al cambio climático."
+description: "Network researchers present the DAMA Network and argue that integrated long-term data are needed to understand how the Atlantic Forest can adapt to climate change."
+description-pt: "Pesquisadores da rede apresentam a Rede DAMA e defendem a integração de dados de longo prazo para entender como a Mata Atlântica pode se adaptar às mudanças climáticas."
+description-es: "Investigadores de la red presentan la Rede DAMA y defienden la integración de datos de largo plazo para entender cómo la Mata Atlántica puede adaptarse al cambio climático."
 ---
 
 ::: {.content-visible when-profile="pt"}
-A Mata Atlântica é um dos hotspots de biodiversidade mais ameaçados do mundo. Entender como ela pode se adaptar às mudanças climáticas exige dados integrados, monitoramento de longo prazo e colaboração entre pesquisadores.
+A Mata Atlântica, um dos hotspots de biodiversidade mais ameaçados do mundo, sofre forte pressão do uso da terra e das mudanças climáticas. Entender como suas florestas funcionam e como podem se adaptar exige dados integrados de longo prazo. Hoje, porém, a pesquisa é fragmentada e cobre só uma pequena parte do bioma.
 
-Em artigo publicado na *Perspectives in Ecology and Conservation*, pesquisadores da Rede DAMA discutem por que uma rede colaborativa é importante para integrar iniciativas de monitoramento, harmonizar métodos, compartilhar dados e fortalecer a ciência voltada à conservação da Mata Atlântica.
+Em artigo publicado na *Perspectives in Ecology and Conservation*, pesquisadores da Rede DAMA apresentam a rede como resposta a esse problema. A iniciativa reúne cientistas de todo o bioma para harmonizar métodos, compartilhar dados e conhecimento e formar novos pesquisadores. A proposta é integrar as iniciativas de monitoramento de longo prazo que já existem, em vez de começar do zero, com liderança de parceiros regionais e espaço para pesquisadores em início de carreira.
 
-A rede busca gerar conhecimento sólido sobre dinâmica florestal, carbono, biodiversidade e resiliência, que apoie estratégias de adaptação climática, restauração ecológica, mitigação de desastres e políticas públicas baseadas em evidências.
+O foco inicial são os dados de parcelas florestais, como recrutamento, mortalidade, estoques de carbono e atributos funcionais das árvores, com abertura para estudos de solo, fauna, fungos, serviços ecossistêmicos e aspectos socioeconômicos. Os autores defendem que dados integrados podem orientar a adaptação climática baseada em ciência, as metas de restauração e a mitigação de desastres, e pedem investimento contínuo em infraestrutura de pesquisa.
 
-[Leia o artigo](https://doi.org/10.1016/j.pecon.2026.03.003)
+O artigo é de acesso aberto. [Leia o artigo](https://www.sciencedirect.com/science/article/pii/S2530064426000349)
 
 #### Referência {.unnumbered}
 
@@ -25,13 +25,13 @@ André Luís de Gasper, Joice Klipel, Rodrigo Scarton Bergamin, Simone Vieira, K
 :::
 
 ::: {.content-visible when-profile="en"}
-The Atlantic Forest is one of the world's most threatened biodiversity hotspots. Understanding how it can adapt to climate change requires integrated data, long-term monitoring and collaboration between researchers.
+The Atlantic Forest, one of the world's most threatened biodiversity hotspots, is under heavy pressure from land use and climate change. Understanding how its forests work and how they can adapt requires integrated long-term data. Yet research today is fragmented and covers only a small part of the biome.
 
-In an article published in *Perspectives in Ecology and Conservation*, DAMA Network researchers discuss why a collaborative network matters for integrating monitoring initiatives, harmonizing methods, sharing data and strengthening conservation science in the Atlantic Forest.
+In an article published in *Perspectives in Ecology and Conservation*, DAMA Network researchers present the network as a response to this gap. The initiative brings together scientists from across the biome to harmonize methods, share data and knowledge, and train new researchers. The aim is to integrate the long-term monitoring efforts that already exist rather than start from scratch, with regional partners in leading roles and room for early-career researchers.
 
-The network aims to build robust knowledge on forest dynamics, carbon, biodiversity and resilience, supporting climate adaptation strategies, ecological restoration, disaster mitigation and evidence-based public policy.
+The initial focus is on forest plot data, such as tree recruitment, mortality, carbon stocks and functional traits, with openness to studies of soils, fauna, fungi, ecosystem services and socioeconomic aspects. The authors argue that integrated data can guide science-based climate adaptation, restoration targets and disaster mitigation, and they call for sustained investment in research infrastructure.
 
-[Read the article](https://doi.org/10.1016/j.pecon.2026.03.003)
+The article is open access. [Read the article](https://www.sciencedirect.com/science/article/pii/S2530064426000349)
 
 #### Reference {.unnumbered}
 
@@ -41,13 +41,13 @@ André Luís de Gasper, Joice Klipel, Rodrigo Scarton Bergamin, Simone Vieira, K
 :::
 
 ::: {.content-visible when-profile="es"}
-La Mata Atlántica es uno de los hotspots de biodiversidad más amenazados del mundo. Entender cómo puede adaptarse al cambio climático requiere datos integrados, monitoreo de largo plazo y colaboración entre investigadores.
+La Mata Atlántica, uno de los hotspots de biodiversidad más amenazados del mundo, sufre una fuerte presión del uso del suelo y del cambio climático. Entender cómo funcionan sus bosques y cómo pueden adaptarse requiere datos integrados de largo plazo. Sin embargo, hoy la investigación está fragmentada y cubre solo una pequeña parte del bioma.
 
-En un artículo publicado en *Perspectives in Ecology and Conservation*, investigadores de la Rede DAMA discuten por qué una red colaborativa es importante para integrar iniciativas de monitoreo, armonizar métodos, compartir datos y fortalecer la ciencia orientada a la conservación de la Mata Atlántica.
+En un artículo publicado en *Perspectives in Ecology and Conservation*, investigadores de la Rede DAMA presentan la red como respuesta a ese problema. La iniciativa reúne a científicos de todo el bioma para armonizar métodos, compartir datos y conocimiento y formar nuevos investigadores. La propuesta es integrar las iniciativas de monitoreo de largo plazo que ya existen, en lugar de empezar de cero, con liderazgo de socios regionales y espacio para investigadores en inicio de carrera.
 
-La red busca generar conocimiento sólido sobre dinámica forestal, carbono, biodiversidad y resiliencia, que apoye estrategias de adaptación climática, restauración ecológica, mitigación de desastres y políticas públicas basadas en evidencia.
+El foco inicial son los datos de parcelas forestales, como reclutamiento, mortalidad, reservas de carbono y atributos funcionales de los árboles, con apertura a estudios de suelo, fauna, hongos, servicios ecosistémicos y aspectos socioeconómicos. Los autores sostienen que los datos integrados pueden orientar la adaptación climática basada en la ciencia, las metas de restauración y la mitigación de desastres, y piden inversión continua en infraestructura de investigación.
 
-[Lea el artículo](https://doi.org/10.1016/j.pecon.2026.03.003)
+El artículo es de acceso abierto. [Lea el artículo](https://www.sciencedirect.com/science/article/pii/S2530064426000349)
 
 #### Referencia {.unnumbered}
 

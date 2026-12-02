@@ -344,7 +344,8 @@ body.dama-post main.content > :not(#title-block-header) {
   padding-left: $gutter; padding-right: $gutter;
 }
 $measure-left: unquote("calc(max(1.5rem, calc((100% - 1160px) / 2 + 1.5rem)) + 40em)");
-body.dama-post main.content > p { max-width: $measure-left; padding-right: 0; }
+body.dama-post main.content > p,
+body.dama-post main.content > section { max-width: $measure-left; padding-right: 0; }
 body.dama-post main.content > .dama-note { max-width: $measure-left; padding-right: 0; border-left: 0; background: none; }
 body.dama-post main.content > .dama-note > * { border-left: 3px solid $quaresmeira; background: $paper; padding: 0.85rem 1.1rem; }
 body.dama-post main.content .quarto-figure { max-width: calc(720px + 2 * 1.5rem); }

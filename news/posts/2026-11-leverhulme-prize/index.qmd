@@ -1,0 +1,45 @@
+---
+title: "Adriane Esquivel-Muelbert wins a 2026 Philip Leverhulme Prize"
+title-pt: "Adriane Esquivel-Muelbert recebe o Prêmio Philip Leverhulme 2026"
+title-es: "Adriane Esquivel-Muelbert recibe el Premio Philip Leverhulme 2026"
+date: 2026-11-10
+description: "The network researcher is among the 30 winners of the prize awarded by the Leverhulme Trust, in the United Kingdom."
+description-pt: "A pesquisadora da rede está entre os 30 vencedores do prêmio concedido pelo Leverhulme Trust, do Reino Unido."
+description-es: "La investigadora de la red está entre los 30 ganadores del premio otorgado por el Leverhulme Trust, del Reino Unido."
+---
+
+::: {.content-visible when-profile="pt"}
+A Dra. Adriane Esquivel-Muelbert, pesquisadora da Rede DAMA, está entre os 30 vencedores do Prêmio Philip Leverhulme 2026.
+
+Concedido pelo Leverhulme Trust, do Reino Unido, o prêmio reconhece pesquisadores cujo trabalho já tem projeção internacional e cuja carreira tem um futuro promissor. Cada premiado recebe £100.000 para investir em sua pesquisa.
+
+Adriane lidera um grupo de pesquisa em ecologia de mudanças globais na Universidade de Cambridge. Com o prêmio, ela vai investigar como as árvores tropicais respondem às mudanças climáticas e como as secas estão transformando as florestas.
+
+Parabéns, Adriane! É um orgulho ter você na rede.
+
+[Voltar para todas as notícias](../../../news.qmd)
+:::
+
+::: {.content-visible when-profile="en"}
+Dr Adriane Esquivel-Muelbert, a DAMA Network researcher, is among the 30 winners of a 2026 Philip Leverhulme Prize.
+
+Awarded by the Leverhulme Trust in the United Kingdom, the prize recognizes researchers whose work already has international reach and whose careers are exceptionally promising. Each winner receives £100,000 to advance their research.
+
+Adriane leads a global change ecology research group at the University of Cambridge. With the prize, she will investigate how tropical trees respond to climate change and how droughts are transforming forests.
+
+Congratulations, Adriane! We are proud to have you in the network.
+
+[Back to all news](../../../news.qmd)
+:::
+
+::: {.content-visible when-profile="es"}
+La Dra. Adriane Esquivel-Muelbert, investigadora de la Rede DAMA, está entre los 30 ganadores del Premio Philip Leverhulme 2026.
+
+Otorgado por el Leverhulme Trust, del Reino Unido, el premio reconoce a investigadores cuyo trabajo ya tiene proyección internacional y cuya carrera tiene un futuro prometedor. Cada ganador recibe £100.000 para invertir en su investigación.
+
+Adriane lidera un grupo de investigación en ecología del cambio global en la Universidad de Cambridge. Con el premio, investigará cómo responden los árboles tropicales al cambio climático y cómo las sequías están transformando los bosques.
+
+¡Felicidades, Adriane! Es un orgullo tenerte en la red.
+
+[Volver a todas las noticias](../../../news.qmd)
+:::

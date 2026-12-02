@@ -19,9 +19,8 @@ listing:
     sort: false
   - id: news-recent
     contents: "news/posts/*/index.qmd"
-    template: assets/templates/news.ejs
+    template: assets/templates/news-recent.ejs
     sort: "date desc"
-    max-items: 2
 ---
 
 <!--

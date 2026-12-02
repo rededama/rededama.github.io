@@ -1,0 +1,18 @@
+```{=html}
+<ol class="news-list">
+<%
+  // Home page: the two most recent posts. Undated posts go after the dated ones.
+  const sorted = items.filter(n => n.date).concat(items.filter(n => !n.date)).slice(0, 2);
+%>
+<% for (const n of sorted) { %>
+  <li class="news-row">
+    <div class="news-date"><% if (n.date) { %><%= n.date %><% } else { %><span class="l-en">Date to confirm</span><span class="l-pt">Data a confirmar</span><span class="l-es">Fecha por confirmar</span><% } %></div>
+    <div class="news-body">
+      <% if (n.image) { %><a class="news-thumb" href="<%- n.path %>" tabindex="-1" aria-hidden="true"><img src="<%- n.image %>" alt="" loading="lazy"></a><% } %>
+      <div class="news-title"><a href="<%- n.path %>"><span class="l-en"><%= n.title %></span><span class="l-pt"><%= n["title-pt"] || n.title %></span><span class="l-es"><%= n["title-es"] || n.title %></span></a></div>
+      <% if (n.description) { %><p class="news-desc"><span class="l-en"><%= n.description %></span><span class="l-pt"><%= n["description-pt"] || n.description %></span><span class="l-es"><%= n["description-es"] || n.description %></span></p><% } %>
+    </div>
+  </li>
+<% } %>
+</ol>
+```

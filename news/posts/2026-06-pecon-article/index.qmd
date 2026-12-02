@@ -1,0 +1,57 @@
+---
+title: "New DAMA Network article in Perspectives in Ecology and Conservation"
+title-pt: "Novo artigo da Rede DAMA na Perspectives in Ecology and Conservation"
+title-es: "Nuevo artículo de la Rede DAMA en Perspectives in Ecology and Conservation"
+date: 2026-06-05
+description: "Network researchers make the case for collaboration to understand how the Atlantic Forest can adapt to climate change."
+description-pt: "Pesquisadores da rede defendem a colaboração para entender como a Mata Atlântica pode se adaptar às mudanças climáticas."
+description-es: "Investigadores de la red defienden la colaboración para entender cómo la Mata Atlántica puede adaptarse al cambio climático."
+---
+
+::: {.content-visible when-profile="pt"}
+A Mata Atlântica é um dos hotspots de biodiversidade mais ameaçados do mundo. Entender como ela pode se adaptar às mudanças climáticas exige dados integrados, monitoramento de longo prazo e colaboração entre pesquisadores.
+
+Em artigo publicado na *Perspectives in Ecology and Conservation*, pesquisadores da Rede DAMA discutem por que uma rede colaborativa é importante para integrar iniciativas de monitoramento, harmonizar métodos, compartilhar dados e fortalecer a ciência voltada à conservação da Mata Atlântica.
+
+A rede busca gerar conhecimento sólido sobre dinâmica florestal, carbono, biodiversidade e resiliência, que apoie estratégias de adaptação climática, restauração ecológica, mitigação de desastres e políticas públicas baseadas em evidências.
+
+[Leia o artigo](https://doi.org/10.1016/j.pecon.2026.03.003)
+
+#### Referência {.unnumbered}
+
+André Luís de Gasper, Joice Klipel, Rodrigo Scarton Bergamin, Simone Vieira, Kauane Bordin, Ramon Felipe Bicudo da Silva, Sandra Cristina Müller, Luciana F. Alves, Ana C. Carnaval, Marcelo Trindade Nascimento, Marcia C. M. Marques, Renato A. Ferreira de Lima, Luiz Fernando Silva Magnago, Carolina Casagrande Blanco, Rubens Manoel dos Santos, Mario R. Moura, Alexander C. Vibrans e Adriane Esquivel-Muelbert (2026). Understanding the potential for climate adaptation of the Atlantic Forest hotspot requires a research collaboration network. *Perspectives in Ecology and Conservation* 24(3): 274–279. [doi:10.1016/j.pecon.2026.03.003](https://doi.org/10.1016/j.pecon.2026.03.003)
+
+[Ver todas as publicações da rede](../../../publications.qmd) · [Voltar para todas as notícias](../../../news.qmd)
+:::
+
+::: {.content-visible when-profile="en"}
+The Atlantic Forest is one of the world's most threatened biodiversity hotspots. Understanding how it can adapt to climate change requires integrated data, long-term monitoring and collaboration between researchers.
+
+In an article published in *Perspectives in Ecology and Conservation*, DAMA Network researchers discuss why a collaborative network matters for integrating monitoring initiatives, harmonizing methods, sharing data and strengthening conservation science in the Atlantic Forest.
+
+The network aims to build robust knowledge on forest dynamics, carbon, biodiversity and resilience, supporting climate adaptation strategies, ecological restoration, disaster mitigation and evidence-based public policy.
+
+[Read the article](https://doi.org/10.1016/j.pecon.2026.03.003)
+
+#### Reference {.unnumbered}
+
+André Luís de Gasper, Joice Klipel, Rodrigo Scarton Bergamin, Simone Vieira, Kauane Bordin, Ramon Felipe Bicudo da Silva, Sandra Cristina Müller, Luciana F. Alves, Ana C. Carnaval, Marcelo Trindade Nascimento, Marcia C. M. Marques, Renato A. Ferreira de Lima, Luiz Fernando Silva Magnago, Carolina Casagrande Blanco, Rubens Manoel dos Santos, Mario R. Moura, Alexander C. Vibrans and Adriane Esquivel-Muelbert (2026). Understanding the potential for climate adaptation of the Atlantic Forest hotspot requires a research collaboration network. *Perspectives in Ecology and Conservation* 24(3): 274–279. [doi:10.1016/j.pecon.2026.03.003](https://doi.org/10.1016/j.pecon.2026.03.003)
+
+[See all network publications](../../../publications.qmd) · [Back to all news](../../../news.qmd)
+:::
+
+::: {.content-visible when-profile="es"}
+La Mata Atlántica es uno de los hotspots de biodiversidad más amenazados del mundo. Entender cómo puede adaptarse al cambio climático requiere datos integrados, monitoreo de largo plazo y colaboración entre investigadores.
+
+En un artículo publicado en *Perspectives in Ecology and Conservation*, investigadores de la Rede DAMA discuten por qué una red colaborativa es importante para integrar iniciativas de monitoreo, armonizar métodos, compartir datos y fortalecer la ciencia orientada a la conservación de la Mata Atlántica.
+
+La red busca generar conocimiento sólido sobre dinámica forestal, carbono, biodiversidad y resiliencia, que apoye estrategias de adaptación climática, restauración ecológica, mitigación de desastres y políticas públicas basadas en evidencia.
+
+[Lea el artículo](https://doi.org/10.1016/j.pecon.2026.03.003)
+
+#### Referencia {.unnumbered}
+
+André Luís de Gasper, Joice Klipel, Rodrigo Scarton Bergamin, Simone Vieira, Kauane Bordin, Ramon Felipe Bicudo da Silva, Sandra Cristina Müller, Luciana F. Alves, Ana C. Carnaval, Marcelo Trindade Nascimento, Marcia C. M. Marques, Renato A. Ferreira de Lima, Luiz Fernando Silva Magnago, Carolina Casagrande Blanco, Rubens Manoel dos Santos, Mario R. Moura, Alexander C. Vibrans y Adriane Esquivel-Muelbert (2026). Understanding the potential for climate adaptation of the Atlantic Forest hotspot requires a research collaboration network. *Perspectives in Ecology and Conservation* 24(3): 274–279. [doi:10.1016/j.pecon.2026.03.003](https://doi.org/10.1016/j.pecon.2026.03.003)
+
+[Ver todas las publicaciones de la red](../../../publications.qmd) · [Volver a todas las noticias](../../../news.qmd)
+:::

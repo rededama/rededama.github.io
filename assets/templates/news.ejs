@@ -1,6 +1,10 @@
 ```{=html}
 <ol class="news-list">
-<% for (const n of items) { %>
+<%
+  // Quarto puts undated posts first when sorting by date; list them after the dated ones.
+  const sorted = items.filter(n => n.date).concat(items.filter(n => !n.date));
+%>
+<% for (const n of sorted) { %>
   <li class="news-row">
     <div class="news-date"><% if (n.date) { %><%= n.date %><% } else { %><span class="l-en">Date to confirm</span><span class="l-pt">Data a confirmar</span><span class="l-es">Fecha por confirmar</span><% } %></div>
     <div class="news-body">
